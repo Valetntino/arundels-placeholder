@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arundelconstruction.co.uk/sitemap.xml
