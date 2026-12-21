@@ -55,7 +55,7 @@
   <section class="fold" aria-labelledby="page-title">
     <div class="hero">
       <picture>
-        <source media="(max-width: 650px)" srcset="media/X0057-phone-640.webp 640w, media/X0057-phone-760.webp 760w, media/X0057-phone-960.webp 960w, media/X0057-phone-1200.webp 1200w, media/X0057-phone-1600.webp 1600w" sizes="(max-width: 650px) and (min-resolution: 4dppx) max(50vw, 26svh), (max-width: 650px) and (min-resolution: 3dppx) max(66.67vw, 34.67svh), max(100vw, 52svh)">
+        <source media="(max-width: 650px)" srcset="media/X0057-room-760.webp 760w, media/X0057-room-960.webp 960w, media/X0057-room-1200.webp 1200w, media/X0057-room-1520.webp 1520w" sizes="(min-resolution: 4dppx) 50vw, (min-resolution: 3dppx) 66.6667vw, 100vw" width="3232" height="2972">
         <img data-slot="hero" data-frame="X0057" src="media/X0057-cover-1520.webp" srcset="media/X0057-cover-760.webp 760w, media/X0057-cover-1520.webp 1520w, media/X0057-cover-2375.webp 2375w, media/X0057-cover-2880.webp 2880w, media/X0057-cover-3145.webp 3145w" sizes="(min-width: 900px) max(100vw, calc((100svh - 72px) * 1.575), calc(520px * 1.575)), max(100vw, calc((100svh - 64px) * 1.575), calc(520px * 1.575))" width="3264" height="2073" fetchpriority="high" decoding="async" alt="Vaulted timber beams above the kitchen island and living area">
       </picture>
     </div>
@@ -65,7 +65,7 @@
       <a class="outline-action hero-action" href="#contact">Ask for a quote</a>
     </div>
   </section>
-  <section id="work" aria-labelledby="selected-title">
+  <section id="work" class="band" aria-labelledby="selected-title">
     <div class="shell section">
       <div class="section-head"><h2 id="selected-title">Selected work</h2><a class="text-action" href="work.html">All projects</a></div>
       <div class="work-grid home-work-grid">
@@ -74,7 +74,7 @@
       </div>
     </div>
   </section>
-  <section aria-labelledby="steel-title">
+  <section class="band" aria-labelledby="steel-title">
     <div class="shell section steel-feature">
       <div class="steel-feature-text">
         <h2 id="steel-title">Structural steelwork</h2>
@@ -87,7 +87,7 @@
       </figure>
     </div>
   </section>
-  <section id="crew" aria-labelledby="how-title">
+  <section id="crew" class="band" aria-labelledby="how-title">
     <div class="shell section crew-grid">
       <h2 id="how-title">How we work</h2>
       <p class="crew-intro">We’ve been trading for over five years. Tony visits your home and prepares the quote, and Luca runs the site day to day with our regular crew.</p>
@@ -97,7 +97,7 @@
       </figure>
       <div class="crew-copy">
         <h3>Our own crew</h3>
-        <p>We do the groundworks, brickwork, steel and carpentry ourselves. We bring in specialist plasterers and qualified electricians and plumbers; the electrical and plumbing work is tested and signed off.</p>
+        <p>We do the groundworks, brickwork, steel and carpentry ourselves. We bring in specialist plasterers, plus qualified electricians and plumbers for tested, signed-off work.</p>
         <h3>Architects and engineers</h3>
         <p>We work from your architect’s drawings or with our regular local architect, and coordinate with the structural engineer and private building control.</p>
         <h3>If you live there during the work</h3>
@@ -105,75 +105,80 @@
       </div>
     </div>
   </section>
-  <section id="reviews" class="shell section reviews" aria-label="Checkatrade reviews">
-    <div class="reviews-meta">
-      <p class="score">9.88/10</p>
-      <p class="review-count">53 reviews on Checkatrade</p>
-      <p class="review-member">Member since January 2020</p>
-      <p class="review-profile"><a href="https://www.checkatrade.com/trades/arundelsconstruction">Read reviews on Checkatrade</a></p>
+  <section id="reviews" class="band" aria-label="Checkatrade reviews">
+    <div class="shell section reviews">
+      <p class="reviews-eyebrow">Checkatrade · Verified reviews</p>
+      <div class="reviews-meta">
+        <p class="score">9.88/10</p>
+        <p class="review-count">53 reviews on Checkatrade</p>
+        <p class="review-member">Member since January 2020</p>
+        <p class="review-profile"><a href="https://www.checkatrade.com/trades/arundelsconstruction">Read reviews on Checkatrade</a></p>
+      </div>
+      <div class="review-quotes">
+        <figure>
+          <blockquote class="review-copy">“Tony and his team did a fab job on creating a new kitchen/living/dining space for us from our kitchen and dining room.”</blockquote>
+          <figcaption class="review-credit">Verified Checkatrade review · BN14</figcaption>
+        </figure>
+        <figure>
+          <blockquote class="review-copy">“Tony was clear, honest and communicative throughout the process, and his workmen were all great - hardworking, respectful and friendly.”</blockquote>
+          <figcaption class="review-credit">Verified Checkatrade review · BN44</figcaption>
+        </figure>
+      </div>
     </div>
-    <div class="review-quotes">
-      <figure>
-        <blockquote class="review-copy">“Tony and his team did a fab job on creating a new kitchen/living/dining space for us from our kitchen and dining room.”</blockquote>
-        <figcaption class="review-credit">Verified Checkatrade review · BN14</figcaption>
-      </figure>
-      <figure>
-        <blockquote class="review-copy">“Tony was clear, honest and communicative throughout the process, and his workmen were all great - hardworking, respectful and friendly.”</blockquote>
-        <figcaption class="review-credit">Verified Checkatrade review · BN44</figcaption>
+  </section>
+  <section id="area" class="band" aria-labelledby="area-title">
+    <div class="shell section area">
+      <h2 id="area-title">Where we work</h2>
+      <p class="area-copy">We’re based in Ferring, near Worthing, and work across West Sussex and neighbouring parts of Sussex.</p>
+      <figure class="coverage" aria-label="Ordnance Survey relief map of the coast and South Downs">
+        <div class="map-plate map-wide">
+            <img data-slot="map" data-frame="terrain-wide" src="media/terrain-wide.webp" width="1241" height="896" loading="lazy" alt="">
+            <i aria-hidden="true" class="map-dot" style="--x:72.828%;--y:64.626%"></i>
+            <i aria-hidden="true" class="map-dot" style="--x:68.507%;--y:55.950%"></i>
+            <i aria-hidden="true" class="map-dot base" style="--x:54.148%;--y:64.992%"></i>
+            <i aria-hidden="true" class="map-dot" style="--x:61.166%;--y:64.650%"></i>
+            <i aria-hidden="true" class="map-dot" style="--x:45.190%;--y:67.322%"></i>
+            <i aria-hidden="true" class="map-dot" style="--x:39.305%;--y:67.606%"></i>
+            <i aria-hidden="true" class="map-dot" style="--x:45.215%;--y:57.433%"></i>
+            <i aria-hidden="true" class="map-dot" style="--x:31.387%;--y:68.507%"></i>
+            <i aria-hidden="true" class="map-dot" style="--x:27.800%;--y:44.492%"></i>
+            <i aria-hidden="true" class="map-dot" style="--x:63.558%;--y:35.985%"></i>
+            <i aria-hidden="true" class="map-dot" style="--x:51.697%;--y:9.799%"></i>
+            <span class="map-town" style="--x:72.828%;--y:64.626%;--dx:2px;--dy:14px">Worthing</span>
+            <span class="map-town" style="--x:68.507%;--y:55.950%;--dx:0px;--dy:-14px">Offington</span>
+            <span class="map-town base-label" style="--x:54.148%;--y:64.992%;--dx:0px;--dy:16px">Ferring</span>
+            <span class="map-town" style="--x:61.166%;--y:64.650%;--dx:0px;--dy:-14px">Goring</span>
+            <span class="map-town" style="--x:45.190%;--y:67.322%;--dx:0px;--dy:24px">East Preston</span>
+            <span class="map-town" style="--x:39.305%;--y:67.606%;--dx:0px;--dy:-14px">Rustington</span>
+            <span class="map-town" style="--x:45.215%;--y:57.433%;--dx:0px;--dy:-14px">Angmering</span>
+            <span class="map-town" style="--x:31.387%;--y:68.507%;--dx:0px;--dy:14px">Littlehampton</span>
+            <span class="map-town" style="--x:27.800%;--y:44.492%;--dx:0px;--dy:-14px">Arundel</span>
+            <span class="map-town" style="--x:63.558%;--y:35.985%;--dx:0px;--dy:-14px">Findon</span>
+            <span class="map-town" style="--x:51.697%;--y:9.799%;--dx:49px;--dy:0px">Storrington</span>
+          </div>
+        <div class="map-plate map-phone">
+            <img data-slot="map" data-frame="terrain-phone" src="media/terrain-phone.webp" width="782" height="885" loading="lazy" alt="">
+            <i aria-hidden="true" class="map-dot" data-town="Worthing" style="--x:84.757%;--y:65.429%"></i>
+            <i aria-hidden="true" class="map-dot" data-town="Offington" style="--x:77.899%;--y:56.646%"></i>
+            <i aria-hidden="true" class="map-dot base" data-town="Ferring" style="--x:55.112%;--y:65.799%"></i>
+            <i aria-hidden="true" class="map-dot" data-town="Angmering" style="--x:40.935%;--y:58.147%"></i>
+            <i aria-hidden="true" class="map-dot" data-town="Littlehampton" style="--x:18.991%;--y:69.358%"></i>
+            <i aria-hidden="true" class="map-dot" data-town="Arundel" style="--x:13.299%;--y:45.045%"></i>
+            <i aria-hidden="true" class="map-dot" data-town="Findon" style="--x:70.045%;--y:36.432%"></i>
+            <i aria-hidden="true" class="map-dot" data-town="Storrington" style="--x:51.223%;--y:9.921%"></i>
+            <span class="map-town" style="--x:84.757%;--y:65.429%;--dx:-33px;--dy:1px">Worthing</span>
+            <span class="map-town" style="--x:77.899%;--y:56.646%;--dx:0px;--dy:-18px">Offington</span>
+            <span class="map-town base-label" style="--x:55.112%;--y:65.799%;--dx:var(--ferring-x,-4px);--dy:var(--ferring-y,-20px)">Ferring</span>
+            <span class="map-town" style="--x:40.935%;--y:58.147%;--dx:0px;--dy:-25px">Angmering</span>
+            <span class="map-town" style="--x:18.991%;--y:69.358%;--dx:var(--littlehampton-x,7px);--dy:var(--littlehampton-y,-15px)">Littlehampton</span>
+            <span class="map-town" style="--x:13.299%;--y:45.045%;--dx:5px;--dy:-17px">Arundel</span>
+            <span class="map-town" style="--x:70.045%;--y:36.432%;--dx:0px;--dy:-17px">Findon</span>
+            <span class="map-town" style="--x:51.223%;--y:9.921%;--dx:43px;--dy:0px">Storrington</span>
+          </div>
       </figure>
     </div>
   </section>
-  <section id="area" class="shell section area" aria-labelledby="area-title">
-    <h2 id="area-title">Where we work</h2>
-    <p class="area-copy">We’re based in Ferring, near Worthing, and work across West Sussex and neighbouring parts of Sussex.</p>
-    <figure class="coverage" aria-label="Ordnance Survey relief map of the coast and South Downs">
-      <div class="map-plate map-wide">
-          <img data-slot="map" data-frame="terrain-wide" src="media/terrain-wide.webp" width="1241" height="896" loading="lazy" alt="">
-          <i aria-hidden="true" class="map-dot" style="--x:72.828%;--y:64.626%"></i>
-          <i aria-hidden="true" class="map-dot" style="--x:68.507%;--y:55.950%"></i>
-          <i aria-hidden="true" class="map-dot base" style="--x:54.148%;--y:64.992%"></i>
-          <i aria-hidden="true" class="map-dot" style="--x:61.166%;--y:64.650%"></i>
-          <i aria-hidden="true" class="map-dot" style="--x:45.190%;--y:67.322%"></i>
-          <i aria-hidden="true" class="map-dot" style="--x:39.305%;--y:67.606%"></i>
-          <i aria-hidden="true" class="map-dot" style="--x:45.215%;--y:57.433%"></i>
-          <i aria-hidden="true" class="map-dot" style="--x:31.387%;--y:68.507%"></i>
-          <i aria-hidden="true" class="map-dot" style="--x:27.800%;--y:44.492%"></i>
-          <i aria-hidden="true" class="map-dot" style="--x:63.558%;--y:35.985%"></i>
-          <i aria-hidden="true" class="map-dot" style="--x:51.697%;--y:9.799%"></i>
-          <span class="map-town" style="--x:72.828%;--y:64.626%;--dx:2px;--dy:14px">Worthing</span>
-          <span class="map-town" style="--x:68.507%;--y:55.950%;--dx:0px;--dy:-14px">Offington</span>
-          <span class="map-town base-label" style="--x:54.148%;--y:64.992%;--dx:0px;--dy:16px">Ferring</span>
-          <span class="map-town" style="--x:61.166%;--y:64.650%;--dx:0px;--dy:-14px">Goring</span>
-          <span class="map-town" style="--x:45.190%;--y:67.322%;--dx:0px;--dy:24px">East Preston</span>
-          <span class="map-town" style="--x:39.305%;--y:67.606%;--dx:0px;--dy:-14px">Rustington</span>
-          <span class="map-town" style="--x:45.215%;--y:57.433%;--dx:0px;--dy:-14px">Angmering</span>
-          <span class="map-town" style="--x:31.387%;--y:68.507%;--dx:0px;--dy:14px">Littlehampton</span>
-          <span class="map-town" style="--x:27.800%;--y:44.492%;--dx:0px;--dy:-14px">Arundel</span>
-          <span class="map-town" style="--x:63.558%;--y:35.985%;--dx:0px;--dy:-14px">Findon</span>
-          <span class="map-town" style="--x:51.697%;--y:9.799%;--dx:49px;--dy:0px">Storrington</span>
-        </div>
-      <div class="map-plate map-phone">
-          <img data-slot="map" data-frame="terrain-phone" src="media/terrain-phone.webp" width="782" height="885" loading="lazy" alt="">
-          <i aria-hidden="true" class="map-dot" data-town="Worthing" style="--x:84.757%;--y:65.429%"></i>
-          <i aria-hidden="true" class="map-dot" data-town="Offington" style="--x:77.899%;--y:56.646%"></i>
-          <i aria-hidden="true" class="map-dot base" data-town="Ferring" style="--x:55.112%;--y:65.799%"></i>
-          <i aria-hidden="true" class="map-dot" data-town="Angmering" style="--x:40.935%;--y:58.147%"></i>
-          <i aria-hidden="true" class="map-dot" data-town="Littlehampton" style="--x:18.991%;--y:69.358%"></i>
-          <i aria-hidden="true" class="map-dot" data-town="Arundel" style="--x:13.299%;--y:45.045%"></i>
-          <i aria-hidden="true" class="map-dot" data-town="Findon" style="--x:70.045%;--y:36.432%"></i>
-          <i aria-hidden="true" class="map-dot" data-town="Storrington" style="--x:51.223%;--y:9.921%"></i>
-          <span class="map-town" style="--x:84.757%;--y:65.429%;--dx:-33px;--dy:1px">Worthing</span>
-          <span class="map-town" style="--x:77.899%;--y:56.646%;--dx:0px;--dy:-18px">Offington</span>
-          <span class="map-town base-label" style="--x:55.112%;--y:65.799%;--dx:var(--ferring-x,-4px);--dy:var(--ferring-y,-20px)">Ferring</span>
-          <span class="map-town" style="--x:40.935%;--y:58.147%;--dx:0px;--dy:-25px">Angmering</span>
-          <span class="map-town" style="--x:18.991%;--y:69.358%;--dx:var(--littlehampton-x,7px);--dy:var(--littlehampton-y,-15px)">Littlehampton</span>
-          <span class="map-town" style="--x:13.299%;--y:45.045%;--dx:5px;--dy:-17px">Arundel</span>
-          <span class="map-town" style="--x:70.045%;--y:36.432%;--dx:0px;--dy:-17px">Findon</span>
-          <span class="map-town" style="--x:51.223%;--y:9.921%;--dx:43px;--dy:0px">Storrington</span>
-        </div>
-    </figure>
-  </section>
-  <section id="contact" aria-labelledby="contact-title">
+  <section id="contact" class="band" aria-labelledby="contact-title">
     <div class="shell section contact-grid">
       <div class="contact-lead">
         <h2 id="contact-title">Talk to us about your project</h2>
