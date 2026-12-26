@@ -740,3 +740,6 @@ figcaption { margin-top: 9px; }
     --littlehampton-y: 25px;
   }
 }
+
+.steel-intro p { max-width: 64ch; }
+:where(#knock-through, #project-enquiry, #architects-title, #reviews):target { scroll-margin-top: 84px; }
