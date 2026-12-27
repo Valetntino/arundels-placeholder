@@ -1,0 +1,507 @@
+:is(.steel, .chalet, .kitchen-extension, .highdown, .offington) {
+  --project-gap: clamp(24px, 3vw, 52px);
+}
+
+.steel { --project-width: clamp(1360px, 70vw, 1712px); }
+.chalet { --project-width: clamp(1360px, 72vw, 1760px); }
+.kitchen-extension { --project-width: clamp(1360px, 66vw, 1592px); }
+.highdown { --project-width: clamp(1360px, 75vw, 1880px); }
+.offington { --project-width: clamp(1360px, 73vw, 1792px); }
+
+.shell,
+.case-opening,
+.structural-opening {
+  width: min(calc(100% - 2 * var(--edge)), var(--project-width));
+  margin-inline: auto;
+}
+
+.case-opening p,
+.project-contact p {
+  max-width: 56ch;
+}
+
+.case-opening > h1 {
+  text-wrap: balance;
+}
+
+.chalet .case-lead img,
+.highdown .case-lead img,
+.offington .case-lead img,
+.offington .offington-detail img {
+  height: auto;
+  aspect-ratio: auto;
+}
+
+.chalet .project-contact h2 {
+  margin-bottom: .4em;
+}
+
+.chalet .case-copy > a {
+  margin-top: .75em;
+}
+
+.chalet-gallery h2 {
+  grid-column: 1 / -1;
+  font-size: clamp(25px, 2.1vw, 36px);
+}
+
+.chalet-views {
+  display: grid;
+  gap: 24px var(--project-gap);
+  margin-top: var(--chapter-space);
+}
+
+.chalet-view {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.chalet-view:target,
+.steel :is(#other-structural, #knock-through, #west-worthing):target {
+  border-top-color: var(--brand-readable);
+}
+
+.chalet-view h2 {
+  font-size: clamp(25px, 2.1vw, 36px);
+  margin-bottom: 12px;
+}
+
+.chalet-view img {
+  width: auto;
+  max-height: min(650px, max(140px, calc(100svh - 230px)));
+}
+
+.chalet-view a {
+  margin-top: 10px;
+}
+
+.chalet .chalet-gallery img,
+.highdown .highdown-gallery img {
+  height: auto;
+  aspect-ratio: auto;
+}
+
+.extension-opening-band {
+  background: var(--panel);
+  border-block: 1px solid var(--line);
+  padding-bottom: clamp(24px, 3vw, 48px);
+}
+
+.kitchen-extension .opening-support img {
+  max-width: 443px;
+}
+
+.kitchen-extension .opening-support {
+  margin-top: 18px;
+}
+
+.kitchen-extension .project-contact h2 {
+  margin-bottom: .4em;
+}
+
+.kitchen-extension .case-ending {
+  margin-top: clamp(28px, 3vw, 48px);
+  padding-top: 0;
+  border-top: 0;
+}
+
+.kitchen-extension .extension-compare {
+  margin-top: .85em;
+}
+
+.kitchen-extension #project-enquiry:target {
+  outline: 1px solid var(--brand-readable);
+  outline-offset: 10px;
+}
+
+.highdown-side .opening-support {
+  margin-block: 16px;
+}
+
+.highdown .opening-support {
+  contain: none;
+}
+
+.highdown .opening-support img {
+  height: auto;
+  aspect-ratio: auto;
+}
+
+:is(.chalet, .highdown, .kitchen-extension, .offington) #project-enquiry .email-spelling {
+  margin-top: 5px;
+}
+
+.offington .offington-intro h1 {
+  max-width: 19ch;
+  text-wrap: balance;
+}
+
+.offington .offington-detail p {
+  margin-top: 12px;
+}
+
+.steel .steel-intro {
+  width: 100%;
+  padding-bottom: 0;
+}
+
+.steel .steel-intro h1 {
+  text-wrap: balance;
+}
+
+.steel #project-enquiry > div:first-child p + p {
+  margin-top: .65em;
+}
+
+.steel .steel-intro p {
+  max-width: 60ch;
+}
+
+.steel-drawings-jump {
+  margin-top: 12px;
+}
+
+.steel .structural-opening .steel-opening {
+  width: 100%;
+  margin-top: 20px;
+  padding-top: 22px;
+  row-gap: 12px;
+}
+
+.steel .structural-opening #other-structural {
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.structural-opening .structural-proof {
+  width: 100%;
+}
+
+.steel-opening > .outline-action {
+  justify-self: start;
+}
+
+.steel #knock-through:target {
+  scroll-margin-top: 0;
+}
+
+.steel-projects {
+  max-width: 1212px;
+}
+
+.steel .steel-projects .steel-project {
+  scroll-margin-top: 0;
+}
+
+.steel .steel-projects .steel-project img {
+  height: auto;
+  aspect-ratio: auto;
+}
+
+.steel .steel-project-proof .text-action {
+  display: block;
+  width: fit-content;
+}
+
+.steel .structural-email .copy-row {
+  flex-wrap: nowrap;
+  gap: 8px;
+  font-size: inherit;
+}
+
+.steel .structural-email .copy-row a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.steel .steel-work-link {
+  display: flex;
+  font-size: var(--body-size);
+}
+
+.steel .steel-work-link a {
+  text-decoration: underline;
+}
+
+@media (min-resolution: 1.5dppx) {
+  .offington .offington-detail img {
+    max-width: min(100%, 660px);
+  }
+}
+
+@media (min-width: 821px) {
+  .case-opening {
+    padding-top: clamp(32px, 2.1vw, 46px);
+  }
+
+  .chalet .case-opening {
+    grid-template: "title lead" minmax(min-content, 1fr) "copy lead" minmax(min-content, 1.4fr) /
+      minmax(0, .56fr) minmax(0, 1fr);
+    gap: 16px var(--project-gap);
+  }
+
+  .chalet .case-opening > h1 {
+    grid-area: title;
+    align-self: end;
+  }
+
+  .chalet .case-opening > .case-copy {
+    grid-area: copy;
+    align-self: start;
+  }
+
+  .chalet .case-lead { grid-area: lead; }
+
+  .chalet-views {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .chalet .chalet-gallery {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  }
+
+  .kitchen-extension .case-opening {
+    --kitchen-lead: 960px;
+    grid-template: "title photo" auto "copy photo" 1fr /
+      minmax(0, 1fr) minmax(0, min(61%, var(--kitchen-lead)));
+    gap: 12px var(--project-gap);
+    align-items: start;
+  }
+
+  .kitchen-extension .case-opening > h1 {
+    grid-area: title;
+    max-width: 15ch;
+  }
+
+  .kitchen-extension .case-copy {
+    grid-area: copy;
+    align-self: start;
+  }
+
+  .kitchen-extension .case-lead {
+    grid-area: photo;
+  }
+
+  .highdown .case-opening {
+    grid-template: "title title" auto "lead side" 1fr /
+      minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 24px var(--project-gap);
+  }
+
+  .highdown .case-opening > h1 { grid-area: title; }
+  .highdown .case-lead { grid-area: lead; }
+  .highdown-side {
+    grid-area: side;
+    align-self: center;
+  }
+
+  .highdown .case-lead img {
+    height: min(800px, calc(100svh - 210px));
+    object-fit: cover;
+    object-position: center 12%;
+  }
+
+  .highdown-side > p:first-child {
+    margin-top: 0;
+  }
+
+  .highdown .highdown-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--project-gap);
+  }
+
+  .highdown .highdown-gallery img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  .offington .case-opening {
+    grid-template: "intro intro" auto "lead detail" 1fr /
+      minmax(0, 1.95fr) minmax(0, 1fr);
+    column-gap: var(--project-gap);
+  }
+
+  .offington .offington-intro {
+    grid-area: intro;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  .offington .case-lead { grid-area: lead; }
+
+  .offington .case-lead img {
+    aspect-ratio: 1.6;
+    object-fit: cover;
+    object-position: center bottom;
+  }
+
+  .offington .offington-detail {
+    grid-area: detail;
+    align-self: start;
+  }
+
+  :is(.steel, .chalet, .highdown, .kitchen-extension, .offington) .case-ending .project-contact-actions {
+    align-items: baseline;
+  }
+
+  .steel .steel-projects .steel-project {
+    grid-row: span 3;
+  }
+}
+
+@media (min-width: 1060px) {
+  .structural-opening {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(305px, .52fr);
+    gap: 24px var(--project-gap);
+    align-items: start;
+  }
+
+  .steel .steel-intro {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 16px var(--project-gap);
+    padding-top: clamp(32px, 2.1vw, 46px);
+  }
+
+  .steel .steel-intro p {
+    margin-top: 0;
+  }
+
+  .steel-drawings-jump {
+    display: none;
+  }
+
+  .steel .structural-opening .steel-opening,
+  .steel .structural-opening #other-structural {
+    margin-top: 0;
+  }
+
+  .structural-opening .structural-proof {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding-block: 22px 0;
+  }
+
+  .steel-opening .steel-plates-worthing {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .structural-opening:has(> :is(#other-structural, #knock-through):target) > :is(#knock-through, #other-structural) {
+    grid-column: 1 / -1;
+  }
+
+  #other-structural:target .structural-proof {
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
+    gap: var(--project-gap);
+  }
+}
+
+@media (min-width: 821px) and (max-height: 940px) {
+  .highdown .case-opening {
+    grid-template-columns: minmax(0, min(61%, max(300px, calc((100svh - 210px) * 1.098)))) minmax(0, 1fr);
+  }
+
+  .highdown .case-lead img {
+    height: auto;
+  }
+
+  .highdown-side .opening-support {
+    max-width: 560px;
+  }
+}
+
+@media (min-width: 1700px) {
+  .chalet .case-opening {
+    grid-template: "title copy" auto "lead lead" auto /
+      minmax(0, 1fr) minmax(0, .8fr);
+    gap: 24px var(--project-gap);
+    align-items: center;
+  }
+
+  .chalet .case-opening > h1,
+  .chalet .case-opening > .case-copy {
+    align-self: center;
+  }
+
+  .chalet .case-copy p:first-child {
+    margin-top: 0;
+  }
+
+  .chalet .case-lead {
+    width: min(100%, 1600px);
+    justify-self: center;
+  }
+
+  .chalet .case-lead img {
+    aspect-ratio: 1.74;
+    object-fit: cover;
+    object-position: center top;
+  }
+}
+
+@media (max-width: 820px) {
+  .case-opening .case-lead {
+    grid-area: auto;
+  }
+
+  .case-opening .case-copy > p:first-child {
+    margin-top: 0;
+  }
+
+  .offington .offington-intro > .case-copy {
+    margin-top: 12px;
+  }
+
+  .offington .offington-detail img {
+    width: 100%;
+    aspect-ratio: 1.6;
+    object-fit: cover;
+    object-position: center bottom;
+  }
+
+  .chalet .chalet-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chalet .chalet-gallery > .plate {
+    grid-column: auto;
+  }
+
+  .steel #west-worthing:target,
+  .chalet-view:target {
+    scroll-margin-top: 0;
+  }
+}
+
+/* The two smaller jobs sit on the same two columns as the section above them: the rear wall opening across
+   the wide left column (words beside its photo), the loft under "Chimney removals". Headings share a line
+   and so do the photos. They were a centred, narrower band of their own, 250px in from the logo on a
+   2560px screen. Nothing is shown larger than before. */
+@media (min-width: 1280px) {
+  .steel-projects.shell {
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr) minmax(305px, .52fr);
+    grid-template-rows: auto auto auto;
+    column-gap: var(--project-gap);
+  }
+
+  .steel .steel-projects #west-worthing {
+    grid-row: span 3;
+    grid-template-columns: minmax(260px, 1fr) minmax(0, 590px);
+    column-gap: var(--project-gap);
+  }
+
+  .steel .steel-projects .steel-loft { grid-row: span 3; }
+  .steel #west-worthing > h2 { grid-area: 1 / 1 / 2 / -1; }
+  .steel #west-worthing > .steel-scope { grid-area: 3 / 1; }
+  .steel #west-worthing > .steel-project-proof { grid-area: 3 / 2; align-self: start; }
+  .steel #west-worthing > .steel-project-proof,
+  .steel #west-worthing > .steel-scope,
+  .steel .steel-loft > .steel-project-proof { margin-top: 14px; }
+  .steel #west-worthing .plate,
+  .steel .steel-loft .plate { margin-top: 0; }
+}
