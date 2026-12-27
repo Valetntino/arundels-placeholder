@@ -333,15 +333,10 @@
     margin-top: 0;
   }
 
-  .chalet .case-lead {
-    width: min(100%, 1600px);
-    justify-self: center;
-  }
-
   .chalet .case-lead img {
-    aspect-ratio: 1.74;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
-    object-position: center top;
+    object-position: center 20%;
   }
 }
 
