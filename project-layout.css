@@ -24,10 +24,7 @@
   text-wrap: balance;
 }
 
-.chalet .case-lead img,
-.highdown .case-lead img,
-.offington .case-lead img,
-.offington .offington-detail img {
+.chalet .case-lead img {
   height: auto;
   aspect-ratio: auto;
 }
@@ -81,8 +78,7 @@
   .chalet-view img { width: 100%; max-height: none; }
 }
 
-.chalet .chalet-gallery img,
-.highdown .highdown-gallery img {
+.chalet .chalet-gallery img {
   height: auto;
   aspect-ratio: auto;
 }
@@ -120,30 +116,8 @@
   outline-offset: 10px;
 }
 
-.highdown-side .opening-support {
-  margin-block: 16px;
-}
-
-.highdown .opening-support {
-  contain: none;
-}
-
-.highdown .opening-support img {
-  height: auto;
-  aspect-ratio: auto;
-}
-
 :is(.chalet, .highdown, .kitchen-extension, .offington) #project-enquiry .email-spelling {
   margin-top: 5px;
-}
-
-.offington .offington-intro h1 {
-  max-width: 19ch;
-  text-wrap: balance;
-}
-
-.offington .offington-detail p {
-  margin-top: 12px;
 }
 
 .steel .steel-intro {
@@ -229,12 +203,6 @@
   text-decoration: underline;
 }
 
-@media (min-resolution: 1.5dppx) {
-  .offington .offington-detail img {
-    max-width: min(100%, 660px);
-  }
-}
-
 @media (min-width: 821px) {
   .case-opening {
     padding-top: clamp(32px, 2.1vw, 46px);
@@ -286,64 +254,6 @@
 
   .kitchen-extension .case-lead {
     grid-area: photo;
-  }
-
-  .highdown .case-opening {
-    grid-template: "title title" auto "lead side" 1fr /
-      minmax(0, 1.6fr) minmax(0, 1fr);
-    gap: 24px var(--project-gap);
-  }
-
-  .highdown .case-opening > h1 { grid-area: title; }
-  .highdown .case-lead { grid-area: lead; }
-  .highdown-side {
-    grid-area: side;
-    align-self: center;
-  }
-
-  .highdown .case-lead img {
-    height: min(800px, calc(100svh - 210px));
-    object-fit: cover;
-    object-position: center 12%;
-  }
-
-  .highdown-side > p:first-child {
-    margin-top: 0;
-  }
-
-  .highdown .highdown-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: var(--project-gap);
-  }
-
-  .highdown .highdown-gallery img {
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-  }
-
-  .offington .case-opening {
-    grid-template: "intro intro" auto "lead detail" 1fr /
-      minmax(0, 1.95fr) minmax(0, 1fr);
-    column-gap: var(--project-gap);
-  }
-
-  .offington .offington-intro {
-    grid-area: intro;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: center;
-  }
-
-  .offington .case-lead { grid-area: lead; }
-
-  .offington .case-lead img {
-    aspect-ratio: 1.6;
-    object-fit: cover;
-    object-position: center bottom;
-  }
-
-  .offington .offington-detail {
-    grid-area: detail;
-    align-self: start;
   }
 
   :is(.steel, .chalet, .highdown, .kitchen-extension, .offington) .case-ending .project-contact-actions {
@@ -406,20 +316,6 @@
   }
 }
 
-@media (min-width: 821px) and (max-height: 940px) {
-  .highdown .case-opening {
-    grid-template-columns: minmax(0, min(61%, max(300px, calc((100svh - 210px) * 1.098)))) minmax(0, 1fr);
-  }
-
-  .highdown .case-lead img {
-    height: auto;
-  }
-
-  .highdown-side .opening-support {
-    max-width: 560px;
-  }
-}
-
 @media (min-width: 1700px) {
   .chalet .case-opening {
     grid-template: "title copy" auto "lead lead" auto /
@@ -456,17 +352,6 @@
 
   .case-opening .case-copy > p:first-child {
     margin-top: 0;
-  }
-
-  .offington .offington-intro > .case-copy {
-    margin-top: 12px;
-  }
-
-  .offington .offington-detail img {
-    width: 100%;
-    aspect-ratio: 1.6;
-    object-fit: cover;
-    object-position: center bottom;
   }
 
   .chalet .chalet-gallery {
@@ -511,3 +396,61 @@
   .steel #west-worthing .plate,
   .steel .steel-loft .plate { margin-top: 0; }
 }
+
+/* The lodge opens on its rooms, with the name under them; the workshop opens on its build, four dates in one row.
+   They had been one page twice: a line of words, a big photo left, a small one right. */
+.lodge-opening, .build-opening {
+  width: min(calc(100% - 2 * var(--edge)), var(--project-width));
+  margin-inline: auto;
+}
+:is(.lodge-opening, .lodge-rooms, .build-opening, .build-inside) img { width: 100%; object-fit: cover; }
+
+.lodge-opening { padding-top: 14px; }
+.lodge-wall { display: grid; gap: 12px; }
+.lodge-words { margin-top: 20px; }
+.lodge-words p { margin-top: 12px; max-width: 60ch; }
+.lodge-rooms { display: grid; gap: 22px 12px; margin-block: var(--chapter-space); }
+
+.build-opening { padding-top: clamp(24px, 2.1vw, 46px); }
+.build-intro p { margin-top: 12px; }
+.build-strip { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 14px 8px; }
+.build-strip b { color: var(--ink); font-weight: 560; display: block; }
+.build-inside { display: grid; gap: 22px var(--project-gap); margin-block: var(--chapter-space); }
+
+@media (min-width: 821px) {
+  .lodge-wall {
+    grid-template: "kitchen room" minmax(0, 1fr) "wet room" minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 2.25fr);
+    height: clamp(380px, calc(100svh - var(--bar) - 230px), 860px);
+  }
+  .lodge-wall figure { height: 100%; min-height: 0; }
+  .lodge-wall img { height: 100%; }
+  .lodge-room { grid-area: room; }
+  .lodge-wet { grid-area: wet; }
+  .lodge-kitchen { grid-area: kitchen; }
+  .lodge-room img { object-position: center 20%; }
+  .lodge-words { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--project-gap); align-items: start; }
+  .lodge-words p { margin-top: 2px; }
+  .lodge-rooms { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .lodge-rooms > * { grid-column: span 4; }
+  .lodge-rooms > :nth-child(4n + 2), .lodge-rooms > :nth-child(4n + 3) { grid-column: span 3; }
+  .lodge-rooms img { height: clamp(320px, 27vw, 620px); }
+
+  .build-intro { display: grid; grid-template-columns: auto minmax(0, 46ch); justify-content: space-between; gap: var(--project-gap); align-items: end; }
+  .build-strip { grid-template-columns: 3fr 3fr 3fr 6.2fr; gap: 12px; }
+  .build-strip img { height: clamp(300px, 25.5vw, 520px); }
+  .build-done img { object-position: 60% 60%; }
+  .build-strip b { display: inline; margin-right: .5em; }
+  .build-inside { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); column-gap: 12px; }
+  .build-inside p { grid-column: 1 / -1; max-width: 72ch; }
+  .build-inside img { height: clamp(300px, 21vw, 480px); }
+}
+@media (max-width: 820px) {
+  .lodge-wall { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .lodge-room { grid-column: 1 / -1; }
+  .lodge-wet img, .lodge-kitchen img { aspect-ratio: 4 / 3; }
+  .build-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .build-strip li:not(.build-done) img { aspect-ratio: 1; object-position: center 35%; }
+  .build-done { grid-column: 1 / -1; }
+  .lodge-rooms, .build-inside { margin-top: max(64px, var(--chapter-space)); }
+}
+.build-intro h1, .lodge-words h1 { text-wrap: balance; }
