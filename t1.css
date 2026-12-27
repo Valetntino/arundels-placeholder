@@ -743,3 +743,22 @@ figcaption { margin-top: 9px; }
 
 .steel-intro p { max-width: 64ch; }
 :where(#knock-through, #project-enquiry, #architects-title, #reviews):target { scroll-margin-top: 84px; }
+
+.work .masthead .mast-inner.shell {
+  width: min(calc(100% - 2 * clamp(18px, 3vw, 72px)), 1840px);
+}
+
+.email-spelling {
+  margin: 0;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.project-contact h2 { margin-bottom: .4em; }
+.project-contact h2 + p { margin-top: 0; }
+.project-contact-actions .contact-email { flex: 0 1 auto; min-width: 0; }
+.project-contact-actions .contact-email a { padding-bottom: 4px; }
+.project-contact-actions .contact-email span { overflow-wrap: normal; }
+.structural-email { min-width: min(100%, 265px); }
+:is(.steel, .garage) #project-enquiry h2 { margin-bottom: .55em; }
+.chalet-gallery .chalet-finished { grid-column: 1 / -1; }

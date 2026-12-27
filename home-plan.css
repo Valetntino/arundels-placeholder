@@ -1,0 +1,916 @@
+/* Arundels Home from Plan — responsive across 390, 1440 and 2560 px (1.5x)
+   ONE shared architectural outer datum (1840px) aligns the logo and all text edges;
+   visual variety comes from full-bleed opening, photo scale, column ratios and surfaces. */
+
+.home-plan {
+  --edge: clamp(18px, 3vw, 72px);
+  --stage-max: 1840px;
+  --line-subtle: #2b2d31;
+  --line-strong: #424449;
+  --surface-alt: #141619;
+  --surface-slab: #17191d;
+  --accent-red: #c8322b;
+  --band-pad: clamp(40px, 3.8vw, 74px);
+}
+
+.hp-stage {
+  width: min(calc(100% - 2 * var(--edge)), var(--stage-max));
+  margin-inline: auto;
+  min-width: 0;
+}
+.hp-breakout {
+  width: min(calc(100% - 2 * var(--edge)), 2400px);
+  margin-inline: auto;
+  min-width: 0;
+}
+
+.home-plan .masthead {
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.hp-band {
+  border-top: 1px solid var(--line-subtle);
+  padding-block: var(--band-pad);
+}
+
+.hp-kicker {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 580;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+
+.hp-frame {
+  overflow: hidden;
+  background: var(--panel);
+}
+.hp-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hp-cta-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  width: fit-content;
+  padding-inline: 22px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--canvas);
+  font-size: 15px;
+  font-weight: 560;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.hp-cta-solid:hover {
+  background: #ffffff;
+  text-decoration: underline;
+  text-decoration-color: var(--canvas);
+}
+.hp-cta-solid:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+.hp-cta-full {
+  width: 100%;
+}
+
+/* ==========================================================================
+   BAND 1 — FULL-BLEED HIGHDOWN LODGE OPENING (100vw) + EQUAL SCOPE STRIP
+   Surgical low-profile scrim keeps the kitchen island and blue stools visible.
+   ========================================================================== */
+.hp-opening {
+  position: relative;
+  display: grid;
+  align-items: end;
+  isolation: isolate;
+  min-height: max(500px, calc(100svh - var(--bar) - 62px));
+  background: #231f1a;
+}
+.hp-hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.hp-hero-media picture,
+.hp-hero-media img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.hp-hero-media img {
+  object-fit: cover;
+  object-position: 50% 64%;
+}
+.hp-hero-scrim {
+  --scrim-inset: max(var(--edge), (100% - var(--stage-max)) / 2);
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse min(62vw, 820px) 190px at calc(var(--scrim-inset) + min(26vw, 390px)) calc(100% - 135px),
+      rgba(7, 9, 11, .76) 0%, rgba(7, 9, 11, .50) 56%, rgba(7, 9, 11, .16) 80%, transparent 100%),
+    radial-gradient(ellipse 460px 120px at calc(100% - var(--scrim-inset) - 140px) calc(100% - 68px),
+      rgba(7, 9, 11, .68) 0%, rgba(7, 9, 11, .34) 65%, transparent 100%),
+    linear-gradient(to top, rgba(7, 9, 11, .52) 0%, rgba(7, 9, 11, .14) 24%, transparent 44%);
+}
+.hp-hero-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(240px, .62fr);
+  gap: 20px clamp(32px, 5vw, 96px);
+  align-items: end;
+  padding-block: 36px clamp(26px, 2.8vw, 44px);
+}
+.hp-opening h1 {
+  font-size: clamp(35px, 3.85vw, 78px);
+  line-height: .99;
+  letter-spacing: -.048em;
+  max-width: 21ch;
+  text-wrap: balance;
+}
+.hp-opening h1 span {
+  white-space: nowrap;
+}
+.hp-hero-lead {
+  margin-top: 13px;
+  color: var(--ink);
+  font-size: clamp(17px, 1.2vw, 21px);
+  line-height: 1.44;
+  max-width: 48ch;
+}
+.hp-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 26px;
+  margin-top: 18px;
+}
+.hp-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 48px;
+  color: var(--ink);
+  font-size: 16px;
+  text-decoration-color: rgba(244, 240, 233, .65);
+}
+.hp-hero-credit {
+  justify-self: end;
+  text-align: right;
+  max-width: 34ch;
+  border-right: 2px solid var(--accent-red);
+  padding-right: 14px;
+}
+.hp-credit-label {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 620;
+  line-height: 1.3;
+}
+.hp-credit-note {
+  margin-top: 4px;
+  color: #e4e1da;
+  font-size: 13.5px;
+  line-height: 1.42;
+}
+.hp-credit-note a {
+  color: var(--ink);
+  text-decoration-color: rgba(244, 240, 233, .75);
+}
+
+/* Equal-weight first-screen scope strip */
+.hp-scope-strip {
+  background: var(--surface-alt);
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+}
+.hp-scope-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.hp-scope-grid a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 60px;
+  padding: 10px 22px 10px 0;
+  text-decoration: none;
+  border-right: 1px solid var(--line-subtle);
+}
+.hp-scope-grid a:not(:first-child) {
+  padding-left: 22px;
+}
+.hp-scope-grid a:last-child {
+  border-right: 0;
+  padding-right: 0;
+}
+.hp-scope-title {
+  color: var(--ink);
+  font-size: 15.5px;
+  font-weight: 540;
+  line-height: 1.25;
+}
+.hp-scope-cue {
+  color: var(--muted);
+  font-size: 15px;
+  flex: none;
+}
+.hp-scope-grid a:hover .hp-scope-title,
+.hp-scope-grid a:focus-visible .hp-scope-title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .25em;
+}
+.hp-scope-grid a:hover .hp-scope-cue {
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   BAND 2 — DATED WORTHING KNOCK-THROUGH DIPTYCH (1840px shared datum)
+   ========================================================================== */
+.hp-section-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+  gap: 16px clamp(28px, 5vw, 92px);
+  align-items: end;
+  margin-bottom: clamp(22px, 2vw, 34px);
+}
+.hp-section-bar h2 {
+  font-size: clamp(31px, 2.95vw, 54px);
+  line-height: 1.02;
+  max-width: 19ch;
+}
+.hp-bar-aside p {
+  max-width: 54ch;
+  font-size: clamp(16px, 1.02vw, 18.5px);
+}
+.hp-bar-aside .text-action {
+  margin-top: 6px;
+  gap: 7px;
+  font-size: 16px;
+}
+
+.hp-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 1.8vw, 30px);
+}
+.hp-frame-pair {
+  aspect-ratio: 1.54;
+}
+.hp-figure figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+.hp-figure time {
+  color: var(--ink);
+  font-weight: 560;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   BAND 3 — EXTENSIONS (shared 1840px datum, tonal surface)
+   Flint at its max crisp 4K@150% size (660px) + BN14 review + compact 2-stage West Worthing
+   ========================================================================== */
+.hp-surface-band {
+  background: var(--surface-alt);
+  border-top-color: var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+}
+.hp-ext-top {
+  display: grid;
+  grid-template-columns: minmax(280px, .82fr) minmax(0, 660px) minmax(290px, .86fr);
+  grid-template-areas: "story flint proof";
+  gap: clamp(26px, 3vw, 52px);
+  align-items: start;
+}
+.hp-ext-story {
+  grid-area: story;
+}
+.hp-ext-story h2 {
+  font-size: clamp(29px, 2.35vw, 44px);
+  line-height: 1.04;
+  max-width: 16ch;
+}
+.hp-ext-story > p {
+  margin-top: 14px;
+  max-width: 44ch;
+  font-size: clamp(16px, 1vw, 17.5px);
+}
+.hp-ext-story .text-action {
+  margin-top: 8px;
+  gap: 7px;
+  font-size: 16px;
+}
+
+.hp-flint-figure {
+  grid-area: flint;
+  width: min(100%, 660px);
+  justify-self: center;
+}
+.hp-frame-flint {
+  aspect-ratio: 3 / 2;
+}
+.hp-flint-figure figcaption {
+  margin-top: 9px;
+  font-size: 14px;
+}
+
+.hp-ext-proof {
+  grid-area: proof;
+  border-left: 1px solid var(--line-strong);
+  padding-left: clamp(20px, 2.2vw, 38px);
+}
+.hp-ext-quote blockquote {
+  color: var(--ink);
+  font-size: clamp(16px, 1.08vw, 19px);
+  line-height: 1.48;
+  max-width: 44ch;
+}
+.hp-ext-quote figcaption {
+  margin-top: 10px;
+  font-size: 13.5px;
+}
+
+/* West Worthing compact 2-stage row inside Band 3 */
+.hp-ww-row {
+  margin-top: clamp(34px, 3.2vw, 52px);
+  padding-top: clamp(26px, 2.6vw, 42px);
+  border-top: 1px solid var(--line-strong);
+  display: grid;
+  grid-template-columns: minmax(280px, .68fr) minmax(0, 1.32fr);
+  gap: 24px clamp(28px, 3.4vw, 60px);
+  align-items: start;
+}
+.hp-ww-copy h3 {
+  font-size: clamp(24px, 1.9vw, 34px);
+  font-weight: 585;
+  letter-spacing: -.032em;
+  line-height: 1.08;
+  max-width: 18ch;
+}
+.hp-ww-copy > p {
+  margin-top: 12px;
+  font-size: 16px;
+  max-width: 44ch;
+}
+.hp-ww-copy .text-action {
+  margin-top: 8px;
+  gap: 7px;
+  font-size: 15.5px;
+}
+
+.hp-ww-pair {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 1.8vw, 28px);
+}
+.hp-ww-pair li {
+  border-top: 1px solid var(--line-strong);
+  padding-top: 10px;
+  min-width: 0;
+}
+.hp-stage-date {
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 580;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 9px;
+}
+.hp-frame-ww {
+  aspect-ratio: 4 / 3;
+}
+.hp-ww-pair h4 {
+  margin: 11px 0 0;
+  color: var(--ink);
+  font-size: clamp(17px, 1.2vw, 20px);
+  font-weight: 585;
+  letter-spacing: -.022em;
+  line-height: 1.22;
+}
+.hp-ww-pair li > p:last-child {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.46;
+  max-width: 42ch;
+}
+
+/* ==========================================================================
+   BAND 4 — INVERTED FINISHED LITTLEHAMPTON CHALET LOFT (shared 1840px datum)
+   Photos left/middle (ext ~640px, int ~480px) + copy right — distinct from Band 3b
+   ========================================================================== */
+.hp-loft-band {
+  border-top: 0;
+  background: var(--canvas);
+}
+.hp-loft-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, .78fr) minmax(290px, .82fr);
+  grid-template-areas: "ext int copy";
+  gap: clamp(22px, 2.4vw, 42px);
+  align-items: start;
+}
+.hp-loft-copy {
+  grid-area: copy;
+  border-left: 1px solid var(--line-strong);
+  padding-left: clamp(20px, 2.2vw, 38px);
+}
+.hp-loft-copy h2 {
+  font-size: clamp(30px, 2.5vw, 46px);
+  line-height: 1.04;
+}
+.hp-loft-copy > p {
+  margin-top: 14px;
+  max-width: 42ch;
+  font-size: clamp(16px, 1vw, 17.5px);
+}
+.hp-loft-copy .text-action {
+  margin-top: 8px;
+  gap: 7px;
+  font-size: 16px;
+}
+.hp-loft-ext {
+  grid-area: ext;
+}
+.hp-loft-int {
+  grid-area: int;
+}
+.hp-frame-loft {
+  aspect-ratio: 4 / 3;
+}
+.hp-loft-ext figcaption,
+.hp-loft-int figcaption {
+  margin-top: 9px;
+  font-size: 14px;
+}
+
+/* ==========================================================================
+   BAND 5 — SITE LEDGER (#crew + integrated #reviews — shared 1840px datum)
+   ========================================================================== */
+.hp-ledger-band {
+  background: var(--canvas);
+}
+.hp-ledger-wrap {
+  display: grid;
+  grid-template-columns: minmax(310px, .82fr) minmax(0, 1.18fr);
+  gap: clamp(32px, 4.5vw, 88px);
+  align-items: start;
+}
+.hp-ledger-rail h2 {
+  font-size: clamp(31px, 2.7vw, 50px);
+  line-height: 1.02;
+  max-width: 14ch;
+}
+.hp-rail-intro {
+  margin-top: 14px;
+  color: var(--ink);
+  font-size: clamp(17px, 1.1vw, 19.5px);
+  line-height: 1.46;
+  max-width: 44ch;
+}
+
+.hp-trust-ledger {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-strong);
+  scroll-margin-top: calc(var(--bar) + 18px);
+}
+.hp-score-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+.hp-score-num {
+  color: var(--ink);
+  font-size: clamp(36px, 3vw, 50px);
+  font-weight: 600;
+  letter-spacing: -.05em;
+  line-height: 1;
+}
+.hp-score-num span {
+  font-size: .52em;
+  color: var(--muted);
+  font-weight: 500;
+}
+.hp-score-meta {
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+.hp-rail-quote {
+  margin-top: 16px;
+  padding-left: 14px;
+  border-left: 2px solid var(--line-strong);
+}
+.hp-rail-quote blockquote {
+  color: var(--ink);
+  font-size: 15.5px;
+  line-height: 1.48;
+  max-width: 46ch;
+}
+.hp-rail-quote figcaption {
+  margin-top: 6px;
+  font-size: 13px;
+}
+.hp-trust-ledger .text-action {
+  margin-top: 12px;
+  gap: 6px;
+  font-size: 15px;
+}
+
+.hp-ops-list {
+  margin: 0;
+  display: grid;
+  gap: 0;
+}
+.hp-ops-item {
+  border-top: 1px solid var(--line-strong);
+  padding-block: 20px;
+  display: grid;
+  grid-template-columns: minmax(210px, .46fr) minmax(0, 1fr);
+  gap: 8px clamp(20px, 2.6vw, 44px);
+  align-items: baseline;
+}
+.hp-ops-item:last-child {
+  border-bottom: 1px solid var(--line-strong);
+}
+.hp-ops-item dt {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  color: var(--ink);
+  font-size: 17.5px;
+  font-weight: 600;
+  line-height: 1.28;
+}
+.hp-num {
+  color: var(--brand-readable);
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .04em;
+}
+.hp-ops-item dd {
+  margin: 0;
+  color: var(--copy);
+  font-size: 16px;
+  line-height: 1.54;
+  max-width: 54ch;
+}
+.hp-ops-item dd a {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   BAND 6A — COVERAGE CORRIDOR (#area — shared 1840px datum, OS map <= 760px)
+   ========================================================================== */
+.hp-area-band {
+  background: var(--surface-alt);
+  border-top-color: var(--line-strong);
+}
+.hp-area-wrap {
+  display: grid;
+  grid-template-columns: minmax(300px, .82fr) minmax(0, 760px);
+  gap: 24px clamp(32px, 4.2vw, 76px);
+  align-items: center;
+  justify-content: space-between;
+}
+.hp-area-copy h2 {
+  font-size: clamp(30px, 2.5vw, 46px);
+  line-height: 1.04;
+}
+.hp-area-copy > p {
+  margin-top: 13px;
+  max-width: 50ch;
+  font-size: clamp(16px, 1.02vw, 18px);
+}
+.hp-area-sub {
+  color: var(--muted);
+  font-size: 15.5px;
+}
+.hp-map-wrap {
+  width: min(100%, 760px);
+  justify-self: end;
+}
+.hp-map-wrap .map-plate {
+  border: 1px solid var(--line-strong);
+}
+.hp-map-wrap .os-credit {
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   BAND 6B — FOCUSED ENQUIRY WORKBENCH (#contact — shared 1840px datum)
+   ========================================================================== */
+.hp-contact-band {
+  padding-block: clamp(40px, 4vw, 72px);
+  background: var(--canvas);
+  border-top: 1px solid var(--line-subtle);
+}
+.hp-contact-slab {
+  background: var(--surface-slab);
+  border: 1px solid var(--line-strong);
+  border-top: 2px solid var(--accent-red);
+  padding: clamp(26px, 3vw, 48px) clamp(22px, 3.4vw, 54px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, .72fr);
+  gap: 28px clamp(32px, 5vw, 96px);
+  align-items: start;
+}
+.hp-contact-prep h2 {
+  font-size: clamp(30px, 2.7vw, 48px);
+  line-height: 1.02;
+  max-width: 17ch;
+}
+.hp-contact-lead {
+  margin-top: 12px;
+  max-width: 52ch;
+  font-size: clamp(16px, 1.02vw, 18px);
+}
+.hp-prep-list {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: prep;
+  max-width: 58ch;
+}
+.hp-prep-list li {
+  counter-increment: prep;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 10px;
+  padding-block: 10px;
+  border-top: 1px solid var(--line-subtle);
+  color: var(--copy);
+  font-size: 15.5px;
+  line-height: 1.48;
+}
+.hp-prep-list li::before {
+  content: "0" counter(prep);
+  color: var(--brand-readable);
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  padding-top: 3px;
+}
+.hp-prep-list strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.hp-contact-channels {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  max-width: 460px;
+  justify-self: end;
+  width: 100%;
+}
+.hp-email-block {
+  margin-top: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line-strong);
+}
+.hp-email-link {
+  font-size: 17px;
+  font-weight: 540;
+  gap: 7px;
+}
+.hp-email-block #email-help {
+  margin-top: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.hp-email-block .copy-row {
+  margin-top: 10px;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (1440 laptop, mid-tablet, 390 phone)
+   ========================================================================== */
+
+/* Laptop / medium desktop (<= 1520px): Band 3 top uses clean 2-col split */
+@media (max-width: 1520px) {
+  .hp-ext-top {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, .92fr);
+    grid-template-areas:
+      "story flint"
+      "proof flint";
+    gap: 20px clamp(28px, 3.8vw, 56px);
+  }
+  .hp-flint-figure {
+    justify-self: end;
+    width: min(100%, 600px);
+  }
+  .hp-ext-proof {
+    border-left: 0;
+    border-top: 1px solid var(--line-strong);
+    padding-left: 0;
+    padding-top: 18px;
+  }
+  .hp-ops-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+}
+
+/* Mid-width tablet / narrow laptop (<= 1120px) */
+@media (max-width: 1120px) {
+  .hp-hero-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .hp-hero-credit {
+    justify-self: start;
+    text-align: left;
+    border-right: 0;
+    border-left: 2px solid var(--accent-red);
+    padding-right: 0;
+    padding-left: 14px;
+  }
+  .hp-section-bar,
+  .hp-ww-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .hp-loft-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    grid-template-areas:
+      "copy copy"
+      "ext int";
+    gap: 20px;
+  }
+  .hp-loft-copy {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .hp-ledger-wrap,
+  .hp-area-wrap,
+  .hp-contact-slab {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+  .hp-map-wrap,
+  .hp-contact-channels {
+    justify-self: start;
+    max-width: none;
+  }
+}
+
+/* Narrow tablet & phone (<= 920px): headings always above photos */
+@media (max-width: 920px) {
+  .hp-scope-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hp-scope-grid a {
+    border-right: 0;
+    border-bottom: 1px solid var(--line-subtle);
+    padding: 10px 12px 10px 0;
+    min-height: 48px;
+  }
+  .hp-scope-grid a:nth-child(even) {
+    padding-left: 16px;
+    padding-right: 0;
+    border-left: 1px solid var(--line-subtle);
+  }
+  .hp-scope-grid a:not(:first-child):nth-child(odd) {
+    padding-left: 0;
+  }
+  .hp-scope-grid a:last-child {
+    grid-column: 1 / -1;
+    border-bottom: 0;
+    border-left: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .hp-ext-top {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "story"
+      "flint"
+      "proof";
+    gap: 20px;
+  }
+  .hp-flint-figure {
+    justify-self: start;
+  }
+}
+
+/* Mobile phone (<= 760px): compact, brisk ~7–8 screen scroll */
+@media (max-width: 760px) {
+  .home-plan {
+    --edge: 18px;
+    --band-pad: 34px;
+  }
+  .hp-pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .hp-ww-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .hp-ww-pair h4 {
+    font-size: 15.5px;
+  }
+  .hp-ww-pair li > p:last-child {
+    font-size: 13.5px;
+  }
+  .hp-loft-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "copy copy"
+      "ext int";
+    gap: 14px 12px;
+  }
+  .hp-loft-ext figcaption,
+  .hp-loft-int figcaption {
+    font-size: 12.5px;
+  }
+  .hp-contact-slab {
+    padding: 24px 18px;
+  }
+}
+
+/* Phone fold: unobstructed photo above text (<= 650px) */
+@media (max-width: 650px) {
+  .hp-opening {
+    display: block;
+    min-height: 0;
+    background: var(--canvas);
+  }
+  .hp-hero-media {
+    position: static;
+  }
+  .hp-hero-media img {
+    height: max(56vw, min(calc(100vw / 1.25), calc(100svh - 64px - 310px)));
+    object-position: 50% 60%;
+  }
+  .hp-hero-scrim {
+    display: none;
+  }
+  .hp-hero-content {
+    padding-block: 20px 26px;
+    gap: 14px;
+  }
+  .hp-opening h1 {
+    font-size: clamp(32px, 9.6vw, 44px);
+  }
+  .hp-hero-lead {
+    color: var(--copy);
+    font-size: 16.5px;
+    margin-top: 10px;
+  }
+  .hp-hero-actions {
+    margin-top: 14px;
+  }
+  .hp-credit-note {
+    color: var(--muted);
+  }
+  .home-plan .footer-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+    gap: 8px;
+    padding-block: 18px;
+  }
+}
+
+.hp-ext-story .hp-west-link { margin-top: 1.15em; }
+.hp-west-link a, .hp-area-sub a { text-underline-offset: .22em; }
+.home-plan .hp-trust-ledger { padding: 20px clamp(14px, 1.5vw, 24px); }
+.hp-ops-item dt { display: block; }
+
+.hp-opening-proof {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(20px, 4vw, 72px);
+  align-items: center;
+}
+.hp-opening-proof h2 { max-width: 21ch; }
+.hp-opening-proof p:not(.hp-kicker) { max-width: 50ch; margin-block: .75em; }
+.hp-opening-proof .text-action { display: block; width: fit-content; margin-top: .65em; }
+.hp-opening-proof .hp-frame img { width: 100%; height: auto; }
+
+@media (max-width: 760px) {
+  .hp-opening-proof { grid-template-columns: minmax(0, 1fr); }
+  .home-plan .hp-scope-grid a:last-child { display: none; }
+}
