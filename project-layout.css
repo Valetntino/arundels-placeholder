@@ -75,6 +75,12 @@
   margin-top: 10px;
 }
 
+/* Phones, upright or sideways: fill the column. With width: auto the photo takes its width from "sizes", which is
+   deliberately smaller than the column on 3x and 4x screens. */
+@media (max-width: 650px), (max-width: 1000px) and (max-height: 500px) {
+  .chalet-view img { width: 100%; max-height: none; }
+}
+
 .chalet .chalet-gallery img,
 .highdown .highdown-gallery img {
   height: auto;
