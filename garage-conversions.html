@@ -79,6 +79,8 @@
   .garage-process { display: grid; gap: 12px var(--garage-gap); padding-block: var(--garage-space); }
   .garage-process p + p { margin-top: 12px; }
   .garage-page .project-contact-actions a[href^="mailto:"] { flex-wrap: wrap; column-gap: .3em; }
+  .garage .case-nav h2 { grid-column: 1 / -1; font-size: 1.125rem; margin: 0 0 .35em; }
+  .garage .case-nav .case-link-title { text-decoration-line: underline; }
   @media (min-width: 821px) {
     .garage-intro { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--garage-gap); align-items: start; }
     .garage-living { grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); }
@@ -86,12 +88,12 @@
     .garage-bedroom { grid-template-columns: minmax(0, .95fr) minmax(0, 2.05fr); }
     .garage-bedroom .garage-pair { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); }
     .garage-kitchen { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-    .garage-kitchen figure + figure { max-width: 570px; }
     .garage-workshop, .garage-process { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-    .garage-workshop figure { max-width: 570px; }
+    .garage-kitchen-gallery, .garage-workshop { max-width: calc(1140px + var(--garage-gap)); }
   }
   @media (max-width: 820px) {
     .garage-gallery, .garage-pair { gap: 20px; }
+    #garage-lead { border-top: 1px solid var(--line); padding-top: 20px; }
   }
 </style>
 <script defer src="t1.js"></script>
@@ -215,7 +217,7 @@
         </div>
       </section>
 
-      <section class="garage-gallery" aria-labelledby="garage-kitchen-title">
+      <section class="garage-gallery garage-kitchen-gallery" aria-labelledby="garage-kitchen-title">
         <div>
           <h3 id="garage-kitchen-title">A kitchen or utility room</h3>
           <p>If you want a sink in your garage, tell Tony so he can look at where the waste pipe could go.</p>
@@ -223,7 +225,7 @@
         <div class="garage-pair garage-kitchen">
           <figure>
             <figcaption>Worthing lodge kitchen. We left the roof timbers on show over the kitchen and sitting room.</figcaption>
-            <img data-slot="garage-kitchen" data-frame="X1253-kitchen" src="media/X1253-kitchen-760.webp" srcset="media/X1253-kitchen-480.webp 480w, media/X1253-kitchen-760.webp 760w, media/X1253-kitchen-1200.webp 1200w, media/X1253-kitchen-1600.webp 1600w, media/X1253-kitchen-2200.webp 2200w" sizes="(max-width: 650px) and (min-resolution: 4dppx) calc((100vw - 36px) * 0.5), (max-width: 650px) and (min-resolution: 3dppx) calc((100vw - 36px) * 0.6667), (max-width: 820px) calc(100vw - 2 * clamp(18px, 3vw, 24.6px)), min(45vw, 895px)" width="2200" height="1637" loading="lazy" decoding="async" alt="Dark kitchen with an island hob, fitted ovens and a mirrored splashback behind a white sink">
+            <img data-slot="garage-kitchen" data-frame="X1253-kitchen" src="media/X1253-kitchen-760.webp" srcset="media/X1253-kitchen-480.webp 480w, media/X1253-kitchen-760.webp 760w, media/X1253-kitchen-1200.webp 1200w, media/X1253-kitchen-1600.webp 1600w, media/X1253-kitchen-2200.webp 2200w" sizes="(max-width: 650px) and (min-resolution: 4dppx) calc((100vw - 36px) * 0.5), (max-width: 650px) and (min-resolution: 3dppx) calc((100vw - 36px) * 0.6667), (max-width: 820px) calc(100vw - 2 * clamp(18px, 3vw, 24.6px)), min(45.5vw, 570px)" width="2200" height="1637" loading="lazy" decoding="async" alt="Dark kitchen with an island hob, fitted ovens and a mirrored splashback behind a white sink">
           </figure>
           <figure>
             <figcaption>Utility refit near Steyning. The washing machine and sink fit along one wall.</figcaption>
@@ -272,7 +274,8 @@
         <a class="text-action" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20I%27m%20thinking%20about%20converting%20my%20garage.%20Town%3A%20" data-goatcounter-click="garage-conversions-whatsapp">WhatsApp</a>
       </div>
     </section>
-    <nav class="case-nav" aria-label="Project navigation">
+    <nav class="case-nav" aria-labelledby="garage-related-title">
+      <h2 id="garage-related-title">More projects and services</h2>
       <a href="case/highdown.html" class="case-previous"><span>Related project</span><span class="case-link-title">Highdown Hideaways lodge</span></a>
       <a href="structural.html" class="case-next"><span>Structural work</span><span class="case-link-title">Kitchen knock-throughs &amp; steelwork</span></a>
       <a href="work.html">All projects</a>

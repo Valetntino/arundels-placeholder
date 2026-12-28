@@ -237,7 +237,7 @@ body.work .work-ending { margin-block: clamp(26px, 3vw, 48px); }
   .structural-proof-reviews { padding-left: 12px; }
 }
 
-.finished-loft, .work-lodge-head, .work-lodge-pictures, .work-workshop {
+.finished-loft, .work-lodge-pictures, .work-workshop {
   display: grid;
   gap: clamp(16px, 2.7vw, 48px);
   align-items: start;
@@ -253,10 +253,9 @@ body.work .work-ending { margin-block: clamp(26px, 3vw, 48px); }
   margin-top: .7em;
 }
 .work-lodge-band { border-top: 1px solid var(--line); }
-.work-lodge-head { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
-.work-lodge-head .workshop-jump { margin: 0; justify-self: end; }
+.work-lodge-band .workshop-jump { display: inline-block; margin-bottom: 1em; }
 .work-lodge-pictures {
-  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
   margin-top: clamp(18px, 2vw, 36px);
 }
@@ -270,11 +269,10 @@ body.work .work-ending { margin-block: clamp(26px, 3vw, 48px); }
 .steel .steel-opening .worthing-pair { max-width: none; }
 
 @media (max-width: 760px) {
-  .finished-loft, .work-lodge-head, .work-lodge-pictures, .work-workshop {
+  .finished-loft, .work-lodge-pictures, .work-workshop {
     grid-template-columns: minmax(0, 1fr);
   }
   .work-workshop > div { grid-row: 1; }
-  .work-lodge-head .workshop-jump { justify-self: start; }
   .work .job-card.job-card-rear .job-card-text { padding-top: 10px; }
   .work .wall-detail { display: block; }
   .work .wall-detail img { margin-bottom: .45em; }

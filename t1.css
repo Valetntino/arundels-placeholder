@@ -425,6 +425,9 @@ figcaption { margin-top: 9px; }
   letter-spacing: normal;
 }
 .privacy .article-copy h2 + p { margin-top: .35em; }
+@media (min-width: 1600px) {
+  .privacy :is(.route-intro, .article-copy) { max-width: 64ch; }
+}
 .recovery.buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; }
 .action, .article-copy a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
 .site-footer { color: var(--muted); font-size: var(--caption-type); }
@@ -726,7 +729,7 @@ figcaption { margin-top: 9px; }
 .project-contact-actions .contact-email a { padding-bottom: 4px; }
 .project-contact-actions .contact-email span { overflow-wrap: normal; }
 .structural-email { min-width: min(100%, 265px); }
-:is(.steel, .garage) #project-enquiry h2 { margin-bottom: .55em; }
+:is(.steel, .garage, .chalet) #project-enquiry h2 { margin-bottom: .55em; }
 .chalet-gallery .chalet-finished { grid-column: 1 / -1; }
 
 /* The call button sits below the text about it, not against it; a service page's three links run down one edge. */
