@@ -273,6 +273,7 @@ body.work .work-ending { margin-block: clamp(26px, 3vw, 48px); }
     grid-template-columns: minmax(0, 1fr);
   }
   .work-workshop > div { grid-row: 1; }
+  .work .job-card-rear .job-card-inner { display: block; }
   .work .job-card.job-card-rear .job-card-text { padding-top: 10px; }
   .work .wall-detail { display: block; }
   .work .wall-detail img { margin-bottom: .45em; }
