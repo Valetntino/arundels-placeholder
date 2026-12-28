@@ -6,16 +6,9 @@ body.work .shell {
   padding-block: clamp(20px, 2.45vw, 38px) 0;
 }
 
-.work-a-head-top {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 14px 28px;
-}
-
 .work-a-head h1 { font-size: clamp(37px, 3.6vw, 68px); }
 .work-a-lead { max-width: 54ch; margin-top: 8px; color: var(--copy); }
-.work-a-trust { flex-shrink: 0; font-size: .9rem; }
+.work-a-trust { margin-top: 4px; font-size: .9rem; }
 
 .type-jump {
   margin-top: clamp(17px, 2.1vw, 28px);
@@ -185,6 +178,22 @@ body.work .work-ending { margin-block: clamp(26px, 3vw, 48px); }
 
 @media (min-width: 1600px) {
   .finished-lead-group { grid-template-columns: minmax(0, 650px) minmax(0, 510px) minmax(220px, 1fr); }
+
+  body.work .garage-layout {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) minmax(0, 1.25fr);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "title intro proof"
+      "title actions proof";
+    column-gap: clamp(28px, 3vw, 56px);
+    row-gap: 14px;
+  }
+  body.work .garage-layout > div { display: contents; }
+  body.work .garage-layout h2 { grid-area: title; margin-bottom: 0; }
+  body.work .garage-layout > div > p { grid-area: intro; margin-top: 0; }
+  body.work .garage-layout .garage-actions { grid-area: actions; margin-top: 0; }
+  body.work .garage-layout .garage-proof { grid-area: proof; padding-left: clamp(20px, 2vw, 32px); }
+  body.work .garage-layout .garage-proof blockquote { font-size: clamp(18px, 1.05vw, 22px); }
 }
 
 @media (min-width: 1200px) and (min-resolution: 1.9dppx) {
@@ -201,7 +210,6 @@ body.work .work-ending { margin-block: clamp(26px, 3vw, 48px); }
 }
 
 @media (max-width: 760px) {
-  .work-a-head-top { display: block; }
   .work-a-trust { display: inline-block; margin-top: 9px; }
 
   .type-jump { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -243,7 +251,7 @@ body.work .work-ending { margin-block: clamp(26px, 3vw, 48px); }
   align-items: start;
 }
 .finished-loft {
-  grid-template-columns: minmax(0, .76fr) minmax(0, 1.42fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, .94fr) minmax(0, 1.35fr) minmax(0, 1.507fr);
   align-items: center;
 }
 .finished-photo { display: block; min-width: 0; }
