@@ -63,8 +63,6 @@
 
 details:is(.footer-routes, .town-map, .local-examples) > summary {
   cursor: pointer;
-  width: fit-content;
-  font-weight: 600;
   padding-block: 10px;
 }
 

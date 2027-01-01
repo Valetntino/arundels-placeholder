@@ -555,3 +555,35 @@ main .price-note > .guide-price + .guide-price { margin-top: 10px; } .price-said
   .extension-card > .more { grid-row: 3; } .extension-card > .row-said { grid-row: 4; } .extension-card > .proof-fold { grid-row: 5; }
 }
 @media (min-width: 900px) { main .price-note > .price-said { grid-column: 2; } main .price-note > .guide-price + .guide-price { grid-row: 2; } }
+
+/* Everything that folds open: a quiet line of text and the same thin arrow as the menu, at the right. It turns over when open. */
+:is(.practical-answers, .front-answers, .nearby-routes, .letter-enquiry, .local-examples, .footer-routes) summary {
+  position: relative;
+  display: block;
+  min-height: 44px;
+  padding: 16px 44px 16px 0;
+  font-weight: 500;
+  line-height: 1.35;
+  list-style: none;
+  cursor: pointer;
+}
+:is(.practical-answers, .front-answers, .nearby-routes, .letter-enquiry, .local-examples, .footer-routes) summary::-webkit-details-marker { display: none; }
+:is(.practical-answers, .front-answers, .nearby-routes, .letter-enquiry, .local-examples, .footer-routes) summary::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  width: 8px;
+  height: 8px;
+  margin-top: -6px;
+  border: solid currentColor;
+  border-width: 0 1.7px 1.7px 0;
+  transform: rotate(45deg);
+  transition: transform .18s;
+}
+:is(.practical-answers, .front-answers, .nearby-routes, .letter-enquiry, .local-examples, .footer-routes) [open] > summary::after,
+:is(.front-answers, .nearby-routes, .letter-enquiry, .local-examples, .footer-routes)[open] > summary::after { margin-top: -2px; transform: rotate(225deg); }
+@media (hover: hover) { :is(.practical-answers, .front-answers, .nearby-routes, .letter-enquiry, .local-examples, .footer-routes) summary:hover { color: #b02a1b; } }
+/* One that stands alone keeps its arrow beside the words, as in the menu. */
+:is(.local-examples, .footer-routes, .nearby-routes) > summary { width: fit-content; padding: 11px 26px 11px 0; }
+@media (prefers-reduced-motion: reduce) { details > summary::after { transition: none; } }

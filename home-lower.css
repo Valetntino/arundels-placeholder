@@ -38,13 +38,6 @@
   border-block: 1px solid var(--line);
 }
 
-.front-answers > summary {
-  min-height: 44px;
-  padding-block: 11px;
-  font-weight: 620;
-  cursor: pointer;
-}
-
 .front .front-answers .facts,
 .front #reviews .front-answers > figure:first-of-type {
   margin-block: 6px 20px;

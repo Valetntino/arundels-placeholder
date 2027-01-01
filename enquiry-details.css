@@ -11,15 +11,6 @@
   border-bottom: 1px solid var(--line);
 }
 
-.practical-answers summary,
-.nearby-routes summary,
-.letter-enquiry summary {
-  min-height: 44px;
-  padding-block: 11px;
-  font-weight: 620;
-  cursor: pointer;
-}
-
 .practical-answers p {
   padding-bottom: 14px;
 }
@@ -80,12 +71,6 @@ main:has(:is(#letter-loft-months, #letter-loft-enquiry):target) :is(.loft-letter
 
 .loft-proof-default .btn + .more {
   margin-top: 12px;
-}
-
-/* A question that takes two lines keeps them under each other, beside the triangle. */
-.practical-answers summary {
-  padding-left: 1.15em;
-  text-indent: -1.15em;
 }
 
 @media (min-width: 900px) {
