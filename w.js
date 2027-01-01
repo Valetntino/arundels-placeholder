@@ -28,7 +28,7 @@
       img.removeAttribute("srcset");
       img.width = a.dataset.w; img.height = a.dataset.h;
       img.src = small.currentSrc || small.src;          // what is already on the page, at once
-      img.srcset = small.srcset; img.sizes = "100vw";   // then the sharp one
+      img.srcset = `${small.srcset}, ${a.href} ${a.dataset.w}w`; img.sizes = "100vw";   // then the sharp one
       img.alt = small.alt;
       $(".count").textContent = `${at + 1} of ${links.length}`;
       $(".cap").innerHTML = cap ? cap.innerHTML : "";
