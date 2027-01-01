@@ -18,199 +18,271 @@
 <meta property="og:image:alt" content="Photo of a job by Arundels Construction">
 <meta name="twitter:card" content="summary_large_image">
 <!-- /pass-on -->
-<link rel="stylesheet" href="../t1.css">
-<link rel="stylesheet" href="../project-layout.css">
-<style>
-  .town { --project-gap: clamp(24px, 3vw, 52px); --project-width: clamp(1360px, 73vw, 1792px); }
-  .town .shell { width: min(calc(100% - 2 * var(--edge)), var(--project-width)); }
-  .town h2 { font-size: clamp(25px, 2.4vw, 38px); line-height: 1.12; }
-  .town h3 { font-size: clamp(19px, 1.4vw, 23px); line-height: 1.25; }
-  .town h1, .town h2, .town h3 { text-wrap: balance; }
-  .town figure { margin: 0; }
-  .town figure img { display: block; width: 100%; height: auto; object-fit: cover; }
-  .town figcaption { margin-top: 8px; max-width: 60ch; }
-  .town figcaption a, .town dd a { color: var(--ink); }
-  .town-words > p { max-width: 46ch; margin-top: 14px; }
-  .town-words > .town-score { margin-top: 10px; font-size: 16px; }
-  .town-score a, .town-source a { display: inline-flex; align-items: center; min-height: 32px; color: var(--ink); }
-  .town-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
-  .town-actions .text-action { display: inline-flex; align-items: center; min-height: 44px; }
-  .town blockquote { color: var(--ink); line-height: 1.45; font-size: clamp(17px, 1.2vw, 20px); max-width: 50ch; }
-  .town-when { font-size: 14px; color: var(--muted); }
-  .town-band { background: var(--panel); padding-block: clamp(30px, 3.6vw, 62px); }
-  .town-source { margin-top: 26px; font-size: 15px; color: var(--muted); }
-  .town-asked { margin-block: var(--chapter-space); }
-  .town-asked dl { margin-top: 18px; display: grid; gap: 22px var(--project-gap); }
-  .town-asked dt { color: var(--ink); font-weight: 580; font-size: clamp(18px, 1.3vw, 21px); }
-  .town-asked dd { margin-top: 6px; max-width: 58ch; }
-  .town .project-contact h2 { margin-bottom: .5em; }
-  .town #project-enquiry .email-spelling { margin-top: 5px; }
-  @media (min-width: 821px) { .town-asked dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  .area-open { display: grid; gap: 28px var(--project-gap); padding-block: clamp(22px, 3.4vw, 76px) var(--chapter-space); }
-  .area-find a { display: flex; align-items: center; min-height: 44px; padding-block: 8px; border-top: 1px solid var(--line); color: var(--ink); font-size: clamp(18px, 1.5vw, 25px); font-weight: 560; line-height: 1.25; text-decoration: none; }
-  .area-find a:hover, .area-find a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
-  .area-rows { margin-top: 20px; }
-  .area-rows article { display: grid; gap: 8px var(--project-gap); padding-block: 20px; border-top: 1px solid var(--line); scroll-margin-top: 90px; }
-  .area-rows article:target { border-top-color: var(--brand-readable); }
-  .area-rows p + p { margin-top: 8px; }
-  .area-rows p { max-width: 60ch; }
-  .area-rows .area-link a { display: inline-flex; align-items: center; min-height: 32px; color: var(--ink); }
-  .area-rows .area-council { font-size: 15px; color: var(--muted); }
-  .area-rows figure { margin-top: 6px; max-width: 420px; }
-  .area-rows figure img { aspect-ratio: 3 / 2; }
-  @media (min-width: 821px) {
-    .area-open { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; }
-    .area-find { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--project-gap); grid-auto-flow: row; }
-    .area-find a { min-height: 58px; }
-    .area-rows article { grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr) minmax(0, .7fr) minmax(0, .8fr); align-items: start; }
-    .area-rows .area-council { margin-top: 0; }
-    .area-rows figure { margin-top: 0; }
-  }
-</style>
+<link rel="stylesheet" href="../w.css">
 <script defer src="../t1.js"></script>
+<script defer src="/letter-source.js"></script>
+<script defer src="../w.js"></script>
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta name="theme-color" content="#0e0f11">
+<meta name="theme-color" content="#ffffff">
 <link rel="preload" href="../fonts/inter-0.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://arundelconstruction.co.uk/areas-covered.php/">
-<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
+<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};if(f!=="letter")u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
 <script data-goatcounter="https://arundelconstruction.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
-<body class="town" id="top">
+<body class="rest p-areas-covered" id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <div class="mast-inner shell">
-    <a class="brand" href="../index.html" aria-label="Arundels Construction home">
-      <span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span>
-    </a>
+  <div class="mast-inner in">
+    <a class="brand" href="../index.html" aria-label="Arundels Construction home"><span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span></a>
     <nav class="primary-nav" aria-label="Main navigation">
+      <details class="what"><summary>What we do</summary><div>
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+      </div></details>
       <a href="../work.html">Work</a>
-      <a href="../structural.html">Structural work</a>
       <a href="../index.html#area">Where we work</a>
     </nav>
     <div class="header-actions">
-      <a class="header-quote" href="#project-enquiry">Ask for a quote</a>
-      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="areas-covered-call">Call</a>
+      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="areas-covered-call">Call<span class="num">&nbsp;07748 807313</span></a>
+      <a class="btn header-quote" href="#project-enquiry">Ask for a quote</a>
       <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">Menu</button>
     </div>
   </div>
   <nav id="site-menu" aria-label="Site menu" hidden>
+    <div class="two-by-two">
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+    </div>
     <a href="../work.html">Work</a>
-    <a href="../structural.html">Structural work</a>
-    <a href="../index.html#area">Where we work</a>
+    <a href="../areas-covered.php/#area-list">Where we work</a>
     <a href="#project-enquiry">Ask for a quote</a>
     <a href="tel:+447748807313" data-goatcounter-click="areas-covered-call">Call 07748 807313</a>
   </nav>
 </header>
+
 <main id="main">
-  <section class="shell area-open" aria-labelledby="town-title">
-    <div class="town-words">
-      <h1 id="town-title">Where we work</h1>
-      <p>We&rsquo;re based near Worthing and work in all these places. Find yours to see what we&rsquo;ve done there.</p>
-      <p class="town-score"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">9.88 out of 10 from 53 reviews on Checkatrade</a></p>
-      <p class="town-actions"><a class="outline-action" href="#project-enquiry">Ask about your job</a> <a class="text-action" href="tel:+447748807313" data-goatcounter-click="areas-call">Call 07748 807313</a></p>
-    </div>
-    <nav class="area-find" aria-label="Find your town">
-      <a href="#worthing">Worthing, Goring, Ferring and Findon</a>
-      <a href="#rustington">Rustington, East Preston and Angmering</a>
-      <a href="#littlehampton">Littlehampton</a>
-      <a href="#arundel">Arundel and the villages round it</a>
-      <a href="#bognor-regis">Bognor Regis</a>
-      <a href="#chichester">Chichester</a>
-      <a href="#lancing">Lancing and Sompting</a>
-      <a href="#steyning">Steyning, Bramber and Upper Beeding</a>
-      <a href="#storrington">Storrington and Pulborough</a>
-      <a href="#further">Further away</a>
-    </nav>
+  <section class="in open withpanel">
+      <div class="open-words">
+        <h1 id="town-title">Where we work</h1>
+        <p>We’re based near Worthing and work in all these places. Find yours to see what we’ve done there. Wherever you are, Tony comes to look, and the visit and the quote are free.</p>
+        <p class="more"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">9.88 out of 10 from 53 reviews on Checkatrade</a></p>
+        <a class="btn" href="#project-enquiry">Ask about your job</a>
+      </div>
+      <nav class="find" aria-label="Find your town">
+        <a href="#worthing">Worthing, Goring, Ferring and Findon</a>
+        <a href="#rustington">Rustington, East Preston and Angmering</a>
+        <a href="#littlehampton">Littlehampton</a>
+        <a href="#arundel">Arundel and the villages round it</a>
+        <a href="#barnham">Barnham, Yapton and Walberton</a>
+        <a href="#bognor-regis">Bognor Regis</a>
+        <a href="#chichester">Chichester</a>
+        <a href="#lancing">Lancing and Sompting</a>
+        <a href="#shoreham-by-sea">Shoreham-by-Sea</a>
+        <a href="#southwick">Southwick and Fishersgate</a>
+        <a href="#steyning">Steyning, Bramber, Upper Beeding and Henfield</a>
+        <a href="#storrington">Storrington and Pulborough</a>
+        <a href="#brighton">Hove and Brighton</a>
+        <a href="#further">Further away</a>
+      </nav>
   </section>
 
-  <section class="band town-band" aria-labelledby="area-list">
-    <div class="shell">
-      <h2 id="area-list">What we&rsquo;ve done, town by town</h2>
-      <div class="area-rows">
+  <section class="ends in job" aria-labelledby="area-list">
+    <h2 id="area-list">What we’ve done, town by town</h2>
+    <div class="areas">
       <article id="worthing">
         <h3>Worthing, Goring, Ferring and Findon</h3>
-        <div><p>A rear extension and new kitchen in West Worthing. A workshop in an Offington garden. A holiday lodge, built from the ground up. A kitchen opened into the living room.</p><p>In Goring and Ferring, a whole house refitted (August 2024) and a conservatory turned into an extension with a bathroom (October 2020).</p><p class="area-link"><a href="../extensions-worthing.html">Extensions in Worthing</a></p></div>
-        <p class="area-council">Planning: Adur &amp; Worthing councils. Arun for Ferring. Findon village is in the national park.</p>
-        <figure><img src="../media/X0234-760.webp" srcset="../media/X0234-480.webp 480w, ../media/X0234-760.webp 760w, ../media/X0234-1520.webp 1520w" sizes="(max-width: 820px) calc(100vw - 36px), 280px" width="1520" height="1080" loading="lazy" decoding="async" alt="Long garden workshop clad in pale green boards"><figcaption>The Offington workshop</figcaption></figure>
+        <div class="words">
+        <p>A rear extension and new kitchen in West Worthing. A workshop in an Offington garden. A holiday lodge, built from the ground up. A kitchen opened into the living room. A black car port near Findon (November 2026).</p>
+        <p class="more"><a href="../car-ports.html">Car ports, with the one near Findon</a></p>
+        <p>In Goring and Ferring, a whole house refitted (August 2024) and a conservatory turned into an extension with a bathroom (October 2020).</p>
+        <p class="more"><a href="../extensions-worthing.html">Extensions in Worthing</a></p>
+        <p class="src">Planning: Adur &amp; Worthing councils. Arun for Ferring. Findon village is in the national park.</p>
+        </div>
+        <figure>
+        <a class="zoom" href="../media/X0234-2880.webp" data-w="2880" data-h="2042"><img src="../media/X0234-760.webp" srcset="../media/X0234-480.webp 480w, ../media/X0234-760.webp 760w, ../media/X0234-1520.webp 1520w, ../media/X0234-2375.webp 2375w, ../media/X0234-2880.webp 2880w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, 22vw" width="2880" height="2042" loading="lazy" decoding="async" alt="Long garden workshop clad in pale green boards"></a>
+        <figcaption>The Offington workshop</figcaption>
+      </figure>
       </article>
       <article id="rustington">
         <h3>Rustington, East Preston and Angmering</h3>
-        <div><p>An extension (spring 2024). A kitchen moved to face the garden (March 2024). A hall, stairs and bedroom plastered (October 2025). A wall taken out (May 2022).</p><p class="area-link"><a href="../rustington.php/">Our work in Rustington</a></p></div>
-        <p class="area-council">Planning: Arun council</p>
+        <div class="words">
+        <p>An extension (spring 2024). A kitchen moved to face the garden (March 2024). A hall, stairs and bedroom plastered (October 2025). A wall taken out (May 2022).</p>
+        <p class="more"><a href="../rustington.php/">Our work in Rustington</a></p>
+        <p class="src">Planning: Arun council</p>
+        </div>
       </article>
       <article id="littlehampton">
         <h3>Littlehampton</h3>
-        <div><p>More of our reviews come from here than from anywhere else: lofts, extensions, walls, kitchens and bathrooms.</p><p class="area-link"><a href="../littlehampton.php/">Our work in Littlehampton</a></p></div>
-        <p class="area-council">Planning: Arun council</p>
-        <figure><img src="../media/P014-760.webp" srcset="../media/P014-480.webp 480w, ../media/P014-760.webp 760w, ../media/P014-1200.webp 1200w" sizes="(max-width: 820px) calc(100vw - 36px), 280px" width="1200" height="796" loading="lazy" decoding="async" alt="Green-clad dormer on a brick chalet, framed by apple blossom"><figcaption>A chalet loft in Littlehampton</figcaption></figure>
+        <div class="words">
+        <p>More of our reviews come from here than from anywhere else: lofts, extensions, walls, kitchens and bathrooms.</p>
+        <p class="more"><a href="../littlehampton.php/">Our work in Littlehampton</a></p>
+        <p class="src">Planning: Arun council</p>
+        </div>
+        <figure>
+        <a class="zoom" href="../media/P014-2200.webp" data-w="2200" data-h="1460"><img src="../media/P014-760.webp" srcset="../media/P014-480.webp 480w, ../media/P014-760.webp 760w, ../media/P014-1200.webp 1200w, ../media/P014-1600.webp 1600w, ../media/P014-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, 22vw" width="2200" height="1460" loading="lazy" decoding="async" alt="Green-clad dormer on a brick chalet, framed by apple blossom"></a>
+        <figcaption>A chalet loft in Littlehampton</figcaption>
+      </figure>
       </article>
       <article id="arundel">
         <h3>Arundel and the villages round it</h3>
-        <div><p>A big chimney and an inside wall taken out (February 2026). A rear extension (November 2025). A whole house refurbished (November 2024). A new driveway and some work in the kitchen for somebody whose house we&rsquo;d renovated two years before (August 2026).</p><p>Roof and walls repaired with a structural engineer, for owners who were afraid of losing their sale (August 2025).</p><p class="area-link"><a href="../renovations.php/">Doing up a whole house</a></p></div>
-        <p class="area-council">Planning: Arun council. Part of the area is in the national park.</p>
+        <div class="words">
+        <p>A big chimney and an inside wall taken out (February 2026). A rear extension (November 2025). A whole house refurbished (November 2024). A new driveway and some work in the kitchen for somebody whose house we’d renovated two years before (August 2026).</p>
+        <p>Roof and walls repaired with a structural engineer, for owners who were afraid of losing their sale (August 2025).</p>
+        <p class="more"><a href="../extensions-arundel.html">House extensions in Arundel</a></p>
+        <p class="more"><a href="../renovations.php/">Doing up a whole house</a></p>
+        <p class="src">Planning: Arun council. Part of the area is in the national park.</p>
+        </div>
+      </article>
+      <article id="barnham">
+        <h3>Barnham, Yapton and Walberton</h3>
+        <div class="words">
+        <p>An extension on the back of a house near Barnham, nine and a half weeks from the digger to the paint outside (June to August 2025).</p>
+        <p class="more"><a href="/extensions.php/">See it go up, day by day</a></p>
+        <p class="src">Planning: Arun council. It said yes to 31 of the 34 extensions, lofts and porches it answered round here last year. <a href="/extensions.php/#nearer-barnham">Would you have to ask?</a></p>
+        </div>
       </article>
       <article id="bognor-regis">
         <h3>Bognor Regis</h3>
-        <div><p>A porch knocked down, new cladding and a new front door (August 2023). A balcony and a bay window (July 2022). A bathroom (January 2020).</p><p class="area-link"><a href="../bognor-regis.php/">Garage conversions in Bognor Regis</a></p></div>
-        <p class="area-council">Planning: Arun council</p>
+        <div class="words">
+        <p>A porch knocked down, new cladding and a new front door (August 2023). A balcony and a bay window (July 2022). A bathroom (January 2020).</p>
+        <p class="more"><a href="/bognor-regis.php/">Garage conversions in Bognor Regis</a></p>
+        <p class="more"><a href="/extensions.php/">An extension a few miles away, day by day</a></p>
+        <p class="src">Planning: Arun council</p>
+        </div>
       </article>
       <article id="chichester">
         <h3>Chichester</h3>
-        <div><p>A garage turned into an office (October 2021).</p><p class="area-link"><a href="../extensions.php/">An extension near Chichester, day by day</a></p><p class="area-link"><a href="../garage-conversions.html">How we convert garages</a></p></div>
-        <p class="area-council">Planning: Chichester council</p>
+        <div class="words">
+        <p>An extension in Barnham, between here and Bognor Regis (summer 2025). A garage turned into an office (October 2021).</p>
+        <p class="more"><a href="/extensions.php/">An extension near Chichester, day by day</a></p>
+        <p class="more"><a href="../garage-conversions.html">How we convert garages</a></p>
+        <p class="src">Planning: Chichester council. Arun for Barnham.</p>
+        </div>
+        <figure>
+        <a class="zoom" href="../media/barnham-22-august-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-22-august-760.webp" srcset="../media/barnham-22-august-480.webp 480w, ../media/barnham-22-august-760.webp 760w, ../media/barnham-22-august-1200.webp 1200w, ../media/barnham-22-august-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, 22vw" width="2200" height="1467" loading="lazy" decoding="async" alt="Cream flat-roofed extension with a window and a glazed door on the back of a brick house"></a>
+        <figcaption>The Barnham extension, August 2025</figcaption>
+      </figure>
       </article>
       <article id="lancing">
         <h3>Lancing and Sompting</h3>
-        <div><p>An extension (March 2020). You&rsquo;re next door to Worthing, so our newer extensions are a short way off.</p><p class="area-link"><a href="../extensions-worthing.html">See the ones in Worthing</a></p></div>
-        <p class="area-council">Planning: Adur &amp; Worthing councils</p>
+        <div class="words">
+        <p>An extension (March 2020). You’re next door to Worthing, so our newer extensions are a short way off.</p>
+        <p class="more"><a href="../extensions-lancing.html">House extensions in Lancing</a></p>
+        <p class="src">Planning: Adur &amp; Worthing councils</p>
+        </div>
+      </article>
+      <article id="shoreham-by-sea">
+        <h3>Shoreham-by-Sea</h3>
+        <div class="words">
+        <p>Extensions, lofts, kitchens and walls taken out. Near you, towards Steyning, we built a porch and a side extension on one house (January 2020).</p>
+        <p class="more"><a href="../extensions-shoreham.html">House extensions in Shoreham-by-Sea</a></p>
+        <p class="src">Planning: Adur &amp; Worthing councils</p>
+        </div>
+      </article>
+      <article id="southwick">
+        <h3>Southwick and Fishersgate</h3>
+        <div class="words">
+        <p>Extensions, lofts, kitchens and walls taken out. Tony comes over to look.</p>
+        <p class="more"><a href="../extensions-southwick.html">House extensions in Southwick</a></p>
+        <p class="src">Planning: Adur &amp; Worthing councils</p>
+        </div>
       </article>
       <article id="steyning">
-        <h3>Steyning, Bramber and Upper Beeding</h3>
-        <div><p>A porch on the front and an extension on the side of one house (January 2020). A utility room refitted near Steyning.</p></div>
-        <p class="area-council">Planning: Horsham council</p>
-        <figure><img src="../media/X0410-utility-760.webp" srcset="../media/X0410-utility-480.webp 480w, ../media/X0410-utility-760.webp 760w, ../media/X0410-utility-1200.webp 1200w" sizes="(max-width: 820px) calc(100vw - 36px), 280px" width="1200" height="900" loading="lazy" decoding="async" alt="White utility room with a deep sink and a washing machine under the worktop"><figcaption>The utility room near Steyning</figcaption></figure>
+        <h3>Steyning, Bramber, Upper Beeding and Henfield</h3>
+        <div class="words">
+        <p>A porch on the front and an extension on the side of one house (January 2020). A utility room near Ashurst, with a window turned into the back door (September 2026).</p>
+        <p class="more"><a href="../builders-steyning.html">Our work near Steyning and Henfield</a></p>
+        <p class="src">Planning: Horsham council</p>
+        </div>
+        <figure>
+        <a class="zoom" href="../media/X0410-utility-2200.webp" data-w="2200" data-h="1679"><img src="../media/X0410-utility-760.webp" srcset="../media/X0410-utility-480.webp 480w, ../media/X0410-utility-760.webp 760w, ../media/X0410-utility-1200.webp 1200w, ../media/X0410-utility-1600.webp 1600w, ../media/X0410-utility-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, 22vw" width="2200" height="1679" loading="lazy" decoding="async" alt="White utility room with a deep sink and a washing machine under the worktop"></a>
+        <figcaption>The utility room near Steyning</figcaption>
+      </figure>
       </article>
       <article id="storrington">
         <h3>Storrington and Pulborough</h3>
-        <div><p>A new kitchen (January 2024).</p></div>
-        <p class="area-council">Planning: Horsham council</p>
+        <div class="words">
+        <p>A hall and shower room built on near Pulborough (July to September 2024). A new kitchen (January 2024).</p>
+        <p class="more"><a href="../builders-storrington.html">Our work near Storrington and Pulborough</a></p>
+        <p class="src">Planning: Horsham council. The villages along the Downs are in the national park.</p>
+        </div>
+      </article>
+      <article id="brighton">
+        <h3>Hove and Brighton</h3>
+        <div class="words">
+        <p>An old kitchen changed for a new one in north Brighton, in about two weeks (June 2026).</p>
+        <p class="more"><a href="../kitchens.html">See it on our kitchens page</a></p>
+        <p class="src">Planning: Brighton &amp; Hove council</p>
+        </div>
       </article>
       <article id="further">
         <h3>Further away</h3>
-        <div><p>A large rear extension near Haywards Heath (February 2021) and an extension in Godalming (March 2022). A house done up near Croydon (February 2025). Damp and roof repairs in Dulwich (January 2024). Bathrooms near Fareham (October 2022). Steels for an opening on the Isle of Wight (May 2023).</p>
-        <p>If your town isn&rsquo;t here, tell Tony where you are and what the job is.</p></div>
+        <div class="words">
+        <p>A large rear extension near Haywards Heath (February 2021) and an extension in Godalming (March 2022). A house done up near Croydon (February 2025). Damp and roof repairs in Dulwich (January 2024). Bathrooms near Fareham (October 2022). Steels for an opening on the Isle of Wight (May 2023).</p>
+        <p>If your town isn’t here, tell Tony where you are and what the job is.</p>
+        
+        </div>
       </article>
-      </div>
-      <p class="town-source">Most of these come from customers&rsquo; reviews. We&rsquo;ve gone by their postcode, which can take in the villages nearby, and by the month they wrote. <a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">Read all our reviews on Checkatrade</a></p>
     </div>
+    <div class="after"><p>Most of these come from customers’ reviews. We’ve gone by their postcode, which can take in the villages nearby, and by the month they wrote. <a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">Read all our reviews on Checkatrade</a></p></div>
   </section>
 
-  <div class="shell case-ending work-ending">
-    <section id="project-enquiry" class="project-contact" aria-labelledby="town-enquiry-title">
+  <section id="project-enquiry" class="pale" aria-labelledby="town-enquiry-title">
+    <div class="in ask">
       <div>
         <h2 id="town-enquiry-title">Ask about your town</h2>
-        <p>Tell Tony where you are and what you want done. A photo helps. You don&rsquo;t need drawings.</p>
+        <p>Tell Tony where you are and what you want done. A photo helps. You don’t need drawings.</p>
+        <p>Tony answers the phone himself and comes out quickly to look.</p>
       </div>
-      <div class="project-contact-actions">
-        <a class="outline-action" href="tel:+447748807313" data-goatcounter-click="areas-call">Call 07748 807313</a>
-        <div class="contact-email">
-          <a class="text-action" href="mailto:info@arundelconstruction.co.uk?subject=Building%20enquiry%3A%20do%20you%20work%20in%20my%20town%3F&amp;body=Town%3A%0D%0AWhat%20would%20you%20like%20done%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20photo%20if%20you%20can." data-goatcounter-click="areas-email">Email <span>info@arundelconstruction.co.uk</span></a>
-          <p class="email-spelling">Our email address uses &ldquo;arundel&rdquo; without the s.</p>
+      <div class="ways">
+        <a class="btn" href="tel:+447748807313" data-goatcounter-click="areas-call">Call 07748 807313</a>
+        <a class="btn line" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20do%20you%20work%20in%20" data-goatcounter-click="areas-whatsapp">WhatsApp Tony</a>
+        <p>We’re Arundels, with an s. Our email and website are “arundel”, without the s.</p>
+        <div class="mail">
+          <a href="mailto:info@arundelconstruction.co.uk?subject=Building%20enquiry%3A%20do%20you%20work%20in%20my%20town%3F&amp;body=Town%3A%0D%0AWhat%20would%20you%20like%20done%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20photo%20if%20you%20can." data-goatcounter-click="areas-email"><span id="email-address">info@arundelconstruction.co.uk</span></a>
+          <button class="copy-email" type="button" aria-label="Copy email address" hidden>Copy</button>
         </div>
-        <a class="text-action" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20do%20you%20work%20in%20" data-goatcounter-click="areas-whatsapp">WhatsApp</a>
+        <p class="copy-status" role="status"></p>
       </div>
-    </section>
-    <nav class="case-nav" aria-label="More of our work">
-      <a href="../loft-conversions.php/" class="case-previous"><span>If you need another bedroom</span><span class="case-link-title">Loft conversions</span></a>
-      <a href="../renovations.php/" class="case-next"><span>If it all needs doing</span><span class="case-link-title">House renovations</span></a>
-      <a href="../work.html">All projects</a>
-    </nav>
-  </div>
+    </div>
+  </section>
 </main>
-<footer class="site-footer band"><div class="shell footer-inner">
-<div><p>Arundels Construction (Sussex) Limited. Registered in England and Wales, company number 17292291.</p></div><a href="../privacy.html">Privacy &amp; registered office</a>
-</div></footer>
+
+<footer class="foot">
+  <div class="in">
+    <nav aria-label="All kinds of work">
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+      <a href="../work.html">All our work</a>
+      <a href="../areas-covered.php/">Towns we cover</a>
+      <a href="../about-us.php/">Who we are</a>
+      <a href="../extensions-worthing.html">Extensions in Worthing</a>
+    </nav>
+    <div class="small">
+      <p>We’re Arundels Construction (Sussex) Limited, registered in England and Wales, company number 17292291. Registered office: Basepoint Business Centre, Little High Street, Shoreham-by-Sea, West Sussex, BN43&nbsp;5EG.</p>
+      <a href="../privacy.html">Privacy</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

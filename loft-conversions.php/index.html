@@ -18,206 +18,245 @@
 <meta property="og:image:alt" content="Photo of a job by Arundels Construction">
 <meta name="twitter:card" content="summary_large_image">
 <!-- /pass-on -->
-<link rel="stylesheet" href="../t1.css">
-<link rel="stylesheet" href="../project-layout.css">
-<style>
-  .town { --project-gap: clamp(24px, 3vw, 52px); --project-width: clamp(1360px, 73vw, 1792px); }
-  .town .shell { width: min(calc(100% - 2 * var(--edge)), var(--project-width)); }
-  .town h2 { font-size: clamp(25px, 2.4vw, 38px); line-height: 1.12; }
-  .town h3 { font-size: clamp(19px, 1.4vw, 23px); line-height: 1.25; }
-  .town h1, .town h2, .town h3 { text-wrap: balance; }
-  .town figure { margin: 0; }
-  .town figure img { display: block; width: 100%; height: auto; object-fit: cover; }
-  .town figcaption { margin-top: 8px; max-width: 60ch; }
-  .town figcaption a, .town dd a { color: var(--ink); }
-  .town-words > p { max-width: 46ch; margin-top: 14px; }
-  .town-words > .town-score { margin-top: 10px; font-size: 16px; }
-  .town-score a, .town-source a { display: inline-flex; align-items: center; min-height: 32px; color: var(--ink); }
-  .town-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
-  .town-actions .text-action { display: inline-flex; align-items: center; min-height: 44px; }
-  .town blockquote { color: var(--ink); line-height: 1.45; font-size: clamp(17px, 1.2vw, 20px); max-width: 50ch; }
-  .town-when { font-size: 14px; color: var(--muted); }
-  .town-band { background: var(--panel); padding-block: clamp(30px, 3.6vw, 62px); }
-  .town-source { margin-top: 26px; font-size: 15px; color: var(--muted); }
-  .town-asked { margin-block: var(--chapter-space); }
-  .town-asked dl { margin-top: 18px; display: grid; gap: 22px var(--project-gap); }
-  .town-asked dt { color: var(--ink); font-weight: 580; font-size: clamp(18px, 1.3vw, 21px); }
-  .town-asked dd { margin-top: 6px; max-width: 58ch; }
-  .town .project-contact h2 { margin-bottom: .5em; }
-  .town #project-enquiry .email-spelling { margin-top: 5px; }
-  @media (min-width: 821px) { .town-asked dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  .loft-open { display: grid; gap: 30px var(--project-gap); padding-top: clamp(22px, 2.8vw, 58px); }
-  .loft-do { background: var(--panel); padding: 20px clamp(18px, 2.4vw, 44px) 24px; }
-  .loft-do p { margin-top: 14px; max-width: 58ch; }
-  .loft-do .loft-roof { margin-top: 10px; max-width: 760px; }
-  .roof-m { font-size: 30px; }
-  .roof-l { font-size: 31px; }
-  .loft-roof svg { display: block; width: 100%; height: auto; font-family: inherit; }
-  .loft-done { margin-block: var(--chapter-space); }
-  .loft-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 12px; margin-top: 18px; }
-  .loft-strip figure:first-child { grid-column: 1 / -1; }
-  .loft-strip figure:first-child img { aspect-ratio: 4 / 3; }
-  .loft-strip figure:not(:first-child) img { aspect-ratio: 4 / 5; }
-  .loft-check { display: grid; gap: 18px var(--project-gap); }
-  .loft-check dl > div { padding-block: 14px; border-top: 1px solid var(--line); }
-  .loft-check dt { color: var(--ink); font-weight: 580; font-size: clamp(18px, 1.3vw, 21px); }
-  .loft-check dd { margin-top: 4px; max-width: 62ch; }
-  .loft-said { margin-block: var(--chapter-space); }
-  .loft-said > div { display: grid; gap: 28px var(--project-gap); margin-top: 20px; }
-  .loft-said article > * + * { margin-top: 8px; }
-  @media (min-width: 821px) {
-    .roof-m { font-size: 26px; }
-    .roof-l { font-size: 22px; }
-    .loft-open { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: start; }
-    .loft-strip { grid-template-columns: 1.5fr .72fr 1.2fr; }
-    .loft-strip figure:first-child { grid-column: auto; }
-    .loft-strip figure img, .loft-strip figure:first-child img, .loft-strip figure:not(:first-child) img { aspect-ratio: auto; height: clamp(300px, 27vw, 560px); }
-    .loft-check { grid-template-columns: 1fr 1.7fr; align-items: start; }
-    .loft-check h2 { max-width: 14ch; }
-    .loft-said > div { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  }
-</style>
+<link rel="stylesheet" href="../w.css">
+<link rel="stylesheet" href="../mend.css">
 <script defer src="../t1.js"></script>
+<script defer src="/letter-source.js"></script>
+<script defer src="../w.js"></script>
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta name="theme-color" content="#0e0f11">
+<meta name="theme-color" content="#ffffff">
 <link rel="preload" href="../fonts/inter-0.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://arundelconstruction.co.uk/loft-conversions.php/">
-<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
+<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};if(f!=="letter")u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
 <script data-goatcounter="https://arundelconstruction.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
-<body class="town" id="top">
+<body class="rest p-loft-conversions" id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <div class="mast-inner shell">
-    <a class="brand" href="../index.html" aria-label="Arundels Construction home">
-      <span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span>
-    </a>
+  <div class="mast-inner in">
+    <a class="brand" href="../index.html" aria-label="Arundels Construction home"><span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span></a>
     <nav class="primary-nav" aria-label="Main navigation">
+      <details class="what"><summary>What we do</summary><div>
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+      </div></details>
       <a href="../work.html">Work</a>
-      <a href="../structural.html">Structural work</a>
       <a href="../index.html#area">Where we work</a>
     </nav>
     <div class="header-actions">
-      <a class="header-quote" href="#project-enquiry">Ask for a quote</a>
-      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="loft-conversions-call">Call</a>
+      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="loft-conversions-call">Call<span class="num">&nbsp;07748 807313</span></a>
+      <a class="btn header-quote" href="#project-enquiry">Ask for a quote</a>
       <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">Menu</button>
     </div>
   </div>
   <nav id="site-menu" aria-label="Site menu" hidden>
+    <div class="two-by-two">
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+    </div>
     <a href="../work.html">Work</a>
-    <a href="../structural.html">Structural work</a>
-    <a href="../index.html#area">Where we work</a>
+    <a href="../areas-covered.php/#area-list">Where we work</a>
     <a href="#project-enquiry">Ask for a quote</a>
     <a href="tel:+447748807313" data-goatcounter-click="loft-conversions-call">Call 07748 807313</a>
   </nav>
 </header>
+
 <main id="main">
-  <section class="shell loft-open" aria-labelledby="town-title">
-    <div class="town-words">
-      <h1 id="town-title">Loft conversions in Bognor Regis, Chichester and Worthing</h1>
-      <p>We&rsquo;re based near Worthing and work along the coast to Bognor Regis and Chichester. The lofts we can show you are in Littlehampton, between Worthing and Bognor Regis, and three customers there have reviewed theirs. Tony comes to look and gives you the price. Luca runs the job with our regular crew.</p>
-      <p class="town-score"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">9.88 out of 10 from 53 reviews on Checkatrade</a></p>
-      <p class="town-actions"><a class="outline-action" href="#project-enquiry">Ask about your loft</a> <a class="text-action" href="tel:+447748807313" data-goatcounter-click="lofts-call">Call 07748 807313</a></p>
-    </div>
-    <div class="loft-do">
-      <h2 id="loft-do">Will your loft do?</h2>
-      <figure class="loft-roof"><svg viewBox="0 0 640 372" role="img" aria-labelledby="roof-t">
+  <section class="in open withpanel loft-opening">
+      <div class="open-words">
+        <h1 id="town-title">Loft conversions in Bognor Regis, Chichester and Worthing</h1>
+        <p>Two dormers and a new stair made this room in <a href="../case/chalet-loft.html">a Littlehampton loft</a>. We also work near Barnham and along the coast. Tony visits and quotes for free.</p>
+        <p class="more"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">9.88 out of 10 from 53 reviews on Checkatrade</a></p>
+        <a class="btn" href="#project-enquiry">Ask about your loft</a>
+      </div>
+      <div class="loft-opening-photo"><figure>
+        <a class="zoom" href="../media/D112-room-2200.webp" data-w="2200" data-h="1630"><img src="../media/D112-room-760.webp" srcset="../media/D112-room-480.webp 480w, ../media/D112-room-760.webp 760w, ../media/D112-room-1200.webp 1200w, ../media/D112-room-1600.webp 1600w, ../media/D112-room-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="2200" height="1630" loading="lazy" decoding="async" alt="Finished loft room with a sloping ceiling, a window, a radiator and grey carpet"></a>
+        <figcaption>The finished loft room in Littlehampton, plastered and carpeted.</figcaption>
+      </figure></div>
+  </section>
+<section class="in job loft-fit" aria-labelledby="loft-do"><div class="panel roof">
+        <h2 id="loft-do">Will your loft do?</h2>
+        <svg viewBox="0 0 640 372" role="img" aria-labelledby="roof-t">
           <title id="roof-t">A roof cut through the middle. An arrow runs from the top of the joists up to the ridge.</title>
-          <g fill="none" stroke="var(--muted)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-            <path d="M28 262 L320 44 L612 262"/><path d="M84 262 V360 M556 262 V360"/>
-          </g>
-          <g stroke="var(--ink)" stroke-width="8" stroke-linecap="butt"><path d="M66 266 H574"/></g>
+          <g fill="none" stroke="#7b8386" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M28 262 L320 44 L612 262"/><path d="M84 262 V360 M556 262 V360"/></g>
+          <g stroke="var(--ink)" stroke-width="8"><path d="M66 266 H574"/></g>
           <rect x="311" y="38" width="18" height="26" fill="var(--ink)"/>
-          <g stroke="var(--brand-readable)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M320 80 V250 M309 94 L320 78 L331 94 M309 236 L320 252 L331 236"/></g>
-          <g class="roof-m" fill="var(--ink)" font-weight="560"><text x="338" y="233">2.2 metres?</text></g>
-          <g class="roof-l" fill="var(--copy)"><text x="352" y="50">ridge</text><text x="100" y="306">top of the joists</text></g>
-        </svg></figure>
-      <p>Measure from the top of the joists up to the ridge, the timber along the very top. Most people work to about 2.2 metres. The new floor and the insulation have to come out of that. If yours is lower, send Tony the figure before you give up on it.</p>
+          <g stroke="var(--red)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M320 80 V250 M309 94 L320 78 L331 94 M309 236 L320 252 L331 236"/></g>
+          <g fill="var(--ink)" font-weight="620" font-size="27"><text x="338" y="233">2.2 metres?</text></g>
+          <g fill="var(--soft)" font-size="23"><text x="352" y="50">ridge</text><text x="100" y="306">top of the joists</text></g>
+        </svg>
+        <p>Measure from the top of the joists up to the ridge, the timber along the very top. Most people work to about 2.2 metres. The new floor and the insulation have to come out of that. If yours is lower, send Tony the figure before you give up on it.</p>
+      </div>
+  </section>
+
+  <section class="in job told" aria-labelledby="loft-done">
+    <div class="top-words">
+      <h2 id="loft-done">A dark roof in January, a carpeted room by May</h2>
+      <p>This is a brick chalet in Littlehampton. Two dormers made the space up there, and a proper staircase goes up to it.</p>
+    </div>
+    <div class="row even crop" style="--cols:1fr 1fr">
+      <figure>
+        <a class="zoom" href="../media/chalet-16-january-2200.webp" data-w="2200" data-h="1599"><img src="../media/chalet-16-january-760.webp" srcset="../media/chalet-16-january-480.webp 480w, ../media/chalet-16-january-760.webp 760w, ../media/chalet-16-january-1200.webp 1200w, ../media/chalet-16-january-1600.webp 1600w, ../media/chalet-16-january-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="2200" height="1599" loading="lazy" decoding="async" alt="Old roof space with boards laid over the joists, steel posts and a window at the far end"></a>
+        <figcaption><b>16 January 2023</b> The old roof space, with the first steel posts in.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/D112-room-2200.webp" data-w="2200" data-h="1630"><img src="../media/D112-room-760.webp" srcset="../media/D112-room-480.webp 480w, ../media/D112-room-760.webp 760w, ../media/D112-room-1200.webp 1200w, ../media/D112-room-1600.webp 1600w, ../media/D112-room-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="2200" height="1630" loading="lazy" decoding="async" alt="Finished loft room with a sloping ceiling, a window, a radiator and grey carpet"></a>
+        <figcaption><b>By May</b> The new room in the same roof, plastered and carpeted.</figcaption>
+      </figure>
+    </div>
+    <div class="row even three" style="--cols:1.333fr 1.333fr 0.750fr">
+      <figure>
+        <a class="zoom" href="../media/chalet-24-january-2200.webp" data-w="2200" data-h="1650"><img src="../media/chalet-24-january-760.webp" srcset="../media/chalet-24-january-480.webp 480w, ../media/chalet-24-january-760.webp 760w, ../media/chalet-24-january-1200.webp 1200w, ../media/chalet-24-january-1600.webp 1600w, ../media/chalet-24-january-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 36vw, 609px" width="2200" height="1650" loading="lazy" decoding="async" alt="Timber frame of a dormer standing up out of an old tiled roof, with a blue sheet beside it"></a>
+        <figcaption><b>24 January</b> Eight days later the frame of one dormer was up.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/D126-2800.webp" data-w="2800" data-h="2100"><img src="../media/D126-720.webp" srcset="../media/D126-720.webp 720w, ../media/D126-800.webp 800w, ../media/D126-1200.webp 1200w, ../media/D126-2400.webp 2400w, ../media/D126-2800.webp 2800w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 30vw, (max-width: 760px) and (min-resolution: 2.5dppx) 39vw, (max-width: 760px) 58vw, (max-width: 1680px) 36vw, 609px" width="2800" height="2100" loading="lazy" decoding="async" alt="Brick chalet with two new dormers clad in pale green boards"></a>
+        <figcaption><b>16 May</b> The scaffold was down and both dormers were done.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/D114-2200.webp" data-w="2200" data-h="2933"><img src="../media/D114-760.webp" srcset="../media/D114-420.webp 420w, ../media/D114-480.webp 480w, ../media/D114-760.webp 760w, ../media/D114-1200.webp 1200w, ../media/D114-1520.webp 1520w, ../media/D114-1600.webp 1600w, ../media/D114-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 17vw, (max-width: 760px) and (min-resolution: 2.5dppx) 21vw, (max-width: 760px) 32vw, (max-width: 1680px) 20vw, 342px" width="2200" height="2933" loading="lazy" decoding="async" alt="New timber stairs with carpeted treads going up past a white wall"></a>
+        <figcaption>The new stairs, going up to it.</figcaption>
+      </figure>
+    </div>
+    <div class="split then">
+      <div class="words">
+        <p>Steel posts and a beam hold up this roof. We clad the dormers, fitted the stairs and took the room through to plaster and carpet.</p>
+        <p class="more"><a href="../case/chalet-loft.html#loft-months">See this loft month by month</a></p>
+      </div>
+      <div class="words">
+        <p>Does yours look like that first photo? Put your head through the hatch, take one with the light on and send it to Tony.</p>
+        <a class="btn" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20here%27s%20a%20photo%20inside%20our%20loft.%20We%27d%20like%20to%20make%20a%20room%20up%20there.%20We%27re%20in%20" data-goatcounter-click="lofts-photo-whatsapp">WhatsApp Tony a photo</a>
+      </div>
     </div>
   </section>
 
-  <section class="shell loft-done" aria-labelledby="loft-done">
-    <h2 id="loft-done">One we finished in Littlehampton</h2>
-    <div class="loft-strip">
-      <figure><img src="../media/D126-800.webp" srcset="../media/D126-720.webp 720w, ../media/D126-800.webp 800w, ../media/D126-1200.webp 1200w, ../media/D126-2400.webp 2400w" sizes="(max-width: 820px) calc(100vw - 36px), 44vw" width="2400" height="1800" loading="lazy" decoding="async" alt="Brick chalet with two new dormers clad in pale green boards"><figcaption>The new dormers give this chalet more room under the roof.</figcaption></figure>
-      <figure><img src="../media/D114-760.webp" srcset="../media/D114-480.webp 480w, ../media/D114-760.webp 760w, ../media/D114-1200.webp 1200w" sizes="(max-width: 820px) 46vw, 24vw" width="1200" height="1600" loading="lazy" decoding="async" alt="New timber stairs with carpeted treads going up past a white wall"><figcaption>The new stairs, going up to it.</figcaption></figure>
-      <figure><img src="../media/D112-room-760.webp" srcset="../media/D112-room-480.webp 480w, ../media/D112-room-760.webp 760w, ../media/D112-room-1200.webp 1200w, ../media/D112-room-1600.webp 1600w" sizes="(max-width: 820px) 46vw, 30vw" width="1600" height="1185" loading="lazy" decoding="async" alt="Finished loft room with a sloping ceiling, a window, a radiator and grey carpet"><figcaption>The new room, plastered and carpeted. <a href="../case/chalet-loft.html">See the whole job</a></figcaption></figure>
+  <section class="ends in job" aria-labelledby="loft-barnham">
+    <div class="top-words">
+      <h2 id="loft-barnham">Near Barnham, a loft and then an extension</h2>
+      <p>This house is between Bognor Regis and Chichester. We did the loft in 2022, and in 2025 we came back to build out at the back.</p>
     </div>
+    <div class="row even three" style="--cols:1.333fr 1.333fr 1.333fr">
+      <figure>
+        <a class="zoom" href="../media/barnham-loft-september-2200.webp" data-w="2200" data-h="1650"><img src="../media/barnham-loft-september-760.webp" srcset="../media/barnham-loft-september-480.webp 480w, ../media/barnham-loft-september-760.webp 760w, ../media/barnham-loft-september-1200.webp 1200w, ../media/barnham-loft-september-1600.webp 1600w, ../media/barnham-loft-september-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1650" loading="lazy" decoding="async" alt="New roof timbers and floor joists in a loft, with the end wall of the house in brick"></a>
+        <figcaption><b>29 September 2022</b> New joists for the floor were going in beside the old ones.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/barnham-loft-december-2200.webp" data-w="2200" data-h="1650"><img src="../media/barnham-loft-december-760.webp" srcset="../media/barnham-loft-december-480.webp 480w, ../media/barnham-loft-december-760.webp 760w, ../media/barnham-loft-december-1200.webp 1200w, ../media/barnham-loft-december-1600.webp 1600w, ../media/barnham-loft-december-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 23vw, (max-width: 760px) and (min-resolution: 2.5dppx) 30vw, (max-width: 760px) 45vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1650" loading="lazy" decoding="async" alt="Long grey-boarded dormer with a pair of glass doors and a window each side, seen through scaffolding"></a>
+        <figcaption><b>2 December</b> The dormer was boarded and its windows were in.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/barnham-both-2200.webp" data-w="2200" data-h="1650"><img src="../media/barnham-both-760.webp" srcset="../media/barnham-both-480.webp 480w, ../media/barnham-both-760.webp 760w, ../media/barnham-both-1200.webp 1200w, ../media/barnham-both-1600.webp 1600w, ../media/barnham-both-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 23vw, (max-width: 760px) and (min-resolution: 2.5dppx) 30vw, (max-width: 760px) 45vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1650" loading="lazy" decoding="async" alt="The same dormer in the roof, above a new cream extension"></a>
+        <figcaption><b>22 August 2025</b> The same house from the garden, with the extension under it.</figcaption>
+      </figure>
+    </div>
+    <div class="after"><p class="more"><a href="/extensions.php/">See the extension go up, day by day</a></p></div>
   </section>
 
-  <section class="band town-band" aria-labelledby="loft-needs">
-    <div class="shell loft-check">
-      <h2 id="loft-needs">What it takes to make a room up there</h2>
-      <dl>
-        <div><dt>You&rsquo;ll lose some space downstairs</dt><dd>A new room needs proper stairs. A pull-down ladder isn&rsquo;t normally allowed. Think about which room or landing you could give up some of.</dd></div>
+  <section class="pale" aria-labelledby="loft-needs">
+    <div class="in split">
+    <h2 id="loft-needs">What it takes to make a room up there</h2>
+    <dl class="lines">
+        <div><dt>You’ll lose some space downstairs</dt><dd>A new room needs proper stairs. A pull-down ladder isn’t normally allowed. Think about which room or landing you could give up some of.</dd></div>
         <div><dt>It needs a new floor</dt><dd>The joists up there now are usually only strong enough to hold your ceiling. The new ones can normally go in between them.</dd></div>
         <div><dt>The roof may need steel</dt><dd>In the chalet we put in steel posts and a beam to carry the roof timbers. <a href="../case/chalet-loft.html#loft-build-title">See the steel</a>.</dd></div>
         <div><dt>In a two-storey house you may need fire doors</dt><dd>The way down from a loft has to stay safe in a fire. That often means new doors onto the stairs, and mains smoke alarms on every level that all go off together.</dd></div>
         <div><dt>In a semi or a terrace, your neighbours come into it</dt><dd>If the work cuts into the wall you share, you have to tell them first. <a href="https://www.gov.uk/party-walls-building-works">How to do that is on GOV.UK</a>.</dd></div>
-      </dl>
+    </dl>
     </div>
   </section>
 
-  <section class="shell loft-said" aria-labelledby="loft-said">
+  <section class="in job" aria-labelledby="loft-said">
     <h2 id="loft-said">Three loft customers in and around Littlehampton</h2>
-    <div>
+    <div class="cols c3">
       <article>
-        <blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;Any problems that arose Tony was quick to inform me so we could negotiate a way around the issue. Everything was handled very professionally&hellip; Thank you again for making the new adaption to my home as painless as possible.&rdquo;</blockquote>
+        <blockquote>“Any problems that arose Tony was quick to inform me so we could negotiate a way around the issue. Everything was handled very professionally… Thank you again for making the new adaption to my home as painless as possible.”</blockquote>
         <p>A loft room, done in six weeks with young children in the house.</p>
-        <p class="town-when">Reviewed March 2024</p>
+        <p class="src">Checkatrade review, postcode BN17, March 2024</p>
       </article>
       <article>
-        <blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;Tony really knows what he is doing and has exceptionally high standards. You can trust him and his team to give out an outstanding finished product, a beautiful home which you can be proud of and enjoy.&rdquo;</blockquote>
+        <blockquote>“Tony really knows what he is doing and has exceptionally high standards. You can trust him and his team to give out an outstanding finished product, a beautiful home which you can be proud of and enjoy.”</blockquote>
         <p>A loft extension, with the garage renovated as well.</p>
-        <p class="town-when">Reviewed April 2023</p>
+        <p class="src">Checkatrade review, postcode BN17, April 2023</p>
       </article>
       <article>
-        <blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;With so many construction companies to choose from, we were lucky to find Arundels as they have done an excellent job.&rdquo;</blockquote>
+        <blockquote>“With so many construction companies to choose from, we were lucky to find Arundels as they have done an excellent job.”</blockquote>
         <p>A loft extension, a garage conversion and a new kitchen.</p>
-        <p class="town-when">Reviewed November 2022</p>
+        <p class="src">Checkatrade review, postcode BN17, November 2022</p>
       </article>
     </div>
-    <p class="town-source"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">Read all our reviews on Checkatrade</a></p>
+    <div class="after"><p>Customers have reviewed us there every year since 2020.</p>
+        <p class="more"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">Read all our reviews on Checkatrade</a></p></div>
   </section>
 
-  <section class="shell town-asked" aria-labelledby="town-asked-title">
+  <section class="ends in job" aria-labelledby="town-asked-title">
     <h2 id="town-asked-title">Before you ring</h2>
-    <dl>
-      <div><dt>Do we need planning permission?</dt><dd>Most lofts don&rsquo;t, as long as the roof gets no higher, nothing is built out on the side facing the road, and you add no more than 50 cubic metres, or 40 in a terrace. A flat always needs it, and so does a dormer in a conservation area or the national park. Read <a href="https://www.planningportal.co.uk/permission/common-projects/loft-conversion/planning-permission">Planning Portal&rsquo;s full list</a>. Building control has to approve every loft room, and we deal with them.</dd></div>
-      <div><dt>How long does it take?</dt><dd>One of ours took six weeks. That&rsquo;s one house, so ask Tony for dates for yours when he prices it.</dd></div>
-      <div><dt>Can we stay in the house?</dt><dd>One family near Littlehampton had young children at home while we did theirs. If you stay, we tape round the doors, lay dust sheets and cover the floors. Ask Tony which days the stairs go in and the ceiling below is open.</dd></div>
-      <div><dt>We&rsquo;ve seen bats</dt><dd>Tell Tony before anybody touches the roof. Bats are protected, so you may need a survey first.</dd></div>
-      <div><dt>What will it cost?</dt><dd>Tony gives you a price once he&rsquo;s seen the loft. He can come before you have drawings. If you need some, there&rsquo;s a local architect we work with regularly.</dd></div>
-      <div><dt>What if the loft won&rsquo;t do?</dt><dd>You could <a href="../garage-conversions.html">turn the garage into a room</a> or <a href="../extensions-worthing.html">build out at the back</a>. Ask Tony to look at those on the same visit.</dd></div>
+    <dl class="asked">
+        <div><dt>Do we need planning permission?</dt><dd>Most lofts don’t, as long as the roof gets no higher, nothing is built out on the side facing the road, and you add no more than 50 cubic metres, or 40 in a terrace. A flat always needs it, and so does a dormer in a conservation area or the national park. Read <a href="https://www.planningportal.co.uk/permission/common-projects/loft-conversion/planning-permission">Planning Portal’s full list</a>. Building control has to approve every loft room, and we deal with them.</dd></div>
+        <div><dt>How long does it take?</dt><dd>One of ours took six weeks. The chalet in the photos, with its two dormers, took four months from the first steel posts to the scaffold coming down. Ask Tony for dates for yours when he prices it.</dd></div>
+        <div><dt>Can we stay in the house?</dt><dd>One family near Littlehampton had young children at home while we did theirs. If you stay, we tape round the doors, lay dust sheets and cover the floors. Ask Tony which days the stairs go in and the ceiling below is open.</dd></div>
+        <div><dt>Can we have a shower up there?</dt><dd>It depends on the headroom and on where the waste pipe can run. In the chalet in the photos it goes down the outside of the dormer. Ask Tony to look at both when he comes.</dd></div>
+        <div><dt>We’ve seen bats</dt><dd>Tell Tony before anybody touches the roof. Bats are protected, so you may need a survey first.</dd></div>
+        <div><dt>What will it cost?</dt><dd>Tony gives you a price once he’s seen the loft, and you don’t need drawings for that. Until then, <a href="https://hoa.org.uk/advice/guides-for-homeowners/for-owners/loft-conversion-costs/">a national guide</a> of December 2026 puts the average loft with a dormer at £50,000, and one with only roof windows at £27,500. They aren’t our prices. If you need drawings later, there’s a local architect we work with regularly.</dd></div>
+        <div><dt>What if the loft won’t do?</dt><dd>You could <a href="../garage-conversions.html">turn the garage into a room</a> or <a href="../house-extensions.html">build out at the back</a>, as we did on <a href="/extensions.php/">a house near Barnham</a>. Ask Tony to look at those on the same visit.</dd></div>
     </dl>
   </section>
 
-  <div class="shell case-ending work-ending">
-    <section id="project-enquiry" class="project-contact" aria-labelledby="town-enquiry-title">
+  <section id="project-enquiry" class="pale" aria-labelledby="town-enquiry-title">
+    <div class="in ask">
       <div>
         <h2 id="town-enquiry-title">Ask about your loft</h2>
         <p>Tell Tony your town and the height you measured. A photo inside the loft helps, and so does one of the house from the road.</p>
+        <p>Or ring him. Tony answers the phone himself and comes out quickly to look. The visit and the quote are free.</p>
       </div>
-      <div class="project-contact-actions">
-        <a class="outline-action" href="tel:+447748807313" data-goatcounter-click="lofts-call">Call 07748 807313</a>
-        <div class="contact-email">
-          <a class="text-action" href="mailto:info@arundelconstruction.co.uk?subject=Loft%20conversion%20enquiry&amp;body=Town%3A%0D%0AHeight%20from%20the%20top%20of%20the%20joists%20to%20the%20ridge%3A%0D%0AWhat%20would%20the%20new%20room%20be%20for%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20photo%20of%20the%20loft%20and%20one%20of%20the%20house%20if%20you%20can." data-goatcounter-click="lofts-email">Email <span>info@arundelconstruction.co.uk</span></a>
-          <p class="email-spelling">Our email address uses &ldquo;arundel&rdquo; without the s.</p>
+      <div class="ways">
+        <a class="btn" href="tel:+447748807313" data-goatcounter-click="lofts-call">Call 07748 807313</a>
+        <a class="btn line" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20I%27m%20thinking%20about%20a%20loft%20conversion.%20The%20house%20is%20in%20" data-goatcounter-click="lofts-whatsapp">WhatsApp Tony</a>
+        <p>We’re Arundels, with an s. Our email and website are “arundel”, without the s.</p>
+        <div class="mail">
+          <a href="mailto:info@arundelconstruction.co.uk?subject=Loft%20conversion%20enquiry&amp;body=Town%3A%0D%0AHeight%20from%20the%20top%20of%20the%20joists%20to%20the%20ridge%3A%0D%0AWhat%20would%20the%20new%20room%20be%20for%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20photo%20of%20the%20loft%20and%20one%20of%20the%20house%20if%20you%20can." data-goatcounter-click="lofts-email"><span id="email-address">info@arundelconstruction.co.uk</span></a>
+          <button class="copy-email" type="button" aria-label="Copy email address" hidden>Copy</button>
         </div>
-        <a class="text-action" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20I%27m%20thinking%20about%20a%20loft%20conversion.%20The%20house%20is%20in%20" data-goatcounter-click="lofts-whatsapp">WhatsApp</a>
+        <p class="copy-status" role="status"></p>
       </div>
-    </section>
-    <nav class="case-nav" aria-label="More of our work">
-      <a href="../case/chalet-loft.html" class="case-previous"><span>Inside the chalet</span><span class="case-link-title">Littlehampton loft conversion</span></a>
-      <a href="../areas-covered.php/" class="case-next"><span>Look up your town</span><span class="case-link-title">Where we work</span></a>
-      <a href="../work.html">All projects</a>
-    </nav>
-  </div>
+    </div>
+  </section>
 </main>
-<footer class="site-footer band"><div class="shell footer-inner">
-<div><p>Arundels Construction (Sussex) Limited. Registered in England and Wales, company number 17292291.</p></div><a href="../privacy.html">Privacy &amp; registered office</a>
-</div></footer>
+
+<footer class="foot">
+  <div class="in">
+    <nav aria-label="All kinds of work">
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+      <a href="../work.html">All our work</a>
+      <a href="../areas-covered.php/">Towns we cover</a>
+      <a href="../about-us.php/">Who we are</a>
+      <a href="../extensions-worthing.html">Extensions in Worthing</a>
+    </nav>
+    <div class="small">
+      <p>We’re Arundels Construction (Sussex) Limited, registered in England and Wales, company number 17292291. Registered office: Basepoint Business Centre, Little High Street, Shoreham-by-Sea, West Sussex, BN43&nbsp;5EG.</p>
+      <a href="../privacy.html">Privacy</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

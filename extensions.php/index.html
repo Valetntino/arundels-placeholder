@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="See an extension near Chichester go up, photo by photo: digger on 17 June, painted by 22 August. Tony comes to look, and the quote&rsquo;s free.">
-<title>Extension builders in Chichester: see one go up | Arundels</title>
+<meta name="description" content="See an extension go up between Chichester and Bognor Regis, photo by photo: digger on 17 June, painted by 22 August. Tony comes to look, and the quote’s free.">
+<title>Extension builders in Chichester &amp; Bognor Regis | Arundels</title>
 <!-- pass-on -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Arundels Construction">
@@ -15,200 +15,230 @@
 <meta property="og:image" content="https://arundelconstruction.co.uk/media/pass-chichester.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="White-painted extension at the back of a brick house">
+<meta property="og:image:alt" content="Photo of a job by Arundels Construction">
 <meta name="twitter:card" content="summary_large_image">
 <!-- /pass-on -->
-<link rel="stylesheet" href="../t1.css">
-<link rel="stylesheet" href="../project-layout.css">
-<link rel="stylesheet" href="../photo-view.css">
-<style>
-  .near { --project-gap: clamp(24px, 3vw, 52px); --project-width: clamp(1360px, 73vw, 1792px); }
-  .near .shell { width: min(calc(100% - 2 * var(--edge)), var(--project-width)); }
-  .near h2 { font-size: clamp(26px, 2.5vw, 40px); line-height: 1.12; }
-  .near h3 { font-size: clamp(19px, 1.4vw, 23px); line-height: 1.25; }
-  .near h1, .near h2, .near h3 { text-wrap: balance; }
-  .near figure img { width: 100%; height: auto; }
-  .near figcaption a, .near-more a, .near dd a { color: var(--ink); }
-  .near-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; }
-  .near-actions .outline-action { border-color: var(--ink); }
-  .near-actions .text-action { display: inline-flex; align-items: center; min-height: 44px; }
-  .near-score a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-size: 16px; }
-  .near-section { margin-block: var(--chapter-space); }
-  .near-band { background: var(--panel); padding-block: clamp(34px, 3.8vw, 64px); }
-  .near-lead { margin-top: 12px; max-width: 62ch; }
-  .near blockquote { color: var(--ink); line-height: 1.45; font-size: clamp(18px, 1.3vw, 21px); text-wrap: pretty; }
-  .near-asked dl { margin-top: 20px; display: grid; gap: 24px var(--project-gap); }
-  .near-asked dt { color: var(--ink); font-weight: 580; font-size: clamp(18px, 1.3vw, 21px); }
-  .near-asked dd { margin-top: 6px; max-width: 58ch; color: var(--copy); }
-  .near-asked dd.near-said { margin-top: 12px; }
-  .near-said { padding-left: 14px; border-left: 2px solid var(--line); }
-  .near-said q { color: var(--ink); quotes: "\201C" "\201D"; }
-  .near-said span { display: block; margin-top: 2px; color: var(--muted); font-size: var(--caption-type); }
-  .near .project-contact h2 { margin-bottom: .5em; }
-  .near #project-enquiry .email-spelling { margin-top: 5px; }
-  .on-desk { display: none !important; }
-  @media (min-width: 821px) {
-    .near .project-contact-actions { align-items: baseline; }
-    .near-asked dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
-  @media (min-width: 821px) and (hover: hover) { .near .on-desk { display: inline-flex !important; } .near .on-phone { display: none !important; } }
-  @media (max-width: 820px) { .near .case-nav { grid-template-columns: 1fr; } .near .case-nav a.case-next { align-items: start; text-align: left; } }
-  .near .case-link-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-  .chi-open { display: grid; gap: 18px var(--project-gap); padding-block: clamp(20px, 2.4vw, 44px) clamp(30px, 3.4vw, 60px); }
-  .chi-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .chi-pair b, .days b { display: block; color: var(--ink); font-size: clamp(18px, 1.35vw, 22px); font-weight: 580; }
-  .chi-words p { max-width: 62ch; }
-  .chi-words > * + * { margin-top: 12px; }
-  .chi-words .near-score { margin-top: 2px; }
-  .days-h { margin-top: clamp(26px, 2.6vw, 44px); }
-  .days { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; margin-top: 14px; }
-  .days figcaption { max-width: 46ch; }
-  .said { display: grid; gap: 26px var(--project-gap); margin-top: 22px; }
-  .said figcaption { margin-top: 8px; }
-  @media (max-width: 820px) {
-    .chi-pair img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 86% 50%; }
-    .chi-pair figure + figure img { object-position: 62% 50%; }
-    .days-wide, .days-2 > * { grid-column: 1 / -1; }
-  }
-  @media (min-width: 821px) {
-    .chi-open { grid-template: "h w" auto "p p" auto / minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
-    .chi-open h1 { grid-area: h; max-width: 13ch; } .chi-words { grid-area: w; } .chi-pair { grid-area: p; gap: var(--gallery-gap); }
-    .days { gap: 24px var(--gallery-gap); }
-    .days-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 16px; }
-    .days-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .said { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  }
-</style>
+<link rel="stylesheet" href="../w.css">
+<link rel="stylesheet" href="../mend.css">
 <script defer src="../t1.js"></script>
-<script defer src="../photo-view.js"></script>
+<script defer src="/letter-source.js"></script>
+<script defer src="../w.js"></script>
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta name="theme-color" content="#0e0f11">
+<meta name="theme-color" content="#ffffff">
 <link rel="preload" href="../fonts/inter-0.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://arundelconstruction.co.uk/extensions.php/">
-<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
+<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};if(f!=="letter")u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
 <script data-goatcounter="https://arundelconstruction.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
-<body class="near chichester" id="top">
+<body class="rest p-extensions-chichester" id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <div class="mast-inner shell">
-    <a class="brand" href="../index.html" aria-label="Arundels Construction home">
-      <span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span>
-    </a>
+  <div class="mast-inner in">
+    <a class="brand" href="../index.html" aria-label="Arundels Construction home"><span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span></a>
     <nav class="primary-nav" aria-label="Main navigation">
+      <details class="what"><summary>What we do</summary><div>
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+      </div></details>
       <a href="../work.html">Work</a>
-      <a href="../structural.html">Structural work</a>
       <a href="../index.html#area">Where we work</a>
     </nav>
     <div class="header-actions">
-      <a class="header-quote" href="#project-enquiry">Ask for a quote</a>
-      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="chichester-call">Call</a>
+      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="extensions-chichester-call">Call<span class="num">&nbsp;07748 807313</span></a>
+      <a class="btn header-quote" href="#project-enquiry">Ask for a quote</a>
       <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">Menu</button>
     </div>
   </div>
   <nav id="site-menu" aria-label="Site menu" hidden>
+    <div class="two-by-two">
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+    </div>
     <a href="../work.html">Work</a>
-    <a href="../structural.html">Structural work</a>
-    <a href="../index.html#area">Where we work</a>
+    <a href="../areas-covered.php/#area-list">Where we work</a>
     <a href="#project-enquiry">Ask for a quote</a>
-    <a href="tel:+447748807313" data-goatcounter-click="chichester-call">Call 07748 807313</a>
+    <a href="tel:+447748807313" data-goatcounter-click="extensions-chichester-call">Call 07748 807313</a>
   </nav>
 </header>
+
 <main id="main">
-  <section class="shell chi-open" aria-labelledby="near-title">
-    <h1 id="near-title">Extension builders in Chichester</h1>
-    <div class="chi-pair">
-      <figure class="plate"><a class="zoom" href="../media/barnham-17-june-before-2008.webp" data-w="2008" data-h="1339"><img src="../media/barnham-17-june-before-760.webp" srcset="../media/barnham-17-june-before-480.webp 480w, ../media/barnham-17-june-before-760.webp 760w, ../media/barnham-17-june-before-1200.webp 1200w, ../media/barnham-17-june-before-2008.webp 2008w" sizes="(max-width: 820px) 48vw, min(47vw, 880px)" width="2008" height="1339" fetchpriority="high" decoding="sync" alt="Back of a brick house with a small digger by the old back door"></a><figcaption><b>17 June 2025</b> The first morning.</figcaption></figure>
-      <figure class="plate"><a class="zoom" href="../media/barnham-22-august-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-22-august-760.webp" srcset="../media/barnham-22-august-480.webp 480w, ../media/barnham-22-august-760.webp 760w, ../media/barnham-22-august-1200.webp 1200w, ../media/barnham-22-august-2200.webp 2200w" sizes="(max-width: 820px) 48vw, min(47vw, 880px)" width="2200" height="1467" fetchpriority="high" decoding="sync" alt="The same back wall with a new white-painted room built out from it"></a><figcaption><b>22 August 2025</b> Built, and painted outside.</figcaption></figure>
-    </div>
-    <div class="chi-words">
-      <p>We built this one a few miles from Chichester. Tony answers the phone himself and comes out quickly to look at yours. The visit and the quote are free, and you don&rsquo;t need drawings first.</p>
-      <p class="near-actions"><a class="outline-action on-phone" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20we%27re%20thinking%20about%20an%20extension.%20We%27re%20in%20" data-goatcounter-click="chichester-whatsapp">WhatsApp Tony a photo</a><a class="outline-action on-desk" href="#project-enquiry">Ask Tony to come and look</a> <a class="text-action" href="tel:+447748807313" data-goatcounter-click="chichester-call">Call 07748 807313</a></p>
-      <p class="near-score"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">9.88 out of 10 from 53 reviews on Checkatrade</a></p>
-    </div>
+  <section class="ends in open twin" aria-labelledby="near-title">
+      <h1 id="near-title">Extension builders in Chichester and Bognor Regis</h1>
+      <div class="twin-pics"><figure>
+        <a class="zoom" href="../media/barnham-17-june-before-2008.webp" data-w="2008" data-h="1339"><img src="../media/barnham-17-june-before-760.webp" srcset="../media/barnham-17-june-before-480.webp 480w, ../media/barnham-17-june-before-760.webp 760w, ../media/barnham-17-june-before-1200.webp 1200w, ../media/barnham-17-june-before-2008.webp 2008w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 38vw, (max-width: 760px) and (min-resolution: 2.5dppx) 50vw, (max-width: 760px) 74vw, (max-width: 1680px) 46vw, 770px" width="2008" height="1339" fetchpriority="high" decoding="async" alt="Back of a brick house with a small digger by the old back door"></a>
+        <figcaption><b>Near Barnham, 17 June 2025.</b> Before the extension went up.</figcaption>
+      </figure><figure>
+        <a class="zoom" href="../media/barnham-22-august-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-22-august-760.webp" srcset="../media/barnham-22-august-480.webp 480w, ../media/barnham-22-august-760.webp 760w, ../media/barnham-22-august-1200.webp 1200w, ../media/barnham-22-august-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 38vw, (max-width: 760px) and (min-resolution: 2.5dppx) 50vw, (max-width: 760px) 74vw, (max-width: 1680px) 46vw, 770px" width="2200" height="1467" fetchpriority="high" decoding="async" alt="The same back wall with a new white-painted room built out from it"></a>
+        <figcaption><b>22 August 2025</b> Built, and painted outside.</figcaption>
+      </figure></div>
+      <div class="open-words">
+        <p>Near Barnham, between Chichester and Bognor Regis, we built a new room at the back and left the old wall up until the roof was on. Tony answers the phone himself. He comes to look and quotes for free, even if you haven’t got drawings yet.</p>
+        <a class="btn" href="#project-enquiry">Ask Tony to come and look</a>
+        <p class="more"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">9.88 out of 10 from 53 reviews on Checkatrade</a></p>
+      </div>
   </section>
 
-  <section class="near-band" aria-labelledby="days-title">
-    <div class="shell">
+  <section class="pale" aria-labelledby="days-title">
+    <div class="in job">
+    <div class="top-words">
       <h2 id="days-title">The old back wall stayed until the new roof was on</h2>
-      <p class="near-lead">So for more than three weeks there was no gap in the back of the house. Each date is the day we took the photo.</p>
-      <h3 class="days-h">17 to 27 June: dig, floor, walls</h3>
-      <div class="days days-4">
-        <figure class="plate"><a class="zoom" href="../media/barnham-17-june-trench-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-17-june-trench-760.webp" srcset="../media/barnham-17-june-trench-480.webp 480w, ../media/barnham-17-june-trench-760.webp 760w, ../media/barnham-17-june-trench-1200.webp 1200w, ../media/barnham-17-june-trench-2200.webp 2200w" sizes="(max-width: 820px) 48vw, min(23vw, 430px)" width="2200" height="1467" loading="lazy" decoding="async" alt="Straight trench dug in clay beside the lawn"></a><figcaption><b>17 June</b> The trench for the new walls, dug the day we started.</figcaption></figure>
-        <figure class="plate"><a class="zoom" href="../media/barnham-20-june-base-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-20-june-base-760.webp" srcset="../media/barnham-20-june-base-480.webp 480w, ../media/barnham-20-june-base-760.webp 760w, ../media/barnham-20-june-base-1200.webp 1200w, ../media/barnham-20-june-base-2200.webp 2200w" sizes="(max-width: 820px) 48vw, min(23vw, 430px)" width="2200" height="1467" loading="lazy" decoding="async" alt="Low brick and block base around a bed of broken concrete, with the old back door behind"></a><figcaption><b>20 June</b> The bottom of the walls is built, and the floor is filled ready for concrete.</figcaption></figure>
-        <figure class="plate"><a class="zoom" href="../media/barnham-23-june-concrete-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-23-june-concrete-760.webp" srcset="../media/barnham-23-june-concrete-480.webp 480w, ../media/barnham-23-june-concrete-760.webp 760w, ../media/barnham-23-june-concrete-1200.webp 1200w, ../media/barnham-23-june-concrete-2200.webp 2200w" sizes="(max-width: 820px) 48vw, min(23vw, 430px)" width="2200" height="1467" loading="lazy" decoding="async" alt="Smooth wet concrete floor in front of the old white back door"></a><figcaption><b>23 June</b> The concrete floor goes in, with the old back door still shut.</figcaption></figure>
-        <figure class="plate"><a class="zoom" href="../media/barnham-27-june-walls-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-27-june-walls-760.webp" srcset="../media/barnham-27-june-walls-480.webp 480w, ../media/barnham-27-june-walls-760.webp 760w, ../media/barnham-27-june-walls-1200.webp 1200w, ../media/barnham-27-june-walls-2200.webp 2200w" sizes="(max-width: 820px) 48vw, min(23vw, 430px)" width="2200" height="1467" loading="lazy" decoding="async" alt="Block walls with a window opening, built out from the back of the house"></a><figcaption><b>27 June</b> The walls are up, with a gap left for the window.</figcaption></figure>
-      </div>
-      <h3 class="days-h">10 to 18 July: roof on, then through the old wall</h3>
-      <div class="days days-3">
-        <figure class="plate days-wide"><a class="zoom" href="../media/barnham-10-july-roof-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-10-july-roof-760.webp" srcset="../media/barnham-10-july-roof-480.webp 480w, ../media/barnham-10-july-roof-760.webp 760w, ../media/barnham-10-july-roof-1200.webp 1200w, ../media/barnham-10-july-roof-2200.webp 2200w" sizes="(max-width: 820px) calc(100vw - 36px), min(31vw, 580px)" width="2200" height="1467" loading="lazy" decoding="async" alt="Block extension with its flat roof, gutters and trim in place and no window yet"></a><figcaption><b>10 July</b> The roof is on. Inside, the old back door is still in its place.</figcaption></figure>
-        <figure class="plate"><a class="zoom" href="../media/barnham-14-july-open-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-14-july-open-760.webp" srcset="../media/barnham-14-july-open-480.webp 480w, ../media/barnham-14-july-open-760.webp 760w, ../media/barnham-14-july-open-1200.webp 1200w, ../media/barnham-14-july-open-2200.webp 2200w" sizes="(max-width: 820px) 48vw, min(31vw, 580px)" width="2200" height="1467" loading="lazy" decoding="async" alt="Opening in the old brick wall on props, with a board across it and a sheet taped over the doorway behind"></a><figcaption><b>14 July</b> We open the old wall, with props holding up the house above. The doorway behind is sheeted against the dust.</figcaption></figure>
-        <figure class="plate"><a class="zoom" href="../media/barnham-18-july-boarded-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-18-july-boarded-760.webp" srcset="../media/barnham-18-july-boarded-480.webp 480w, ../media/barnham-18-july-boarded-760.webp 760w, ../media/barnham-18-july-boarded-1200.webp 1200w, ../media/barnham-18-july-boarded-2200.webp 2200w" sizes="(max-width: 820px) 48vw, min(31vw, 580px)" width="2200" height="1467" loading="lazy" decoding="async" alt="Plasterboarded room with a large roof window and a board over the window opening"></a><figcaption><b>18 July</b> The roof window is in. A board covers the gap until the other window comes.</figcaption></figure>
-      </div>
-      <h3 class="days-h">12 August: doors in, walls plastered</h3>
-      <div class="days days-2">
-        <figure class="plate"><a class="zoom" href="../media/barnham-12-august-inside-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-12-august-inside-760.webp" srcset="../media/barnham-12-august-inside-480.webp 480w, ../media/barnham-12-august-inside-760.webp 760w, ../media/barnham-12-august-inside-1200.webp 1200w, ../media/barnham-12-august-inside-2200.webp 2200w" sizes="(max-width: 820px) calc(100vw - 36px), min(46vw, 880px)" width="2200" height="1467" loading="lazy" decoding="async" alt="Plastered room with black folding doors looking onto the garden"></a><figcaption><b>12 August</b> From inside. Painting and the floor were still to do.</figcaption></figure>
-        <figure class="plate"><a class="zoom" href="../media/barnham-12-august-doors-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-12-august-doors-760.webp" srcset="../media/barnham-12-august-doors-480.webp 480w, ../media/barnham-12-august-doors-760.webp 760w, ../media/barnham-12-august-doors-1200.webp 1200w, ../media/barnham-12-august-doors-2200.webp 2200w" sizes="(max-width: 820px) calc(100vw - 36px), min(46vw, 880px)" width="2200" height="1467" loading="lazy" decoding="async" alt="Block extension with black folding doors and a white window"></a><figcaption><b>12 August</b> From the garden, before the outside was coated and painted.</figcaption></figure>
-      </div>
+      <p>So for more than three weeks there was no gap in the back of the house. Each date is the day we took the photo.</p>
+    </div>
+    <h3>17 to 27 June: dig, floor, walls</h3>
+    <div class="byday k4">
+      <figure>
+        <a class="zoom" href="../media/barnham-17-june-trench-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-17-june-trench-760.webp" srcset="../media/barnham-17-june-trench-480.webp 480w, ../media/barnham-17-june-trench-760.webp 760w, ../media/barnham-17-june-trench-1200.webp 1200w, ../media/barnham-17-june-trench-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 24vw, (max-width: 760px) and (min-resolution: 2.5dppx) 31vw, (max-width: 760px) 46vw, (max-width: 1680px) 23vw, 390px" width="2200" height="1467" loading="lazy" decoding="async" alt="Straight trench dug in clay beside the lawn"></a>
+        <figcaption><b>17 June</b> The trench for the new walls, dug the day we started.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/barnham-20-june-base-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-20-june-base-760.webp" srcset="../media/barnham-20-june-base-480.webp 480w, ../media/barnham-20-june-base-760.webp 760w, ../media/barnham-20-june-base-1200.webp 1200w, ../media/barnham-20-june-base-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 24vw, (max-width: 760px) and (min-resolution: 2.5dppx) 31vw, (max-width: 760px) 46vw, (max-width: 1680px) 23vw, 390px" width="2200" height="1467" loading="lazy" decoding="async" alt="Low brick and block base around a bed of broken concrete, with the old back door behind"></a>
+        <figcaption><b>20 June</b> The bottom of the walls is built, and the floor is filled ready for concrete.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/barnham-23-june-concrete-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-23-june-concrete-760.webp" srcset="../media/barnham-23-june-concrete-480.webp 480w, ../media/barnham-23-june-concrete-760.webp 760w, ../media/barnham-23-june-concrete-1200.webp 1200w, ../media/barnham-23-june-concrete-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 24vw, (max-width: 760px) and (min-resolution: 2.5dppx) 31vw, (max-width: 760px) 46vw, (max-width: 1680px) 23vw, 390px" width="2200" height="1467" loading="lazy" decoding="async" alt="Smooth wet concrete floor in front of the old white back door"></a>
+        <figcaption><b>23 June</b> The concrete floor goes in, with the old back door still shut.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/barnham-27-june-walls-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-27-june-walls-760.webp" srcset="../media/barnham-27-june-walls-480.webp 480w, ../media/barnham-27-june-walls-760.webp 760w, ../media/barnham-27-june-walls-1200.webp 1200w, ../media/barnham-27-june-walls-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 24vw, (max-width: 760px) and (min-resolution: 2.5dppx) 31vw, (max-width: 760px) 46vw, (max-width: 1680px) 23vw, 390px" width="2200" height="1467" loading="lazy" decoding="async" alt="Block walls with a window opening, built out from the back of the house"></a>
+        <figcaption><b>27 June</b> The walls are up, with a gap left for the window.</figcaption>
+      </figure>
+    </div>
+    <h3>10 to 18 July: roof on, then through the old wall</h3>
+    <div class="byday k3">
+      <figure>
+        <a class="zoom" href="../media/barnham-10-july-roof-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-10-july-roof-760.webp" srcset="../media/barnham-10-july-roof-480.webp 480w, ../media/barnham-10-july-roof-760.webp 760w, ../media/barnham-10-july-roof-1200.webp 1200w, ../media/barnham-10-july-roof-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1467" loading="lazy" decoding="async" alt="Block extension with its flat roof, gutters and trim in place and no window yet"></a>
+        <figcaption><b>10 July</b> The roof is on. Inside, the old back door is still in its place.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/barnham-14-july-open-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-14-july-open-760.webp" srcset="../media/barnham-14-july-open-480.webp 480w, ../media/barnham-14-july-open-760.webp 760w, ../media/barnham-14-july-open-1200.webp 1200w, ../media/barnham-14-july-open-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 24vw, (max-width: 760px) and (min-resolution: 2.5dppx) 31vw, (max-width: 760px) 46vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1467" loading="lazy" decoding="async" alt="Opening in the old brick wall on props, with a board across it and a sheet taped over the doorway behind"></a>
+        <figcaption><b>14 July</b> We open the old wall, with props holding up the house above. The doorway behind is sheeted against the dust.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/barnham-18-july-boarded-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-18-july-boarded-760.webp" srcset="../media/barnham-18-july-boarded-480.webp 480w, ../media/barnham-18-july-boarded-760.webp 760w, ../media/barnham-18-july-boarded-1200.webp 1200w, ../media/barnham-18-july-boarded-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 24vw, (max-width: 760px) and (min-resolution: 2.5dppx) 31vw, (max-width: 760px) 46vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1467" loading="lazy" decoding="async" alt="Plasterboarded room with a large roof window and a board over the window opening"></a>
+        <figcaption><b>18 July</b> The roof window is in. A board covers the gap until the other window comes.</figcaption>
+      </figure>
+    </div>
+    <h3>12 August: doors in, walls plastered</h3>
+    <div class="byday k2">
+      <figure>
+        <a class="zoom" href="../media/barnham-12-august-inside-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-12-august-inside-760.webp" srcset="../media/barnham-12-august-inside-480.webp 480w, ../media/barnham-12-august-inside-760.webp 760w, ../media/barnham-12-august-inside-1200.webp 1200w, ../media/barnham-12-august-inside-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="2200" height="1467" loading="lazy" decoding="async" alt="Plastered room with black folding doors looking onto the garden"></a>
+        <figcaption><b>12 August</b> From inside. Painting and the floor were still to do.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/barnham-12-august-doors-2200.webp" data-w="2200" data-h="1467"><img src="../media/barnham-12-august-doors-760.webp" srcset="../media/barnham-12-august-doors-480.webp 480w, ../media/barnham-12-august-doors-760.webp 760w, ../media/barnham-12-august-doors-1200.webp 1200w, ../media/barnham-12-august-doors-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="2200" height="1467" loading="lazy" decoding="async" alt="Block extension with black folding doors and a white window"></a>
+        <figcaption><b>12 August</b> From the garden, before the outside was coated and painted.</figcaption>
+      </figure>
+    </div>
     </div>
   </section>
 
-  <section class="shell near-section" aria-labelledby="others-title">
-    <h2 id="others-title">Two more of ours</h2>
-    <div class="days days-2">
-      <figure class="plate"><a class="zoom" href="../media/P050-1000.webp" data-w="1000" data-h="750"><img src="../media/P050-750.webp" srcset="../media/P050-750.webp 750w, ../media/P050-1000.webp 1000w" sizes="(max-width: 820px) calc(100vw - 36px), min(46vw, 880px)" width="1000" height="750" loading="lazy" decoding="async" alt="Stone and red-brick kitchen extension at dusk, with glass doors on two sides"></a><figcaption>A kitchen in stone and brick to match the old house. Both sets of doors fold back from the corner. <a href="../case/kitchen-extension.html">More of this kitchen</a></figcaption></figure>
-      <figure class="plate"><a class="zoom" href="../media/D100-house-extension-1024.webp" data-w="1024" data-h="768"><img src="../media/D100-house-extension-760.webp" srcset="../media/D100-house-extension-480.webp 480w, ../media/D100-house-extension-760.webp 760w, ../media/D100-house-extension-1024.webp 1024w" sizes="(max-width: 820px) calc(100vw - 36px), min(46vw, 880px)" width="1024" height="768" loading="lazy" decoding="async" alt="Brick rear extension with a tiled roof, a glass roof lantern and white double doors onto the lawn"></a><figcaption>This one has a tiled roof like the house, and a glass lantern to light the middle of the room.</figcaption></figure>
+  <section class="ends in job" aria-labelledby="others-title">
+    <div class="top-words">
+      <h2 id="others-title">Two more of ours</h2>
+    </div>
+    <div class="row even crop" style="--cols:1fr 1fr">
+      <figure>
+        <a class="zoom" href="../media/P050-1000.webp" data-w="1000" data-h="750"><img src="../media/P050-750.webp" srcset="../media/P050-480.webp 480w, ../media/P050-598.webp 598w, ../media/P050-750.webp 750w, ../media/P050-1000.webp 1000w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="1000" height="750" loading="lazy" decoding="async" alt="Stone and red-brick kitchen extension at dusk, with glass doors on two sides"></a>
+        <figcaption>A kitchen in stone and brick to match the old house. Both sets of doors fold back from the corner. <a href="../case/kitchen-extension.html">More of this kitchen</a></figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/D100-house-extension-1024.webp" data-w="1024" data-h="768"><img src="../media/D100-house-extension-760.webp" srcset="../media/D100-house-extension-480.webp 480w, ../media/D100-house-extension-760.webp 760w, ../media/D100-house-extension-1024.webp 1024w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="1024" height="768" loading="lazy" decoding="async" alt="Brick rear extension with a tiled roof, a glass roof lantern and white double doors onto the lawn"></a>
+        <figcaption>This one has a tiled roof like the house, and a glass lantern to light the middle of the room.</figcaption>
+      </figure>
+    </div>
+    <div class="after"><p class="more"><a href="../house-extensions.html">More extensions we’ve built</a></p></div>
+  </section>
+
+  <section class="pale" aria-labelledby="said-title">
+    <div class="in job">
+    <h2 id="said-title">What customers said</h2>
+    <div class="cols c2">
+      <article>
+        <blockquote>“We cannot speak highly enough of their workmanship and professional attitude. All the men working on the property were friendly and exceedingly polite.”</blockquote>
+        <p class="src">Rear extension, Arundel, November 2025</p>
+      </article>
+      <article>
+        <blockquote>“Very pleased with the work, Tony was fantastic throughout keeping communications high at all times.”</blockquote>
+        <p class="src">Garage turned into an office, Chichester, October 2021</p>
+      </article>
+    </div>
+    <div class="after"><p class="more"><a href="/bognor-regis.php/">Got a garage? Garage conversions in Bognor Regis</a></p></div>
     </div>
   </section>
 
-  <section class="near-band" aria-labelledby="said-title">
-    <div class="shell">
-      <h2 id="said-title">What customers said</h2>
-      <div class="said">
-        <figure><blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;We cannot speak highly enough of their workmanship and professional attitude. All the men working on the property were friendly and exceedingly polite.&rdquo;</blockquote><figcaption>Rear extension, Arundel, November 2025</figcaption></figure>
-        <figure><blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;Very pleased with the work, Tony was fantastic throughout keeping communications high at all times.&rdquo;</blockquote><figcaption>Garage turned into an office, Chichester, October 2021</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="shell near-section near-asked" aria-labelledby="asked-title">
+  <section class="ends in job" aria-labelledby="asked-title">
     <h2 id="asked-title">Before you ask him round</h2>
-    <dl>
-      <div><dt>What will it cost?</dt><dd>A national guide, from the HomeOwners Alliance, puts the building work at £1,800 to £3,000 a square metre before VAT. For a room 3 metres by 5 that&rsquo;s about £27,000 to £45,000, and a new kitchen is on top. It says the South East costs more. That&rsquo;s their figure, not ours: Tony prices yours once he&rsquo;s seen it.</dd><dd class="near-said"><q cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">We did not have any problem during 9 weeks like unexpected costs and/or waste of time.</q> <span>Extension, Littlehampton, January 2020</span></dd></div>
-      <div><dt>What if that&rsquo;s more than we have?</dt><dd>Tell Tony your figure when he comes. If it&rsquo;s light and space you&rsquo;re after, taking out the wall between the kitchen and the next room may be enough. Ask him to price both.</dd></div>
-      <div><dt>How long will ours take?</dt><dd>The one above took nine and a half weeks from the digger to the paint outside, and the inside still had to be decorated. A bigger room or a new kitchen adds to that. Ask Tony for dates when he&rsquo;s seen yours.</dd></div>
-      <div><dt>What if we&rsquo;re living there?</dt><dd>We tape round the doors, lay dust sheets and cover the floors. If your kitchen is the room that changes, ask Tony how long you&rsquo;d be without it before you say yes.</dd><dd class="near-said"><q cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">They have cleaned up every evening and have been careful with the rest of the house.</q> <span>Extension and new roof, Littlehampton, February 2025</span></dd></div>
-      <div><dt>Do we need planning permission?</dt><dd>A single-storey room at the back can often be built without it: up to 3 metres out, or 4 if the house is detached. Other limits apply, and they&rsquo;re tighter in conservation areas, in the national park and around Chichester Harbour. <a href="https://www.planningportal.co.uk/permission/common-projects/extensions/planning-permission">The Planning Portal lists them</a>, and your council can tell you about your house.</dd><dd class="near-said"><q cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">Tony came and reviewed my plans and helped to understand exactly what the council needed to know and how to manage the entire process.</q> <span>Walls taken out and a bathroom, Littlehampton, October 2023</span></dd></div>
-      <div><dt>What should we have in writing?</dt><dd>The price and what&rsquo;s in it, the start date, how long it should take, and when each payment is due. Ask Tony for all of it before you say yes.</dd></div>
-      <div><dt>Who draws it up?</dt><dd>We work regularly with a local architect, or we build from drawings you already have.</dd></div>
-      <div><dt>Who does the work?</dt><dd>Tony looks and prices. Luca runs the job day to day with our regular crew. We bring in qualified electricians and plumbers, and we deal with building control. We&rsquo;re based near Worthing and have worked in Chichester and Bognor Regis.</dd></div>
+    <dl class="asked">
+        <div><dt>What will it cost?</dt><dd>A national guide, from the HomeOwners Alliance, puts the building work at £1,800 to £3,000 a square metre before VAT. For a room 3 metres by 5 that’s about £27,000 to £45,000, and a new kitchen is on top. It says the South East costs more. That’s their figure, not ours: Tony prices yours once he’s seen it. <a href="../what-an-extension-costs.html">What you pay other people</a><div class="row-said"><blockquote>“We did not have any problem during 9 weeks like unexpected costs and/or waste of time.”</blockquote>
+        <p class="src">Extension, Littlehampton, January 2020</p></div></dd></div>
+        <div><dt>What if that’s more than we have?</dt><dd>Tell Tony your figure when he comes. If it’s light and space you’re after, taking out the wall between the kitchen and the next room may be enough. Ask him to price both.</dd></div>
+        <div><dt>How long will ours take?</dt><dd>The one above took nine and a half weeks from the digger to the paint outside, and the inside still had to be decorated. A bigger room or a new kitchen adds to that. Ask Tony for dates when he’s seen yours.</dd></div>
+        <div><dt>What if we’re living there?</dt><dd>We tape round the doors, lay dust sheets and cover the floors. If your kitchen is the room that changes, ask Tony how long you’d be without it before you say yes.<div class="row-said"><blockquote>“They have cleaned up every evening and have been careful with the rest of the house.”</blockquote>
+        <p class="src">Extension and new roof, Littlehampton, February 2025</p></div></dd></div>
+        <div><dt>Do we need planning permission?</dt><dd>A single-storey room at the back can often be built without it: up to 3 metres out, or 4 if the house is detached. Other limits apply, and they’re tighter in conservation areas, in the national park and around Chichester Harbour. <a href="https://www.planningportal.co.uk/permission/common-projects/extensions/planning-permission">The Planning Portal lists them</a>, and your council can tell you about your house.<div class="row-said"><blockquote>“Tony came and reviewed my plans and helped to understand exactly what the council needed to know and how to manage the entire process.”</blockquote>
+        <p class="src">Walls taken out and a bathroom, Littlehampton, October 2023</p></div></dd></div>
+        <div id="nearer-barnham"><dt>We’re nearer Barnham or Yapton. Is that different?</dt><dd>Your council is Arun, not Chichester. In the year to December 2026 it said yes to 31 of the 34 extensions, lofts and porches it answered in Barnham, Yapton, Walberton, Eastergate and the villages round them. Half had their answer within nine weeks. Two of the three it refused came forward at the front.</dd><dd>If it’s for a parent to live in, ask Arun before you pay for drawings, and say whether it’ll have a kitchen and a front door of its own. <a href="https://www.gov.uk/council-tax">A self-contained annexe gets its own council tax band</a>.</dd></div>
+        <div><dt>What should we have in writing?</dt><dd>The price and what’s in it, the start date, how long it should take, and when each payment is due. Ask Tony for all of it before you say yes.</dd></div>
+        <div><dt>Who draws it up?</dt><dd>We work regularly with a local architect, or we build from drawings you already have.</dd></div>
+        <div><dt>Who does the work?</dt><dd>Tony looks and prices. Luca runs the job day to day with our regular crew. We bring in qualified electricians and plumbers, and we deal with building control. We’re based near Worthing and have worked in Chichester and Bognor Regis.</dd></div>
     </dl>
   </section>
-  <div class="shell case-ending work-ending">
-    <section id="project-enquiry" class="project-contact" aria-labelledby="near-enquiry-title">
+
+  <section id="project-enquiry" class="pale" aria-labelledby="near-enquiry-title">
+    <div class="in ask">
       <div>
         <h2 id="near-enquiry-title">Ask Tony to come and look</h2>
-        <p>Send him a photo of the back of your house and say what you&rsquo;d like there. The visit and the quote are free.</p>
+        <p>Send him a photo of the back of your house and say what you’d like there. The visit and the quote are free.</p>
       </div>
-      <div class="project-contact-actions">
-        <a class="outline-action" href="tel:+447748807313" data-goatcounter-click="chichester-call">Call 07748 807313</a>
-        <div class="contact-email">
-          <a class="text-action" href="mailto:info@arundelconstruction.co.uk?subject=Extension%20near%20Chichester&amp;body=Where%20you%20are%3A%0D%0AWhat%20would%20you%20like%20to%20build%3F%0D%0ADo%20you%20have%20drawings%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20photo%20of%20the%20back%20of%20the%20house%20if%20you%20can." data-goatcounter-click="chichester-email">Email <span>info@arundelconstruction.co.uk</span></a>
-          <p class="email-spelling">Our email address uses &ldquo;arundel&rdquo; without the s.</p>
+      <div class="ways">
+        <a class="btn" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20we%27re%20thinking%20about%20an%20extension.%20We%27re%20in%20" data-goatcounter-click="chichester-whatsapp">WhatsApp Tony a photo</a>
+        <a class="btn line" href="tel:+447748807313" data-goatcounter-click="chichester-call">Call 07748 807313</a>
+        <p>We’re Arundels, with an s. Our email and website are “arundel”, without the s.</p>
+        <div class="mail">
+          <a href="mailto:info@arundelconstruction.co.uk?subject=Extension%20near%20Chichester&amp;body=Where%20you%20are%3A%0D%0AWhat%20would%20you%20like%20to%20build%3F%0D%0ADo%20you%20have%20drawings%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20photo%20of%20the%20back%20of%20the%20house%20if%20you%20can." data-goatcounter-click="chichester-email"><span id="email-address">info@arundelconstruction.co.uk</span></a>
+          <button class="copy-email" type="button" aria-label="Copy email address" hidden>Copy</button>
         </div>
-        <a class="text-action" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20we%27re%20thinking%20about%20an%20extension.%20We%27re%20in%20" data-goatcounter-click="chichester-whatsapp">WhatsApp</a>
+        <p class="copy-status" role="status"></p>
       </div>
-    </section>
-    <nav class="case-nav" aria-label="More of our work">
-      <a href="../bognor-regis.php/" class="case-previous"><span>Got a garage?</span><span class="case-link-title">Garage conversions in Bognor Regis</span></a>
-      <a href="../extensions-worthing.html" class="case-next"><span>Further east</span><span class="case-link-title">Extensions in Worthing</span></a>
-      <a href="../work.html">All projects</a>
-    </nav>
-  </div>
+    </div>
+  </section>
 </main>
-<footer class="site-footer band"><div class="shell footer-inner">
-<div><p>Arundels Construction (Sussex) Limited. Registered in England and Wales, company number 17292291.</p></div><a href="../privacy.html">Privacy &amp; registered office</a>
-</div></footer>
+
+<footer class="foot">
+  <div class="in">
+    <nav aria-label="All kinds of work">
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+      <a href="../work.html">All our work</a>
+      <a href="../areas-covered.php/">Towns we cover</a>
+      <a href="../about-us.php/">Who we are</a>
+      <a href="../extensions-worthing.html">Extensions in Worthing</a>
+    </nav>
+    <div class="small">
+      <p>We’re Arundels Construction (Sussex) Limited, registered in England and Wales, company number 17292291. Registered office: Basepoint Business Centre, Little High Street, Shoreham-by-Sea, West Sussex, BN43&nbsp;5EG.</p>
+      <a href="../privacy.html">Privacy</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

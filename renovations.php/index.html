@@ -12,205 +12,213 @@
 <meta property="og:title" content="Whole houses: Tony at Arundels Construction">
 <meta property="og:description" content="Ring Tony on 07748 807313. He comes to look himself, and the quote’s free.">
 <meta property="og:url" content="https://arundelconstruction.co.uk/renovations.php/">
-<meta property="og:image" content="https://arundelconstruction.co.uk/media/pass-renovation.jpg">
+<meta property="og:image" content="https://arundelconstruction.co.uk/media/pass-rooms.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Photo of a job by Arundels Construction">
 <meta name="twitter:card" content="summary_large_image">
 <!-- /pass-on -->
-<link rel="stylesheet" href="../t1.css">
-<link rel="stylesheet" href="../project-layout.css">
-<style>
-  .town { --project-gap: clamp(24px, 3vw, 52px); --project-width: clamp(1360px, 73vw, 1792px); }
-  .town .shell { width: min(calc(100% - 2 * var(--edge)), var(--project-width)); }
-  .town h2 { font-size: clamp(25px, 2.4vw, 38px); line-height: 1.12; }
-  .town h3 { font-size: clamp(19px, 1.4vw, 23px); line-height: 1.25; }
-  .town h1, .town h2, .town h3 { text-wrap: balance; }
-  .town figure { margin: 0; }
-  .town figure img { display: block; width: 100%; height: auto; object-fit: cover; }
-  .town figcaption { margin-top: 8px; max-width: 60ch; }
-  .town figcaption a, .town dd a { color: var(--ink); }
-  .town-words > p { max-width: 46ch; margin-top: 14px; }
-  .town-words > .town-score { margin-top: 10px; font-size: 16px; }
-  .town-score a, .town-source a { display: inline-flex; align-items: center; min-height: 32px; color: var(--ink); }
-  .town-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
-  .town-actions .text-action { display: inline-flex; align-items: center; min-height: 44px; }
-  .town blockquote { color: var(--ink); line-height: 1.45; font-size: clamp(17px, 1.2vw, 20px); max-width: 50ch; }
-  .town-when { font-size: 14px; color: var(--muted); }
-  .town-band { background: var(--panel); padding-block: clamp(30px, 3.6vw, 62px); }
-  .town-source { margin-top: 26px; font-size: 15px; color: var(--muted); }
-  .town-asked { margin-block: var(--chapter-space); }
-  .town-asked dl { margin-top: 18px; display: grid; gap: 22px var(--project-gap); }
-  .town-asked dt { color: var(--ink); font-weight: 580; font-size: clamp(18px, 1.3vw, 21px); }
-  .town-asked dd { margin-top: 6px; max-width: 58ch; }
-  .town .project-contact h2 { margin-bottom: .5em; }
-  .town #project-enquiry .email-spelling { margin-top: 5px; }
-  @media (min-width: 821px) { .town-asked dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  .reno-open { padding-block: clamp(22px, 3vw, 62px) clamp(26px, 3vw, 54px); }
-  .reno-band .shell > p { margin-top: 10px; max-width: 60ch; }
-  .reno-house { margin-top: 20px; }
-  .reno-house > div { display: grid; grid-template-columns: 6.2em 1fr; gap: 0 14px; padding-block: 12px; border-top: 1px solid var(--line); align-items: baseline; }
-  .reno-house dt { color: var(--muted); font-size: 15px; }
-  .reno-house dd { color: var(--ink); font-size: clamp(18px, 1.5vw, 26px); font-weight: 540; line-height: 1.28; }
-  .reno-band blockquote { margin-top: 22px; }
-  .reno-more { margin-block: var(--chapter-space); }
-  .reno-cards { display: grid; gap: 30px var(--project-gap); margin-top: 20px; }
-  .reno-cards article > * + * { margin-top: 8px; }
-  .reno-cards .town-when + blockquote { margin-top: 18px; }
-  .reno-rooms { display: grid; gap: 22px var(--project-gap); margin-top: 38px; }
-  .reno-rooms img { aspect-ratio: 16 / 10; }
-  .reno-electrics { display: grid; gap: 14px var(--project-gap); }
-  .reno-electrics p { max-width: 62ch; }
-  .reno-electrics p + p { margin-top: 12px; }
-  .reno-electrics a, .reno-electrics b { color: var(--ink); font-weight: 560; }
-  #electrics { scroll-margin-top: 70px; }
-  @media (min-width: 821px) {
-    .reno-open { display: grid; gap: 0 var(--project-gap); grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
-    .reno-open .town-words > p:first-child { margin-top: 6px; }
-    .reno-house { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 clamp(16px, 1.6vw, 34px); }
-    .reno-house > div { display: block; padding-block: 14px 0; border-top: 3px solid var(--brand-readable); }
-    .reno-house dd { margin-top: 8px; }
-    .reno-cards { grid-template-columns: 1.3fr 1fr 1fr; }
-    .reno-rooms { grid-template-columns: 1fr 1fr; }
-    .reno-electrics { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); align-items: start; }
-  }
-</style>
+<link rel="stylesheet" href="../w.css">
 <script defer src="../t1.js"></script>
+<script defer src="/letter-source.js"></script>
+<script defer src="../w.js"></script>
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta name="theme-color" content="#0e0f11">
+<meta name="theme-color" content="#ffffff">
 <link rel="preload" href="../fonts/inter-0.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://arundelconstruction.co.uk/renovations.php/">
-<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
+<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};if(f!=="letter")u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
 <script data-goatcounter="https://arundelconstruction.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
-<body class="town" id="top">
+<body class="rest p-renovations" id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <div class="mast-inner shell">
-    <a class="brand" href="../index.html" aria-label="Arundels Construction home">
-      <span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span>
-    </a>
+  <div class="mast-inner in">
+    <a class="brand" href="../index.html" aria-label="Arundels Construction home"><span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span></a>
     <nav class="primary-nav" aria-label="Main navigation">
+      <details class="what"><summary>What we do</summary><div>
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+      </div></details>
       <a href="../work.html">Work</a>
-      <a href="../structural.html">Structural work</a>
       <a href="../index.html#area">Where we work</a>
     </nav>
     <div class="header-actions">
-      <a class="header-quote" href="#project-enquiry">Ask for a quote</a>
-      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="renovations-call">Call</a>
+      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="renovations-call">Call<span class="num">&nbsp;07748 807313</span></a>
+      <a class="btn header-quote" href="#project-enquiry">Ask for a quote</a>
       <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">Menu</button>
     </div>
   </div>
   <nav id="site-menu" aria-label="Site menu" hidden>
+    <div class="two-by-two">
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+    </div>
     <a href="../work.html">Work</a>
-    <a href="../structural.html">Structural work</a>
-    <a href="../index.html#area">Where we work</a>
+    <a href="../areas-covered.php/#area-list">Where we work</a>
     <a href="#project-enquiry">Ask for a quote</a>
     <a href="tel:+447748807313" data-goatcounter-click="renovations-call">Call 07748 807313</a>
   </nav>
 </header>
+
 <main id="main">
-  <section class="shell reno-open" aria-labelledby="town-title">
-    <h1 id="town-title">House renovations in Worthing and Arundel</h1>
-    <div class="town-words">
-      <p>Kitchens and bathrooms, wiring and boilers, windows and doors, walls, roofs and plastering. Tony comes to look and gives you the price. Luca runs the job with our regular crew, and we bring in the electrician, the plumber and the plasterer.</p>
-      <p class="town-score"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">9.88 out of 10 from 53 reviews on Checkatrade</a></p>
-      <p class="town-actions"><a class="outline-action" href="#project-enquiry">Ask about your house</a> <a class="text-action" href="tel:+447748807313" data-goatcounter-click="renovations-call">Call 07748 807313</a></p>
-    </div>
+  <section class="in open top">
+      <h1 id="town-title">House renovations in Worthing and Arundel</h1>
+      <div class="open-words">
+        <p>Kitchens and bathrooms, wiring and boilers, windows and doors, walls, roofs and plastering. Tony comes to look and gives you the price.</p>
+        <p class="more"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">9.88 out of 10 from 53 reviews on Checkatrade</a></p>
+        <a class="btn" href="#project-enquiry">Ask about your house</a>
+      </div>
   </section>
 
-  <section class="band town-band reno-band" aria-labelledby="reno-house">
-    <div class="shell">
-      <h2 id="reno-house">One house, from the loft down</h2>
-      <p>The owner had just bought it, in or near Worthing. This is what they told Checkatrade we did, in August 2025.</p>
-      <dl class="reno-house">
+  <div class="ends in">
+    <div class="row even three strip" style="--cols:1.500fr 1.310fr 1.500fr">
+      <figure>
+        <a class="zoom" href="../media/kitchen-cream-2016.webp" data-w="2016" data-h="1344"><img src="../media/kitchen-cream-760.webp" srcset="../media/kitchen-cream-480.webp 480w, ../media/kitchen-cream-760.webp 760w, ../media/kitchen-cream-1200.webp 1200w, ../media/kitchen-cream-1600.webp 1600w, ../media/kitchen-cream-2016.webp 2016w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 16vw, (max-width: 760px) and (min-resolution: 2.5dppx) 20vw, (max-width: 760px) 30vw, (max-width: 1680px) 32vw, 543px" width="2016" height="1344" fetchpriority="high" decoding="async" alt="Cream kitchen with a long dark island, white chairs and glass doors to the garden"></a>
+        <figcaption>A kitchen.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/X0410-utility-2200.webp" data-w="2200" data-h="1679"><img src="../media/X0410-utility-760.webp" srcset="../media/X0410-utility-480.webp 480w, ../media/X0410-utility-760.webp 760w, ../media/X0410-utility-1200.webp 1200w, ../media/X0410-utility-1600.webp 1600w, ../media/X0410-utility-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 16vw, (max-width: 760px) and (min-resolution: 2.5dppx) 20vw, (max-width: 760px) 30vw, (max-width: 1680px) 28vw, 474px" width="2200" height="1679" fetchpriority="high" decoding="async" alt="White utility room with a deep sink, wall cupboards and a washing machine under the worktop"></a>
+        <figcaption>A utility room near Steyning.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="../media/bath-oval-1800.webp" data-w="1800" data-h="1200"><img src="../media/bath-oval-760.webp" srcset="../media/bath-oval-480.webp 480w, ../media/bath-oval-760.webp 760w, ../media/bath-oval-1200.webp 1200w, ../media/bath-oval-1600.webp 1600w, ../media/bath-oval-1800.webp 1800w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 32vw, 543px" width="1800" height="1200" fetchpriority="high" decoding="async" alt="Oval bath against stone tiles, with the taps on the wall"></a>
+        <figcaption>A bathroom. Each of the three is from a different job.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section class="pale" aria-labelledby="reno-house">
+    <div class="in job">
+    <h2 id="reno-house">One house, from the loft down</h2>
+    <p>The owner had just bought it, in or near Worthing. This is the work they listed in their Checkatrade review of August 2025.</p>
+    <dl class="five">
         <div><dt>Loft</dt><dd>A new boiler, moved up here from a bedroom</dd></div>
         <div><dt>Outside</dt><dd>Repairs and pointing, new fascias and gutters</dd></div>
-        <div><dt>Ways in</dt><dd>A new porch, patio doors, windows and doors</dd></div>
+        <div><dt>Doors and windows</dt><dd>New windows, doors and patio doors, and a porch</dd></div>
         <div><dt>Downstairs</dt><dd>The kitchen and the cloakroom renovated</dd></div>
-        <div><dt>All through</dt><dd>The wiring replaced, with a new fuse box</dd></div>
-      </dl>
-      <blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;Tony was able to clarify exactly all costs needed for repair and renovation&hellip; Tidy throughout, with all works completed to high standards.&rdquo;</blockquote>
+        <div><dt>Wiring</dt><dd>Replaced, with a new fuse box</dd></div>
+    </dl>
+    <blockquote>“Tony was able to clarify exactly all costs needed for repair and renovation… Tidy throughout, with all works completed to high standards.”</blockquote>
     </div>
   </section>
 
-  <section class="shell reno-more" aria-labelledby="reno-more">
-    <h2 id="reno-more">Other houses we&rsquo;ve done up</h2>
-    <div class="reno-cards">
+  <section class="in job" aria-labelledby="reno-more">
+    <h2 id="reno-more">Other houses we’ve done up</h2>
+    <div class="cols c3">
       <article>
         <h3>Arundel and the villages round it</h3>
-        <blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;It would have been far more stressful without Tony&rsquo;s patient advice and support. He offered useful design ideas and was always mindful of providing solutions within my budget.&rdquo;</blockquote>
-        <p class="town-when">A whole house, November 2024</p>
-        <blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;Tony and his team carried out some major renovations to my house 2 years ago so I had no hesitation in asking him to come back.&rdquo;</blockquote>
-        <p class="town-when">Kitchen work and a driveway, August 2026</p>
+        <blockquote>“It would have been far more stressful without Tony’s patient advice and support. He offered useful design ideas and was always mindful of providing solutions within my budget.”</blockquote>
+        <p class="src">A whole house, November 2024</p>
+        <blockquote>“Tony and his team carried out some major renovations to my house 2 years ago so I had no hesitation in asking him to come back.”</blockquote>
+        <p class="src">Kitchen work and a driveway, August 2026</p>
       </article>
       <article>
         <h3>Goring and Ferring</h3>
         <p>Bathrooms, kitchen, windows, doors and painting.</p>
-        <blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;They were all such a lovely friendly team of workers, always tidied up and we highly recommend Tony and his team.&rdquo;</blockquote>
-        <p class="town-when">August 2024</p>
+        <blockquote>“They were all such a lovely friendly team of workers, always tidied up and we highly recommend Tony and his team.”</blockquote>
+        <p class="src">August 2024</p>
       </article>
       <article>
-        <h3>Near Croydon</h3>
-        <blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;Polite, friendly and really went the extra mile to make sure we were in our property before Xmas!&rdquo;</blockquote>
-        <p class="town-when">A home renovation, February 2025</p>
+        <h3>In before Christmas</h3>
+        <blockquote>“Polite, friendly and really went the extra mile to make sure we were in our property before Xmas!”</blockquote>
+        <p class="src">A house near Croydon, February 2025</p>
       </article>
-    </div>
-    <div class="reno-rooms">
-      <figure><img src="../media/X0410-utility-760.webp" srcset="../media/X0410-utility-480.webp 480w, ../media/X0410-utility-760.webp 760w, ../media/X0410-utility-1200.webp 1200w, ../media/X0410-utility-1600.webp 1600w" sizes="(max-width: 820px) calc(100vw - 36px), 45vw" width="1600" height="1200" loading="lazy" decoding="async" alt="White utility room with a deep sink, wall cupboards and a washing machine under the worktop"><figcaption>A utility room we refitted near Steyning. The washing machine and the sink fit along one wall.</figcaption></figure>
-      <figure><img src="../media/X0423-props-760.webp" srcset="../media/X0423-props-480.webp 480w, ../media/X0423-props-760.webp 760w, ../media/X0423-props-1200.webp 1200w, ../media/X0423-props-1600.webp 1600w" sizes="(max-width: 820px) calc(100vw - 36px), 45vw" width="1900" height="950" loading="lazy" decoding="async" alt="Steel props holding up a ceiling beside a brick pillar"><figcaption>A kitchen in Worthing, with the ceiling propped so the brick pillar could come out. Then we fitted the new kitchen. <a href="../structural.html#knock-through">See the steel that went in</a></figcaption></figure>
     </div>
   </section>
 
-  <section id="electrics" class="band town-band" aria-labelledby="electrics-title">
-    <div class="shell reno-electrics">
-      <h2 id="electrics-title">Rewiring and electrics</h2>
-      <div>
-        <p><b>Only need an electrician?</b> You don&rsquo;t need a builder for that. <a href="https://www.electricalcompetentperson.co.uk/">Find a registered one by postcode</a>.</p>
-        <p>We do the electrics when they&rsquo;re part of a building job. We bring in a qualified electrician, who signs off their own work. A new fuse box or a new circuit has to be <a href="https://www.planningportal.co.uk/permission/common-projects/electrics/building-regulations">certified under the building regulations</a>, so ask for that certificate and keep it.</p>
-        <p>We&rsquo;ve had a house rewired as part of a renovation, put light and power into a new car port, and taken out a wall that had electrics on it. One customer in Littlehampton wrote about our electrician and plumber: &ldquo;All other trades people they have brought in have been excellent too.&rdquo;</p>
+  <section class="ends in split" aria-labelledby="reno-lodge">
+    <div class="words">
+        <h2 id="reno-lodge">A holiday lodge, built from the ground up</h2>
+        <p>It’s in Worthing. We built all of it, down to the kitchen and the wet rooms.</p>
+        <p class="more"><a href="../case/highdown.html">See the lodge</a></p>
+      </div>
+      <figure>
+        <a class="zoom" href="../media/X0057-cover-3145.webp" data-w="3145" data-h="1997"><img src="../media/X0057-cover-760.webp" srcset="../media/X0057-cover-760.webp 760w, ../media/X0057-cover-1520.webp 1520w, ../media/X0057-cover-2375.webp 2375w, ../media/X0057-cover-2880.webp 2880w, ../media/X0057-cover-3145.webp 3145w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="3145" height="1997" loading="lazy" decoding="async" alt="Kitchen, dining table and living room of a lodge under one roof with timber beams"></a>
+      </figure>
+  </section>
+
+  <section id="electrics" class="pale" aria-labelledby="electrics-title" tabindex="-1">
+    <div class="in split">
+    <div class="words">
+        <h2 id="electrics-title">Rewiring and electrics</h2>
+      </div>
+      <div class="words">
+        <p>We do the electrics when they’re part of a building job. We bring in a qualified electrician, who signs off their own work. A new fuse box or a new circuit has to be <a href="https://www.planningportal.co.uk/permission/common-projects/electrics/building-regulations">certified under the building regulations</a>, so ask for that certificate and keep it.</p>
+        <p>We’ve had a house rewired as part of a renovation, put light and power into a new car port, and taken out a wall that had electrics on it. One customer in Littlehampton wrote about our electrician and plumber: “All other trades people they have brought in have been excellent too.”</p>
+        <p>If you only need an electrician, you can <a href="https://www.electricalcompetentperson.co.uk/">find a registered one by postcode</a>.</p>
       </div>
     </div>
   </section>
 
-  <section class="shell town-asked" aria-labelledby="town-asked-title">
+  <section class="ends in job" aria-labelledby="town-asked-title">
     <h2 id="town-asked-title">Before you ring</h2>
-    <dl>
-      <div><dt>What will it cost, and how long will it take?</dt><dd>Tony gives you a price once he&rsquo;s seen the house. If you have a figure you can&rsquo;t go over, tell him at the start, so he can say what fits inside it. Ask for dates at the same time, and tell him if there&rsquo;s a day you have to be in by.</dd></div>
-      <div><dt>Can we live there while you work?</dt><dd>Other customers have stayed while we worked. If you stay, we tape round the doors, lay dust sheets and cover the floors. If the kitchen, the only bathroom or the wiring is part of it, ask Tony how long you&rsquo;d be without it.</dd></div>
-      <div><dt>Do we need planning permission?</dt><dd>Not usually for work inside. If the house is listed, you need consent even for some inside work, so check before anybody starts. Planning Portal has <a href="https://www.planningportal.co.uk/permission/common-projects/internal-walls/internal-walls-planning-permission">a short page on it</a>.</dd></div>
-      <div><dt>We&rsquo;ve just bought an older house. What should we check?</dt><dd>If it was built or done up before 2000 there could be asbestos in it. Tell Tony, and find out before anything is knocked out. The Health and Safety Executive says <a href="https://www.hse.gov.uk/asbestos/faq.htm">where it&rsquo;s usually found</a>.</dd></div>
-      <div><dt>We don&rsquo;t have drawings</dt><dd>Tony can come before you have any. If the job needs them, there&rsquo;s a local architect we work with regularly. If a wall is holding something up, he can help arrange the engineer&rsquo;s calculations, and we deal with building control.</dd></div>
-      <div><dt>We only want one or two rooms done</dt><dd>That&rsquo;s fine. You can also <a href="../structural.html">have a wall taken out</a>, <a href="../garage-conversions.html">turn the garage into a room</a> or <a href="../loft-conversions.php/">use the loft</a>.</dd></div>
+    <dl class="asked">
+        <div><dt>What will it cost, and how long will it take?</dt><dd>Tony gives you a price once he’s seen the house. If you have a figure you can’t go over, tell him at the start, so he can say what fits inside it. Ask for dates at the same time, and tell him if there’s a day you have to be in by.</dd></div>
+        <div><dt>Who does the work?</dt><dd>Luca runs the job with our regular crew, and we bring in the electrician, the plumber and the plasterer.</dd></div>
+        <div><dt>Can we live there while you work?</dt><dd>Other customers have stayed while we worked. If you stay, we tape round the doors, lay dust sheets and cover the floors. If the kitchen, the only bathroom or the wiring is part of it, ask Tony how long you’d be without it.</dd></div>
+        <div><dt>Do we need planning permission?</dt><dd>Not usually for work inside. If the house is listed, you need consent even for some inside work, so check before anybody starts. Planning Portal has <a href="https://www.planningportal.co.uk/permission/common-projects/internal-walls/internal-walls-planning-permission">a short page on it</a>.</dd></div>
+        <div><dt>We’ve just bought an older house. What should we check?</dt><dd>If it was built or done up before 2000 there could be asbestos in it. Tell Tony, and find out before anything is knocked out. The Health and Safety Executive says <a href="https://www.hse.gov.uk/asbestos/faq.htm">where it’s usually found</a>.</dd></div>
+        <div><dt>We don’t have drawings</dt><dd>Tony can come before you have any. If the job needs them, there’s a local architect we work with regularly. If a wall is holding something up, he can help arrange the engineer’s calculations, and we deal with building control.</dd></div>
+        <div><dt>We only want one or two rooms done</dt><dd>That’s fine. You can also <a href="../structural.html">have a wall taken out</a>, <a href="../garage-conversions.html">turn the garage into a room</a> or <a href="../loft-conversions.php/">use the loft</a>.</dd></div>
     </dl>
   </section>
 
-  <div class="shell case-ending work-ending">
-    <section id="project-enquiry" class="project-contact" aria-labelledby="town-enquiry-title">
+  <section id="project-enquiry" class="pale" aria-labelledby="town-enquiry-title">
+    <div class="in ask">
       <div>
         <h2 id="town-enquiry-title">Ask about your house</h2>
-        <p>Tell Tony your town and which rooms you want done. If you&rsquo;ve just bought it, say when you get the keys. Photos of the worst bits help.</p>
+        <p>Tell Tony your town and which rooms you want done. If you’ve just bought it, say when you get the keys. Photos of the worst bits help.</p>
+        <p>Tony answers the phone himself and comes out quickly to look. The visit and the quote are free.</p>
       </div>
-      <div class="project-contact-actions">
-        <a class="outline-action" href="tel:+447748807313" data-goatcounter-click="renovations-call">Call 07748 807313</a>
-        <div class="contact-email">
-          <a class="text-action" href="mailto:info@arundelconstruction.co.uk?subject=Renovation%20enquiry&amp;body=Town%3A%0D%0AWhich%20rooms%20or%20jobs%3A%0D%0AIs%20the%20house%20empty%2C%20or%20are%20you%20living%20there%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20few%20photos%20if%20you%20can." data-goatcounter-click="renovations-email">Email <span>info@arundelconstruction.co.uk</span></a>
-          <p class="email-spelling">Our email address uses &ldquo;arundel&rdquo; without the s.</p>
+      <div class="ways">
+        <a class="btn" href="tel:+447748807313" data-goatcounter-click="renovations-call">Call 07748 807313</a>
+        <a class="btn line" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20we%27d%20like%20some%20work%20done%20on%20a%20house%20in%20" data-goatcounter-click="renovations-whatsapp">WhatsApp Tony</a>
+        <p>We’re Arundels, with an s. Our email and website are “arundel”, without the s.</p>
+        <div class="mail">
+          <a href="mailto:info@arundelconstruction.co.uk?subject=Renovation%20enquiry&amp;body=Town%3A%0D%0AWhich%20rooms%20or%20jobs%3A%0D%0AIs%20the%20house%20empty%2C%20or%20are%20you%20living%20there%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20few%20photos%20if%20you%20can." data-goatcounter-click="renovations-email"><span id="email-address">info@arundelconstruction.co.uk</span></a>
+          <button class="copy-email" type="button" aria-label="Copy email address" hidden>Copy</button>
         </div>
-        <a class="text-action" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20we%27d%20like%20some%20work%20done%20on%20a%20house%20in%20" data-goatcounter-click="renovations-whatsapp">WhatsApp</a>
+        <p class="copy-status" role="status"></p>
       </div>
-    </section>
-    <nav class="case-nav" aria-label="More of our work">
-      <a href="../structural.html" class="case-previous"><span>Only need one wall out?</span><span class="case-link-title">Taking walls out</span></a>
-      <a href="../areas-covered.php/" class="case-next"><span>Look up your town</span><span class="case-link-title">Where we work</span></a>
-      <a href="../work.html">All projects</a>
-    </nav>
-  </div>
+    </div>
+  </section>
 </main>
-<footer class="site-footer band"><div class="shell footer-inner">
-<div><p>Arundels Construction (Sussex) Limited. Registered in England and Wales, company number 17292291.</p></div><a href="../privacy.html">Privacy &amp; registered office</a>
-</div></footer>
+
+<footer class="foot">
+  <div class="in">
+    <nav aria-label="All kinds of work">
+      <a href="../house-extensions.html">Extensions</a>
+      <a href="../kitchens.html">Kitchens</a>
+      <a href="../bathrooms.html">Bathrooms</a>
+      <a href="../loft-conversions.php/">Lofts</a>
+      <a href="../structural.html">Walls and steel</a>
+      <a href="../car-ports.html">Car ports</a>
+      <a href="../garage-conversions.html">Garages</a>
+      <a href="../renovations.php/">Whole houses</a>
+      <a href="../work.html">All our work</a>
+      <a href="../areas-covered.php/">Towns we cover</a>
+      <a href="../about-us.php/">Who we are</a>
+      <a href="../extensions-worthing.html">Extensions in Worthing</a>
+    </nav>
+    <div class="small">
+      <p>We’re Arundels Construction (Sussex) Limited, registered in England and Wales, company number 17292291. Registered office: Basepoint Business Centre, Little High Street, Shoreham-by-Sea, West Sussex, BN43&nbsp;5EG.</p>
+      <a href="../privacy.html">Privacy</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

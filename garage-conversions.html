@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Arundels Construction converts garages across West Sussex. Read about a garage turned into an office and see what Tony looks at on a visit.">
-<title>Garage conversions in West Sussex | Arundels Construction</title>
+<meta name="description" content="Garages turned into rooms round Worthing, Littlehampton and Chichester: one is an office now. Tony comes to look himself, and the quote is free.">
+<title>Garage conversions in Worthing, Littlehampton &amp; Chichester</title>
 <!-- pass-on -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Arundels Construction">
@@ -12,281 +12,227 @@
 <meta property="og:title" content="Garages made into rooms: Tony at Arundels Construction">
 <meta property="og:description" content="Ring Tony on 07748 807313. He comes to look himself, and the quote’s free.">
 <meta property="og:url" content="https://arundelconstruction.co.uk/garage-conversions.html">
-<meta property="og:image" content="https://arundelconstruction.co.uk/media/pass-extension.jpg">
+<meta property="og:image" content="https://arundelconstruction.co.uk/media/pass-garage.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Photo of a job by Arundels Construction">
 <meta name="twitter:card" content="summary_large_image">
 <!-- /pass-on -->
-<link rel="stylesheet" href="t1.css">
-<style>
-  body.garage {
-    --garage-edge: clamp(18px, 3vw, 72px);
-    --garage-stage: min(calc(100% - 2 * var(--garage-edge)), 1840px);
-    --garage-gap: clamp(20px, 3vw, 56px);
-    --garage-space: clamp(32px, 4vw, 66px);
-    --garage-accent: #d8d0c8;
-  }
-  .garage .shell, .garage-stage { width: var(--garage-stage); margin-inline: auto; }
-  .garage-opening { padding-block: clamp(22px, 2.5vw, 52px) var(--garage-space); }
-  .garage-opening h1 { font-size: clamp(39px, 5vw, 78px); }
-  .garage-opening h1 + p { margin-top: 10px; }
-  .garage-intro {
-    display: grid;
-    gap: 22px;
-    margin-top: clamp(21px, 2.3vw, 43px);
-  }
-  .garage-proof {
-    border-inline-start: 2px solid var(--garage-accent);
-    padding-inline-start: clamp(13px, 1.4vw, 23px);
-  }
-  .garage-proof h2 { font-size: clamp(25px, 2.45vw, 37px); line-height: 1.08; }
-  .garage-proof blockquote {
-    max-width: 43ch;
-    margin-top: 8px;
-    color: var(--ink);
-    font-size: clamp(17px, 1.28vw, 23px);
-    line-height: 1.4;
-  }
-  .garage-source { margin-top: 3px; color: var(--muted); font-size: 14px; }
-  .garage-source a { display: inline-flex; align-items: center; min-height: 30px; color: inherit; }
-  .garage-older { margin-top: 5px; max-width: 49ch; font-size: 15px; }
-  .garage-source a:focus-visible, .garage-source a:hover { color: var(--ink); }
-  .garage-visit h2 { font-size: clamp(22px, 1.8vw, 31px); }
-  .garage-visit p { margin-top: 7px; max-width: 46ch; }
-  .garage-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 16px; margin-top: 13px; }
-  .garage-actions .text-action { font-size: 15px; }
-  .garage-ideas { background: var(--panel); }
-  .garage-ideas .garage-stage { padding-block: var(--garage-space); }
-  .garage-ideas h2, .garage-process h2 { font-size: clamp(32px, 3.9vw, 55px); }
-  .garage-gallery, .garage-pair {
-    display: grid;
-    gap: clamp(20px, 3vw, 38px) var(--garage-gap);
-    align-items: start;
-  }
-  .garage-gallery { margin-top: clamp(17px, 2vw, 32px); }
-  .garage-gallery h3 {
-    font-size: clamp(23px, 2.2vw, 34px);
-    line-height: 1.12;
-    font-weight: 585;
-    letter-spacing: -.035em;
-  }
-  .garage-gallery h3 + p { margin-top: 8px; }
-  .garage-gallery p, .garage-process p { max-width: 52ch; }
-  .garage-gallery figure { min-width: 0; }
-  .garage-gallery figure img { width: 100%; background: var(--canvas); }
-  .garage-gallery figcaption {
-    margin: 0 0 9px;
-    max-width: 56ch;
-    color: var(--garage-accent);
-    font-size: clamp(14px, 1vw, 16px);
-    line-height: 1.4;
-  }
-  .garage-living figure { margin-top: 12px; }
-  .garage-gallery + .garage-gallery {
-    border-top: 1px solid var(--line);
-    margin-top: clamp(24px, 3.2vw, 54px);
-    padding-top: clamp(24px, 3.2vw, 54px);
-  }
-  .garage-workshop .text-action { display: inline-flex; align-items: center; min-height: 44px; }
-  .garage-process { display: grid; gap: 12px var(--garage-gap); padding-block: var(--garage-space); }
-  .garage-process p + p { margin-top: 12px; }
-  .garage-page .project-contact-actions a[href^="mailto:"] { flex-wrap: wrap; column-gap: .3em; }
-  .garage .case-nav h2 { grid-column: 1 / -1; font-size: 1.125rem; margin: 0 0 .35em; }
-  .garage .case-nav .case-link-title { text-decoration-line: underline; }
-  @media (min-width: 821px) {
-    .garage-intro { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--garage-gap); align-items: start; }
-    .garage-living { grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); }
-    .garage-office { max-width: 560px; }
-    .garage-bedroom { grid-template-columns: minmax(0, .95fr) minmax(0, 2.05fr); }
-    .garage-bedroom .garage-pair { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); }
-    .garage-kitchen { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-    .garage-workshop, .garage-process { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-    .garage-kitchen-gallery, .garage-workshop { max-width: calc(1140px + var(--garage-gap)); }
-  }
-  @media (max-width: 820px) {
-    .garage-gallery, .garage-pair { gap: 20px; }
-    #garage-lead { border-top: 1px solid var(--line); padding-top: 20px; }
-  }
-</style>
+<link rel="stylesheet" href="w.css">
+<link rel="stylesheet" href="mend.css">
 <script defer src="t1.js"></script>
+<script defer src="/letter-source.js"></script>
+<script defer src="w.js"></script>
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0e0f11">
+<meta name="theme-color" content="#ffffff">
 <link rel="preload" href="fonts/inter-0.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://arundelconstruction.co.uk/garage-conversions.html">
-<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
+<script id="gc-ref">(function(){var g=window.goatcounter=window.goatcounter||{};if(navigator.webdriver||/HeadlessChrome|Electron\//.test(navigator.userAgent))g.no_onload=true;try{var u=new URL(location.href),f=u.searchParams.get("from");if(f===null)return;g.referrer=function(){return f!=="direct"&&/^[a-z0-9._-]+$/i.test(f)?"https://"+f+"/":""};if(f!=="letter")u.searchParams.delete("from");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}})()</script>
 <script data-goatcounter="https://arundelconstruction.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </head>
-<body class="work garage" id="top">
+<body class="rest p-garage-conversions" id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <div class="mast-inner shell">
-    <a class="brand" href="index.html" aria-label="Arundels Construction home">
-      <span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span>
-    </a>
+  <div class="mast-inner in">
+    <a class="brand" href="index.html" aria-label="Arundels Construction home"><span class="brand-name">ARUNDELS</span><span class="brand-trade">CONSTRUCTION</span></a>
     <nav class="primary-nav" aria-label="Main navigation">
+      <details class="what"><summary>What we do</summary><div>
+      <a href="house-extensions.html">Extensions</a>
+      <a href="kitchens.html">Kitchens</a>
+      <a href="bathrooms.html">Bathrooms</a>
+      <a href="loft-conversions.php/">Lofts</a>
+      <a href="structural.html">Walls and steel</a>
+      <a href="car-ports.html">Car ports</a>
+      <a href="garage-conversions.html">Garages</a>
+      <a href="renovations.php/">Whole houses</a>
+      </div></details>
       <a href="work.html">Work</a>
-      <a href="structural.html">Structural work</a>
       <a href="index.html#area">Where we work</a>
     </nav>
     <div class="header-actions">
-      <a class="header-quote" href="#project-enquiry">Ask for a quote</a>
-      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="garage-conversions-call">Call</a>
+      <a class="call" href="tel:+447748807313" aria-label="Call 07748 807313" data-goatcounter-click="garage-conversions-call">Call<span class="num">&nbsp;07748 807313</span></a>
+      <a class="btn header-quote" href="#project-enquiry">Ask for a quote</a>
       <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">Menu</button>
     </div>
   </div>
   <nav id="site-menu" aria-label="Site menu" hidden>
+    <div class="two-by-two">
+      <a href="house-extensions.html">Extensions</a>
+      <a href="kitchens.html">Kitchens</a>
+      <a href="bathrooms.html">Bathrooms</a>
+      <a href="loft-conversions.php/">Lofts</a>
+      <a href="structural.html">Walls and steel</a>
+      <a href="car-ports.html">Car ports</a>
+      <a href="garage-conversions.html">Garages</a>
+      <a href="renovations.php/">Whole houses</a>
+    </div>
     <a href="work.html">Work</a>
-    <a href="structural.html">Structural work</a>
-    <a href="index.html#area">Where we work</a>
+    <a href="areas-covered.php/#area-list">Where we work</a>
     <a href="#project-enquiry">Ask for a quote</a>
     <a href="tel:+447748807313" data-goatcounter-click="garage-conversions-call">Call 07748 807313</a>
   </nav>
 </header>
-<main id="main" class="garage-page">
-  <section class="shell garage-opening" aria-labelledby="garage-title">
-    <h1 id="garage-title">Garage conversions</h1>
-    <p>We&rsquo;re based near Worthing and convert garages across West Sussex, <a href="bognor-regis.php/">Bognor Regis</a> included.</p>
-    <div class="garage-intro">
-      <section class="garage-proof" aria-labelledby="garage-proof-title">
-        <h2 id="garage-proof-title">A garage turned into an office</h2>
-        <blockquote cite="https://www.checkatrade.com/trades/arundelsconstruction/reviews">&ldquo;Very pleased with the work, Tony was fantastic throughout keeping communications high at all times. Would definitely recommend.&rdquo;</blockquote>
-        <p class="garage-source"><time datetime="2021-10-18">18 October 2021</time> &middot; <a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">Checkatrade reviews</a></p>
-      </section>
-      <section class="garage-visit" aria-labelledby="garage-visit-title">
-        <h2 id="garage-visit-title">What Tony looks at on a visit</h2>
-        <p>Tony looks at the garage floor, where insulation could go and what could replace the old garage door. If you want to use the room year-round, tell him how you plan to use it so you can talk about heating on the visit.</p>
-        <div class="garage-actions">
-          <a class="outline-action" href="#project-enquiry">Ask Tony about your garage</a>
-          <a class="text-action" href="tel:+447748807313" data-goatcounter-click="garage-conversions-call">Call Tony</a>
-        </div>
-      </section>
-    </div>
-  </section>
 
-  <section class="band garage-ideas" aria-labelledby="rooms-title">
-    <div class="garage-stage">
-      <h2 id="rooms-title">Room ideas from other builds</h2>
-      <div class="garage-gallery garage-living">
-        <section class="garage-office" aria-labelledby="garage-office-title">
-          <h3 id="garage-office-title">Planning a home office</h3>
-          <p>Show Tony where you&rsquo;d put a desk. That gives us a starting point for the window, sockets and heating.</p>
-          <figure>
-            <figcaption>Littlehampton loft conversion. We fitted a new stair and took the room through to carpeting.</figcaption>
-            <img data-slot="garage-loft-room" data-frame="D112-room"
-            src="media/D112-room-760.webp"
-            srcset="media/D112-room-480.webp 480w, media/D112-room-760.webp 760w, media/D112-room-1200.webp 1200w, media/D112-room-1600.webp 1600w, media/D112-room-2200.webp 2200w"
-            sizes="(max-width: 650px) and (min-resolution: 4dppx) calc((100vw - 36px) * 0.5), (max-width: 650px) and (min-resolution: 3dppx) calc((100vw - 36px) * 0.6667), (max-width: 820px) calc(100vw - 2 * clamp(18px, 3vw, 24.6px)), min(40vw, 560px)" width="2200" height="1630"
-            loading="lazy" decoding="async" alt="Plastered and painted loft room with recessed downlights, fitted window, radiator and grey carpet">
-          </figure>
-        </section>
-        <section id="garage-lead" aria-labelledby="garage-lead-title">
-          <h3 id="garage-lead-title">A sitting room</h3>
-          <figure>
-            <figcaption>Worthing holiday lodge, which we built from the ground up.</figcaption>
-            <img data-slot="garage-lead" data-frame="H023-lounge"
-            src="media/H023-lounge-1200.webp"
-            srcset="media/H023-lounge-480.webp 480w, media/H023-lounge-760.webp 760w, media/H023-lounge-1200.webp 1200w, media/H023-lounge-1600.webp 1600w, media/H023-lounge-2200.webp 2200w"
-            sizes="(max-width: 650px) and (min-resolution: 4dppx) calc((100vw - 36px) * 0.5), (max-width: 650px) and (min-resolution: 3dppx) calc((100vw - 36px) * 0.6667), (max-width: 820px) calc(100vw - 2 * clamp(18px, 3vw, 24.6px)), min(54vw, 1020px)" width="2200" height="1630"
-            fetchpriority="high" decoding="async" alt="Finished living room with blue sofas, timber-slatted wall, wood floor and daylight window">
-          </figure>
-        </section>
+<main id="main">
+  <section class="in open garage-opening" aria-labelledby="garage-title" tabindex="-1">
+      <div class="open-words">
+        <h1 id="garage-title">Garage conversions in Worthing, Littlehampton and Chichester</h1>
+        <p>We’re based near Worthing and turn garages into rooms across West Sussex, including <a href="bognor-regis.php/">Bognor Regis</a>.</p>
+      <div class="begin-then">
+        <p class="more"><a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">9.88 out of 10 from 53 reviews on Checkatrade</a></p>
+        <a class="btn" href="#project-enquiry">Ask Tony about your garage</a>
+      </div></div><div class="garage-review">
+        <h2 class="review-title" id="garage-proof-title">A Chichester garage turned into an office</h2>
+        <blockquote>“Very pleased with the work, Tony was fantastic throughout keeping communications high at all times. Would definitely recommend.”</blockquote>
+        <p class="src">October 2021 · <a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">Checkatrade reviews</a></p>
       </div>
+  </section>
 
-      <section class="garage-gallery garage-bedroom" aria-labelledby="garage-bedroom-title">
-        <div>
-          <h3 id="garage-bedroom-title">A bedroom and shower</h3>
-          <p>If you&rsquo;re planning a shower, tell Tony where you&rsquo;d put it and show him any steps between the garage and the house.</p>
-        </div>
-        <div class="garage-pair">
-          <figure>
-            <figcaption>Ground-floor bedroom in the Worthing lodge.</figcaption>
-            <img data-slot="garage-bedroom" data-frame="H032-bedroom"
-            src="media/H032-bedroom-1200.webp"
-            srcset="media/H032-bedroom-480.webp 480w, media/H032-bedroom-760.webp 760w, media/H032-bedroom-1200.webp 1200w, media/H032-bedroom-1600.webp 1600w, media/H032-bedroom-2200.webp 2200w"
-            sizes="(max-width: 650px) and (min-resolution: 4dppx) calc((100vw - 36px) * 0.5), (max-width: 650px) and (min-resolution: 3dppx) calc((100vw - 36px) * 0.6667), (max-width: 820px) calc(100vw - 2 * clamp(18px, 3vw, 24.6px)), min(35vw, 690px)" width="2200" height="1630"
-            loading="lazy" decoding="async" alt="Sunlit ground-floor double bedroom with solid oak door, slatted timber wall and dark wood flooring">
-          </figure>
-          <figure>
-            <figcaption>Worthing lodge shower room. A sliding door leads straight in from a bedroom, with no step.</figcaption>
-            <img data-slot="garage-wetroom" data-frame="X0049-wetroom-shower-side"
-            src="media/X0049-wetroom-shower-side-1200.webp"
-            srcset="media/X0049-wetroom-shower-side-480.webp 480w, media/X0049-wetroom-shower-side-760.webp 760w, media/X0049-wetroom-shower-side-1200.webp 1200w, media/X0049-wetroom-shower-side-1600.webp 1600w, media/X0049-wetroom-shower-side-2200.webp 2200w"
-            sizes="(max-width: 650px) and (min-resolution: 4dppx) calc((100vw - 36px) * 0.5), (max-width: 650px) and (min-resolution: 3dppx) calc((100vw - 36px) * 0.6667), (max-width: 820px) calc(100vw - 2 * clamp(18px, 3vw, 24.6px)), min(26.05vw, 512px)" width="2200" height="2233"
-            loading="lazy" decoding="async" alt="Worthing lodge wet room with its basin, mirror, towel rail and shower">
-          </figure>
-        </div>
-      </section>
+  <section class="in job" aria-labelledby="garage-part">
+    <div class="top-words">
+      <h2 id="garage-part">Converting the back half of a garage</h2>
+      <p>On a different job, we kept the front as a garage. These photos show the new room at the back while work was under way.</p>
+    </div>
+    <div class="row even" style="--cols:1.000fr 1.000fr">
+      <figure>
+        <a class="zoom" href="media/garage-doors-2200.webp" data-w="2200" data-h="2200"><img src="media/garage-doors-760.webp" srcset="media/garage-doors-480.webp 480w, media/garage-doors-760.webp 760w, media/garage-doors-1200.webp 1200w, media/garage-doors-1600.webp 1600w, media/garage-doors-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="2200" height="2200" loading="lazy" decoding="async" alt="White glass doors in a brick wall, under a short flat roof with a black gutter"></a>
+        <figcaption><b>24 June 2025</b> The new glass doors, from the garden.</figcaption>
+      </figure>
+      <figure>
+        <a class="zoom" href="media/garage-room-1200.webp" data-w="1200" data-h="1200"><img src="media/garage-room-760.webp" srcset="media/garage-room-480.webp 480w, media/garage-room-760.webp 760w, media/garage-room-1200.webp 1200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 780px" width="1200" height="1200" loading="lazy" decoding="async" alt="Plastered room with a grey wood floor, a radiator and an open door into a garage"></a>
+        <figcaption><b>8 July</b> Two weeks later the floor and the radiator were in. The walls were still bare plaster. The door leads into the part kept as a garage.</figcaption>
+      </figure>
+    </div>
+  </section><section class="in job garage-alternate" aria-labelledby="garage-loft-title"><div>
+        <h2 class="small" id="garage-loft-title">Garage renovation in Littlehampton</h2>
+        <blockquote>“With so many construction companies to choose from, we were lucky to find Arundels as they have done an excellent job.”</blockquote>
+        <p class="src">In Littlehampton. <a href="https://www.checkatrade.com/trades/arundelsconstruction/reviews">Checkatrade review</a>, November 2022</p>
+      </div><figure>
+        <a class="zoom" href="media/garage-side-2200.webp" data-w="2200" data-h="1466"><img src="media/garage-side-760.webp" srcset="media/garage-side-480.webp 480w, media/garage-side-760.webp 760w, media/garage-side-1200.webp 1200w, media/garage-side-1600.webp 1600w, media/garage-side-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 65vw, (max-width: 760px) and (min-resolution: 2.5dppx) 84vw, (max-width: 760px) 125vw, (max-width: 1680px) 62vw, 1000px" width="2200" height="1466" fetchpriority="high" decoding="async" alt="Low garage building with pale green boards, a new white door, two windows and roof lights"></a><figcaption>Littlehampton garage renovation. We also <a href="case/chalet-loft.html">converted the loft on this house</a>.</figcaption>
+      </figure></section>
 
-      <section class="garage-gallery garage-kitchen-gallery" aria-labelledby="garage-kitchen-title">
-        <div>
-          <h3 id="garage-kitchen-title">A kitchen or utility room</h3>
-          <p>If you want a sink in your garage, tell Tony so he can look at where the waste pipe could go.</p>
-        </div>
-        <div class="garage-pair garage-kitchen">
-          <figure>
-            <figcaption>Worthing lodge kitchen. We left the roof timbers on show over the kitchen and sitting room.</figcaption>
-            <img data-slot="garage-kitchen" data-frame="X1253-kitchen" src="media/X1253-kitchen-760.webp" srcset="media/X1253-kitchen-480.webp 480w, media/X1253-kitchen-760.webp 760w, media/X1253-kitchen-1200.webp 1200w, media/X1253-kitchen-1600.webp 1600w, media/X1253-kitchen-2200.webp 2200w" sizes="(max-width: 650px) and (min-resolution: 4dppx) calc((100vw - 36px) * 0.5), (max-width: 650px) and (min-resolution: 3dppx) calc((100vw - 36px) * 0.6667), (max-width: 820px) calc(100vw - 2 * clamp(18px, 3vw, 24.6px)), min(45.5vw, 570px)" width="2200" height="1637" loading="lazy" decoding="async" alt="Dark kitchen with an island hob, fitted ovens and a mirrored splashback behind a white sink">
-          </figure>
-          <figure>
-            <figcaption>Utility refit near Steyning. The washing machine and sink fit along one wall.</figcaption>
-            <img data-slot="garage-utility" data-frame="X0410-utility"
-            src="media/X0410-utility-760.webp"
-            srcset="media/X0410-utility-480.webp 480w, media/X0410-utility-760.webp 760w, media/X0410-utility-1200.webp 1200w, media/X0410-utility-1600.webp 1600w, media/X0410-utility-2200.webp 2200w"
-            sizes="(max-width: 650px) and (min-resolution: 4dppx) calc((100vw - 36px) * 0.5), (max-width: 650px) and (min-resolution: 3dppx) calc((100vw - 36px) * 0.6667), (max-width: 820px) calc(100vw - 2 * clamp(18px, 3vw, 24.6px)), min(45vw, 570px)" width="2200" height="1679"
-            loading="lazy" decoding="async" alt="White cupboards, a deep sink and a washing machine fitted along one wall">
-          </figure>
-        </div>
-      </section>
-
-      <section class="garage-gallery garage-workshop" aria-labelledby="garage-workshop-title">
-        <div>
-          <h3 id="garage-workshop-title">A workshop</h3>
-          <p>We built this detached motorcycle workshop in Offington on new foundations.</p>
-          <a class="text-action" href="case/offington-workshop.html">See the Offington workshop</a>
-        </div>
-        <figure>
-          <figcaption>New Offington workshop. The walls are insulated behind the cladding.</figcaption>
-          <img data-slot="garage-workshop" data-frame="X0234-workshop" src="media/X0234-workshop-1200.webp" srcset="media/X0234-workshop-480.webp 480w, media/X0234-workshop-760.webp 760w, media/X0234-workshop-1200.webp 1200w, media/X0234-workshop-1600.webp 1600w, media/X0234-workshop-2200.webp 2200w" sizes="(max-width: 650px) and (min-resolution: 4dppx) calc((100vw - 36px) * 0.5), (max-width: 650px) and (min-resolution: 3dppx) calc((100vw - 36px) * 0.6667), (max-width: 820px) calc(100vw - 2 * clamp(18px, 3vw, 24.6px)), min(45vw, 570px)" width="2200" height="1630" loading="lazy" decoding="async" alt="Detached pale cement-board garden workshop with three side windows and a rear door">
-        </figure>
-      </section>
+  <section class="ends in job">
+    <div class="cols">
+      
+      
+      <article>
+        <h2 class="small" id="garage-visit-title">What Tony looks at on a visit</h2>
+        <p>Tony looks at the garage floor, where insulation could go and what could replace the old garage door. Tell him if you’ll use the room all year, so you can talk about heating.</p>
+      </article>
     </div>
   </section>
 
-  <section class="shell garage-process" aria-labelledby="garage-examples-title">
-    <h2 id="garage-examples-title">Who does the work</h2>
-    <div>
-      <p>Luca runs the job day to day with our regular crew. We bring in specialist plasterers, qualified electricians and plumbers, and coordinate with building control.</p>
-      <p>If you live in the house during the work, we tape around doors, lay dust sheets and cover the floors.</p>
+  <section class="pale" aria-labelledby="rooms-title">
+    <div class="in job">
+    <div class="top-words">
+      <h2 id="rooms-title">Rooms we’ve built on other jobs</h2>
+      <p>These rooms show what we can build or fit in a space like yours.</p>
+    </div>
+    <div class="ideas">
+      <article>
+      <figure>
+        <a class="zoom" href="media/D112-room-2200.webp" data-w="2200" data-h="1630"><img src="media/D112-room-760.webp" srcset="media/D112-room-480.webp 480w, media/D112-room-760.webp 760w, media/D112-room-1200.webp 1200w, media/D112-room-1600.webp 1600w, media/D112-room-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 32vw, (max-width: 760px) and (min-resolution: 2.5dppx) 42vw, (max-width: 760px) 62vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1630" loading="lazy" decoding="async" alt="Plastered and painted loft room with a fitted window, radiator and grey carpet"></a>
+      </figure>
+      <h3 id="garage-office-title">An office</h3>
+      <p>In a loft in Littlehampton. Show Tony where your desk would go, so he can plan the window and the sockets.</p>
+      </article>
+      <article id="garage-lead" tabindex="-1">
+      <figure>
+        <a class="zoom" href="media/H023-lounge-2200.webp" data-w="2200" data-h="1630"><img src="media/H023-lounge-760.webp" srcset="media/H023-lounge-480.webp 480w, media/H023-lounge-760.webp 760w, media/H023-lounge-1200.webp 1200w, media/H023-lounge-1600.webp 1600w, media/H023-lounge-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 32vw, (max-width: 760px) and (min-resolution: 2.5dppx) 42vw, (max-width: 760px) 62vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1630" loading="lazy" decoding="async" alt="Finished living room with blue sofas, timber-slatted wall, wood floor and daylight window"></a>
+      </figure>
+      <h3 id="garage-lead-title">A sitting room</h3>
+      <p>In a holiday lodge in Worthing.</p>
+      </article>
+      <article>
+      <figure>
+        <a class="zoom" href="media/H032-bedroom-2200.webp" data-w="2200" data-h="1630"><img src="media/H032-bedroom-760.webp" srcset="media/H032-bedroom-480.webp 480w, media/H032-bedroom-760.webp 760w, media/H032-bedroom-1200.webp 1200w, media/H032-bedroom-1600.webp 1600w, media/H032-bedroom-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 32vw, (max-width: 760px) and (min-resolution: 2.5dppx) 42vw, (max-width: 760px) 62vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1630" loading="lazy" decoding="async" alt="Sunlit ground-floor double bedroom with solid oak door, slatted timber wall and dark wood flooring"></a>
+      </figure>
+      <h3 id="garage-bedroom-title">A bedroom</h3>
+      <p>In the same lodge, on the ground floor, for anybody who can’t manage stairs.</p>
+      </article>
+      <article>
+      <figure>
+        <a class="zoom" href="media/X0049-wetroom-shower-side-2200.webp" data-w="2200" data-h="2233"><img src="media/X0049-wetroom-shower-side-760.webp" srcset="media/X0049-wetroom-shower-side-480.webp 480w, media/X0049-wetroom-shower-side-760.webp 760w, media/X0049-wetroom-shower-side-1200.webp 1200w, media/X0049-wetroom-shower-side-1600.webp 1600w, media/X0049-wetroom-shower-side-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 32vw, (max-width: 760px) and (min-resolution: 2.5dppx) 42vw, (max-width: 760px) 62vw, (max-width: 1680px) 31vw, 520px" width="2200" height="2233" loading="lazy" decoding="async" alt="Worthing lodge wet room with its basin, mirror, towel rail and shower"></a>
+      </figure>
+      <h3 id="garage-shower-title">A shower room</h3>
+      <p>In the lodge too, with no step. Tell Tony about any steps between your garage and the house.</p>
+      </article>
+      <article>
+      <figure>
+        <a class="zoom" href="media/X1253-kitchen-2200.webp" data-w="2200" data-h="1637"><img src="media/X1253-kitchen-760.webp" srcset="media/X1253-kitchen-480.webp 480w, media/X1253-kitchen-760.webp 760w, media/X1253-kitchen-1200.webp 1200w, media/X1253-kitchen-1600.webp 1600w, media/X1253-kitchen-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 32vw, (max-width: 760px) and (min-resolution: 2.5dppx) 42vw, (max-width: 760px) 62vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1637" loading="lazy" decoding="async" alt="Dark kitchen with an island hob, fitted ovens and a mirrored splashback behind a white sink"></a>
+      </figure>
+      <h3 id="garage-kitchen-title">A kitchen</h3>
+      <p>In the lodge. Ask Tony where the waste pipe from your sink could run.</p>
+      </article>
+      <article>
+      <figure>
+        <a class="zoom" href="media/X0410-utility-2200.webp" data-w="2200" data-h="1679"><img src="media/X0410-utility-760.webp" srcset="media/X0410-utility-480.webp 480w, media/X0410-utility-760.webp 760w, media/X0410-utility-1200.webp 1200w, media/X0410-utility-1600.webp 1600w, media/X0410-utility-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 32vw, (max-width: 760px) and (min-resolution: 2.5dppx) 42vw, (max-width: 760px) 62vw, (max-width: 1680px) 31vw, 520px" width="2200" height="1679" loading="lazy" decoding="async" alt="White cupboards, a deep sink and a washing machine fitted along one wall"></a>
+      </figure>
+      <h3 id="garage-utility-title">A utility room</h3>
+      <p>In a house near Steyning, with everything along one wall.</p>
+      </article>
+    </div>
     </div>
   </section>
-  <div class="shell case-ending work-ending">
-    <section id="project-enquiry" class="project-contact" aria-labelledby="garage-enquiry-title">
+
+  <section class="ends in job" aria-labelledby="garage-asked-title">
+    <h2 id="garage-asked-title">Before you ring</h2>
+    <dl class="asked">
+        <div><dt>What should we sort out first?</dt><dd>Tell Tony how old the garage is and whether it’ll be empty. If it was built or done up before 2000 there could be asbestos in it, in a cement roof for instance. Find out before anything is knocked out. The Health and Safety Executive says <a href="https://www.hse.gov.uk/asbestos/faq.htm">where it’s usually found</a>.</dd></div>
+        <div><dt>Do we need permission?</dt><dd>Planning permission, not usually, if the work is inside and the garage isn’t made bigger. Ask the council first if it will be a separate home for somebody. Some newer estates and conservation areas have rules of their own, and Planning Portal has <a href="https://www.planningportal.co.uk/permission/common-projects/garage-conversion/planning-permission">the full list</a>. Building control has to pass it when a garage becomes a room to live in. We deal with them.</dd></div>
+        <div id="garage-examples-title"><dt>Who does the work?</dt><dd>Luca runs the job day to day with our regular crew. We bring in the plasterer, the electrician and the plumber.</dd></div>
+        <div><dt>Can we live in the house while you work?</dt><dd>If you stay, we tape round the doors, lay dust sheets and cover the floors. Ask Tony at the visit whether the power or the water has to go off, and when.</dd></div>
+        <div><dt>What will it cost, and how long will it take?</dt><dd>Tony gives you a price once he’s seen it. Ask him for dates at the same time.</dd></div>
+        
+    </dl>
+  </section>
+
+  <section class="ends in job garage-extra" aria-labelledby="garage-workshop-title"><div><h2 id="garage-workshop-title">A workshop in the garden</h2><p>Keeping your garage? We built this insulated, ten-metre workshop in Offington, Worthing, for working on motorcycles.</p></div><a class="project-photo" href="case/offington-workshop.html"><img src="media/X0234-workshop-760.webp" srcset="media/X0234-workshop-480.webp 480w, media/X0234-workshop-760.webp 760w, media/X0234-workshop-1200.webp 1200w, media/X0234-workshop-1600.webp 1600w, media/X0234-workshop-2200.webp 2200w" sizes="(max-width: 760px) 92vw, 32vw" alt="Finished detached workshop with three windows and pale cladding" width="2200" height="1630" loading="lazy" decoding="async"><span>See the Offington workshop</span></a></section>
+  <section id="project-enquiry" class="pale" aria-labelledby="garage-enquiry-title">
+    <div class="in ask">
       <div>
         <h2 id="garage-enquiry-title">Ask about your garage conversion</h2>
-        <p>Send your town, a rough size and a photo of the garage opening if you have one. Say whether the garage is attached and what you want to use the room for.</p>
+        <p>Send your town, a rough size and a photo of the garage door if you have one. Say whether it’s attached to the house and what you want the room for.</p>
+        <p>Tony answers the phone himself and comes out quickly to look. The visit and the quote are free.</p>
       </div>
-      <div class="project-contact-actions">
-        <a class="outline-action" href="tel:+447748807313" data-goatcounter-click="garage-conversions-call">Call 07748 807313</a>
-        <div class="contact-email">
-          <a class="text-action" href="mailto:info@arundelconstruction.co.uk?subject=Garage%20conversion%20enquiry&amp;body=Town%3A%0D%0ARough%20garage%20size%3A%0D%0AIs%20the%20garage%20attached%20to%20the%20house%3F%0D%0AWhat%20would%20you%20use%20the%20new%20room%20for%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20photo%20of%20the%20garage%20opening%20if%20you%20have%20one." data-goatcounter-click="garage-conversions-email">Email <span>info@arundelconstruction.co.uk</span></a>
-          <p class="email-spelling">Our email address uses “arundel” without the s.</p>
+      <div class="ways">
+        <a class="btn" href="tel:+447748807313" data-goatcounter-click="garage-conversions-call">Call 07748 807313</a>
+        <a class="btn line" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20I%27m%20thinking%20about%20converting%20my%20garage.%20Town%3A%20" data-goatcounter-click="garage-conversions-whatsapp">WhatsApp Tony</a>
+        <p>We’re Arundels, with an s. Our email and website are “arundel”, without the s.</p>
+        <div class="mail">
+          <a href="mailto:info@arundelconstruction.co.uk?subject=Garage%20conversion%20enquiry&amp;body=Town%3A%0D%0ARough%20garage%20size%3A%0D%0AIs%20the%20garage%20attached%20to%20the%20house%3F%0D%0AWhat%20would%20you%20use%20the%20new%20room%20for%3F%0D%0AWhen%20would%20you%20like%20to%20start%3F%0D%0APlease%20attach%20a%20photo%20of%20the%20garage%20opening%20if%20you%20have%20one." data-goatcounter-click="garage-conversions-email"><span id="email-address">info@arundelconstruction.co.uk</span></a>
+          <button class="copy-email" type="button" aria-label="Copy email address" hidden>Copy</button>
         </div>
-        <a class="text-action" href="https://wa.me/447748807313?text=Hi%20Tony%2C%20I%27m%20thinking%20about%20converting%20my%20garage.%20Town%3A%20" data-goatcounter-click="garage-conversions-whatsapp">WhatsApp</a>
+        <p class="copy-status" role="status"></p>
       </div>
-    </section>
-    <nav class="case-nav" aria-labelledby="garage-related-title">
-      <h2 id="garage-related-title">More projects and services</h2>
-      <a href="case/highdown.html" class="case-previous"><span>Related project</span><span class="case-link-title">Highdown Hideaways lodge</span></a>
-      <a href="structural.html" class="case-next"><span>Structural work</span><span class="case-link-title">Kitchen knock-throughs &amp; steelwork</span></a>
-      <a href="work.html">All projects</a>
-    </nav>
-  </div>
+    </div>
+  </section>
+<nav class="ends in job garage-related" aria-labelledby="garage-related-title"><h2 id="garage-related-title">More projects and services</h2><ul><li><a href="case/highdown.html">The Worthing lodge build</a></li><li><a href="structural.html">Kitchen knock-throughs and steelwork</a></li><li><a href="work.html">All projects</a></li></ul></nav>
 </main>
-<footer class="site-footer band"><div class="shell footer-inner">
-<div><p>Arundels Construction (Sussex) Limited. Registered in England and Wales, company number 17292291.</p></div><a href="privacy.html">Privacy &amp; registered office</a>
-</div></footer>
+
+<footer class="foot">
+  <div class="in">
+    <nav aria-label="All kinds of work">
+      <a href="house-extensions.html">Extensions</a>
+      <a href="kitchens.html">Kitchens</a>
+      <a href="bathrooms.html">Bathrooms</a>
+      <a href="loft-conversions.php/">Lofts</a>
+      <a href="structural.html">Walls and steel</a>
+      <a href="car-ports.html">Car ports</a>
+      <a href="garage-conversions.html">Garages</a>
+      <a href="renovations.php/">Whole houses</a>
+      <a href="work.html">All our work</a>
+      <a href="areas-covered.php/">Towns we cover</a>
+      <a href="about-us.php/">Who we are</a>
+      <a href="extensions-worthing.html">Extensions in Worthing</a>
+    </nav>
+    <div class="small">
+      <p>We’re Arundels Construction (Sussex) Limited, registered in England and Wales, company number 17292291. Registered office: Basepoint Business Centre, Little High Street, Shoreham-by-Sea, West Sussex, BN43&nbsp;5EG.</p>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

@@ -1,0 +1,127 @@
+.work-first {
+  display: grid;
+  grid-template-columns: minmax(280px, .78fr) minmax(0, 1.22fr);
+  grid-template-areas: "heading photo" "visit photo";
+  grid-template-rows: 1fr auto;
+  gap: 16px clamp(24px, 4vw, 88px);
+  padding-block: clamp(26px, 4vw, 72px);
+}
+
+.work-first-copy { grid-area: heading; align-self: end; }
+.work-first-enquire { grid-area: visit; }
+
+.work-first h1 {
+  font-size: clamp(32px, 4.2vw, 77px);
+  line-height: 1.02;
+  letter-spacing: -.05em;
+  text-wrap: balance;
+}
+
+.work-first h1 small {
+  display: block;
+  margin-top: 16px;
+  font-size: clamp(16px, 1.2vw, 20px);
+  line-height: 1.35;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.work-first-enquire > p {
+  max-width: 41ch;
+}
+
+.work-first-enquire .reach {
+  margin-block: 10px 8px;
+}
+
+.work-first-enquire .work-first-rating {
+  font-size: 14px;
+}
+
+.work-first-photo {
+  grid-area: photo;
+  align-self: center;
+  justify-self: start;
+  width: min(100%, 1000px);
+  display: block;
+  text-decoration: none;
+}
+
+.work-first-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+}
+
+.work-first-photo span {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 9px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.work-first-photo:is(:hover, :focus-visible) span {
+  text-decoration: underline;
+}
+
+.service-doors {
+  padding-bottom: clamp(24px, 4vw, 64px);
+}
+
+.service-doors nav {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.service-doors nav a.big {
+  grid-column: auto;
+  grid-row: auto;
+}
+
+.service-doors nav a.big .pic {
+  flex: none;
+  aspect-ratio: 3 / 2;
+}
+
+.service-doors nav a.big b {
+  font-size: clamp(15px, 1.15vw, 19px);
+}
+
+@media (max-width: 760px) {
+  .work-first {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "heading" "photo" "visit";
+    gap: 12px;
+    padding-block: 15px 5px;
+  }
+
+  .work-first h1 {
+    font-size: clamp(28px, 8vw, 37px);
+  }
+
+  .work-first h1 small {
+    margin-top: 9px;
+  }
+
+  .work-first-photo img {
+    aspect-ratio: 1.75;
+  }
+
+  .service-doors nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .service-doors nav .pic,
+  .service-doors nav a.big .pic {
+    aspect-ratio: 1.2;
+  }
+}
+
+@media (min-width: 761px) {
+  .front .front-project-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
