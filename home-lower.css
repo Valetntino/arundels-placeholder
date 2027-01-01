@@ -1,0 +1,66 @@
+.front .front-project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 2.2vw, 34px);
+}
+
+.front .featured-project {
+  grid-column: 1 / -1;
+}
+
+.front .featured-project img {
+  aspect-ratio: 4 / 3;
+}
+
+.front .featured-project h3 {
+  font-size: clamp(21px, 2.2vw, 32px);
+}
+
+.front-all-work {
+  margin-top: 16px;
+}
+
+.front #crew {
+  padding-block: clamp(32px, 4.8vw, 76px);
+}
+
+.front #crew .who {
+  gap: clamp(28px, 4vw, 64px);
+}
+
+.front .insurance {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.front-answers {
+  max-width: 52ch;
+  margin-top: 18px;
+  border-block: 1px solid var(--line);
+}
+
+.front-answers > summary {
+  min-height: 44px;
+  padding-block: 11px;
+  font-weight: 620;
+  cursor: pointer;
+}
+
+.front .front-answers .facts,
+.front #reviews .front-answers > figure:first-of-type {
+  margin-block: 6px 20px;
+}
+
+.front #reviews .front-answers > figure:last-of-type {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 761px) {
+  .front .front-project-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .front .featured-project {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+}
