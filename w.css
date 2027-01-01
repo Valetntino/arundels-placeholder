@@ -421,8 +421,8 @@ main a.small-project { color: var(--ink); font-weight: 600; }
 main a.go { display: inline-block; min-height: 0; padding-block: 11px; line-height: 1.4; color: var(--ink); font-weight: 600; text-decoration-line: none; }
 .go-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp(150px, 20vw, 250px), 1fr)); column-gap: 24px; }
 .go-list li { margin: 0; padding: 0; border-top: 1px solid var(--line); }
-main a.go::after, main :is(.project-photo h3, .project-photo > span, .small-project span, .map-open, .job-door h2, a.door :is(h2, h3))::after { content: "\a0\2192"; color: var(--red); font-weight: 500; position: relative; left: 0; transition: left .18s; }
-main .town-map .map-open::after { content: "\a0\2193"; }
+main a.go::after, main :is(.project-photo h3, .project-photo > span, .small-project span, .job-door h2, a.door :is(h2, h3))::after { content: "\a0\2192"; color: var(--red); font-weight: 500; position: relative; left: 0; transition: left .18s; }
+main .town-map :is(.map-open, .map-close)::after { content: ""; display: inline-block; width: 8px; height: 8px; margin: 0 0 3px 10px; border: solid currentColor; border-width: 0 1.7px 1.7px 0; transform: rotate(45deg); } main .town-map .map-close::after { margin-bottom: -2px; transform: rotate(225deg); }
 main .small-project span { text-wrap: balance; }
 main :is(.mail a, a.text-action) { color: #b02a1b; font-weight: 500; }
 main a.go[href^="http"]::after { content: "\a0\2197"; }
@@ -587,3 +587,4 @@ main .price-note > .guide-price + .guide-price { margin-top: 10px; } .price-said
 /* One that stands alone keeps its arrow beside the words, as in the menu. */
 :is(.local-examples, .footer-routes, .nearby-routes) > summary { width: fit-content; padding: 11px 26px 11px 0; }
 @media (prefers-reduced-motion: reduce) { details > summary::after { transition: none; } }
+@media (min-width: 761px) { .practical-answers.towns summary { padding-block: 12px; } }
