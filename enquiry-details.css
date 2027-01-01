@@ -95,6 +95,7 @@ main:has(:is(#letter-loft-months, #letter-loft-enquiry):target) :is(.loft-letter
     column-gap: clamp(32px, 5vw, 96px);
   }
 
+  :is(section, .job):has(> .practical-answers) > .after { grid-column: 2; margin-top: 18px; }
   :is(section, .job):has(> .practical-answers) > .practical-answers {
     grid-column: 2;
     max-width: none;
