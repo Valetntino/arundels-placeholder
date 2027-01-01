@@ -71,3 +71,33 @@ main:has(#letter-loft:target) :is(.loft-letter-timeline, .loft-letter-proof),
 main:has(:is(#letter-loft-months, #letter-loft-enquiry):target) :is(.loft-letter-ask, .loft-letter-contact) {
   display: block;
 }
+
+/* One row under a photo: email, WhatsApp, and what to say. */
+.photo-enquiry > p:has(a) {
+  display: inline-block;
+  margin-right: 24px;
+}
+
+.loft-proof-default .btn + .more {
+  margin-top: 12px;
+}
+
+/* A question that takes two lines keeps them under each other, beside the triangle. */
+.practical-answers summary {
+  padding-left: 1.15em;
+  text-indent: -1.15em;
+}
+
+@media (min-width: 900px) {
+  :is(section, .job):has(> .practical-answers) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    column-gap: clamp(32px, 5vw, 96px);
+  }
+
+  :is(section, .job):has(> .practical-answers) > .practical-answers {
+    grid-column: 2;
+    max-width: none;
+    margin-top: 0;
+  }
+}
