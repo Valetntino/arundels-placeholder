@@ -1,0 +1,16 @@
+/* Photos that open large on a tap, with photo-view.js. */
+.zoom { display: block; position: relative; cursor: zoom-in; }
+.zoom::after { content: ""; position: absolute; right: 8px; bottom: 8px; width: 30px; height: 30px; background: #0e0f11b8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f4f0e9' stroke-width='2'%3E%3Cpath d='M14 5h5v5M10 19H5v-5M19 5l-6 6M5 19l6-6'/%3E%3C/svg%3E") center / 18px no-repeat; }
+@media (max-width: 820px) { :is(.days, .chi-pair) .zoom::after { width: 24px; height: 24px; right: 5px; bottom: 5px; background-size: 14px; } }
+.photo-view { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #08090a; color: var(--ink); overscroll-behavior: contain; }
+.photo-view[open] { display: grid; grid-template-rows: auto 1fr auto auto 1.3fr; }
+.photo-view::backdrop { background: #08090a; }
+.pv-top { display: flex; justify-content: space-between; align-items: center; padding: 6px 8px 6px 18px; }
+.pv-top p { color: var(--muted); font-size: 15px; }
+.photo-view button { width: 48px; height: 48px; display: grid; place-items: center; border: 0; background: #08090a99; color: var(--ink); cursor: pointer; }
+.photo-view svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2; }
+.pv-stage { grid-row: 3; position: relative; display: grid; place-items: center; min-height: 0; touch-action: pan-y pinch-zoom; }
+.pv-stage img { max-width: 100%; max-height: calc(100vh - 150px); max-height: calc(100dvh - 150px); width: auto; height: auto; min-height: 0; object-fit: contain; }
+.pv-prev, .pv-next { position: absolute; top: calc(50% - 24px); z-index: 1; }
+.pv-prev { left: 0; } .pv-next { right: 0; }
+.pv-cap { grid-row: 4; padding: 12px 18px 22px; min-height: 5.2em; max-width: 72ch; margin-inline: auto; font-size: 17px; color: var(--ink); }
