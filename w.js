@@ -181,3 +181,12 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && what.open) { what.open = false; what.querySelector("summary").focus(); } });
   }
 })();
+
+// A link to one town (areas-covered.php/#arundel) opens that town's row.
+(() => {
+  const open = () => {
+    const row = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (row && row.matches("details:not([open])")) { row.open = true; row.scrollIntoView(); }
+  };
+  addEventListener("hashchange", open); open();
+})();
