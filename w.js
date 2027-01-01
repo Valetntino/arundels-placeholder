@@ -54,7 +54,16 @@
       view.close();
       setTimeout(() => { history.scrollRestoration = "auto"; }, 200);
       const back = links[at] || from;
-      if (back) { back.focus({ preventScroll: true }); const r = back.getBoundingClientRect(); if (back !== from || r.bottom < 110 || r.top > innerHeight - 40) back.scrollIntoView({ block: "center", behavior: "instant" }); }
+      if (back) {
+        for (let fold = back.closest("details:not([open])"); fold; fold = fold.parentElement.closest("details:not([open])")) {
+          fold.open = true;
+        }
+        back.focus({ preventScroll: true });
+        const r = back.getBoundingClientRect();
+        if (back !== from || r.bottom < 110 || r.top > innerHeight - 40) {
+          back.scrollIntoView({ block: "center", behavior: "instant" });
+        }
+      }
     }
 
     // "One like this": the photo comes along, on the page, in the WhatsApp message and in the email.

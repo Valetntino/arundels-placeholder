@@ -37,7 +37,7 @@ figcaption { text-wrap: balance; }
 .brand-trade { margin-top: 3px; font-size: 10.6px; font-weight: 640; line-height: 1; letter-spacing: .31em; color: var(--red); }
 .primary-nav, .header-actions { display: flex; align-items: center; gap: clamp(18px, 2.2vw, 34px); font-size: 16px; }
 .primary-nav a, .primary-nav summary, .header-actions .call { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-.primary-nav a:hover, .header-actions .call:hover, #site-menu a:hover { text-decoration: underline; }
+.primary-nav a:hover, .header-actions .call:hover, #site-menu a:not(.btn):hover { color: #b02a1b; }
 .header-actions .call { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .menu-toggle, #site-menu { display: none; }
 .what { position: relative; } .what summary { cursor: pointer; list-style: none; } .what summary::-webkit-details-marker { display: none; }
@@ -58,7 +58,7 @@ figcaption { text-wrap: balance; }
 .open figure a { display: block; text-decoration: none; }
 .open img { aspect-ratio: 3 / 2; object-fit: cover; max-height: calc(100svh - 150px); min-height: 320px; }
 figcaption, .cap { margin-top: 10px; font-size: 15.5px; line-height: 1.42; color: var(--soft); }
-.open figure a:hover figcaption { text-decoration: underline; text-underline-offset: .25em; }
+.open figure a:hover figcaption { color: #b02a1b; }
 figcaption b { font-weight: 600; color: var(--ink); }
 
 /* doors */
@@ -120,6 +120,19 @@ a.town { text-underline-offset: .18em; text-decoration-color: var(--ink); } a.to
 .row.r4.tall img { aspect-ratio: 3 / 4; }
 .row.r2 { grid-template-columns: 1fr 1fr; } .row.r3 { grid-template-columns: .8fr 1.5fr 1.5fr; } .row.r4 { grid-template-columns: repeat(4, 1fr); }
 .zoom { display: block; overflow: hidden; cursor: zoom-in; background: var(--pale); } .zoom img { transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+a.zoom[href]:has(img) { position: relative; }
+main a.zoom[href]:has(img)::after {
+  content: "";
+  position: absolute;
+  inset: auto 8px 8px auto;
+  width: 30px;
+  height: 30px;
+  border-radius: 3px;
+  background: #0e0f11c4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M14 5h5v5M10 19H5v-5M19 5l-6 6M5 19l6-6'/%3E%3C/svg%3E") center / 18px no-repeat;
+  pointer-events: none;
+}
+main .ba.on .before a.zoom[href]:has(img)::after { inset-inline: 8px auto; }
+.ba.on .before .zoom { clip-path: inset(0 calc(100% - var(--at)) 0 0); }
 .job .said { max-width: 1000px; } .job h2 ~ .said { margin-top: 26px; }
 .said blockquote { max-width: 46ch; }
 .questions { padding-block: var(--rest); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 30px var(--gap); }
@@ -217,7 +230,7 @@ html:has(.view[open]) { overflow: hidden; }
 .foot { border-top: 1px solid var(--line); padding-block: 34px 44px; margin-top: 0; font-size: 15.5px; }
 .pale + .foot { border: 0; }
 .foot nav { display: flex; flex-wrap: wrap; gap: 0 26px; }
-.foot nav a, .foot .small a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; } .foot a:hover { text-decoration: underline; }
+.foot nav a, .foot .small a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; } .foot a:hover { color: #b02a1b; }
 .foot .small { margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 40px; color: var(--soft); font-size: 14.5px; }
 .foot .small p { max-width: 90ch; }
 
@@ -398,7 +411,7 @@ main a.small-project { color: var(--ink); font-weight: 600; }
 main a.go { display: inline-block; min-height: 0; padding-block: 11px; line-height: 1.4; color: var(--ink); font-weight: 600; text-decoration-line: none; }
 .go-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp(150px, 20vw, 250px), 1fr)); column-gap: 24px; }
 .go-list li { margin: 0; padding: 0; border-top: 1px solid var(--line); }
-main a.go::after, main :is(.project-photo h3, .project-photo > span, .small-project span, .map-open)::after { content: "\a0\2192"; color: var(--red); font-weight: 500; position: relative; left: 0; transition: left .18s; }
+main a.go::after, main :is(.project-photo h3, .project-photo > span, .small-project span, .map-open, .job-door h2, a.door :is(h2, h3))::after { content: "\a0\2192"; color: var(--red); font-weight: 500; position: relative; left: 0; transition: left .18s; }
 main .town-map .map-open::after { content: "\a0\2193"; }
 main .small-project span { text-wrap: balance; }
 main :is(.mail a, a.text-action) { color: #b02a1b; font-weight: 500; }
@@ -406,10 +419,129 @@ main a.go[href^="http"]::after { content: "\a0\2197"; }
 main :is(.nine nav b, .project-photo h3, .project-photo span, .small-project span, .door h2, .door h3, .door .line, .job-door h2, .job-card-inner h3) { text-decoration-line: none; }
 .project-photo > img, .project-photo picture, .nine nav .pic img, .work-first-photo img { transition: filter .2s; }
 @media (hover: hover) {
-  main :is(p, li, dd, figcaption, td) a:not(.btn, .go, .town, .soft, .small-project):hover { text-decoration-line: underline; }
+  main :is(p, li, dd, figcaption, td) a:not(.btn, .go, .town, .soft, .small-project):hover { color: #841d13; }
   main a.go:hover::after, main .project-photo:hover :is(h3, span)::after, main .small-project:hover span::after { left: 4px; }
   main :is(.project-photo, .work-first-photo, .nine nav a):hover img { filter: brightness(1.07); }
   main .nine nav a:hover b, main .project-photo:hover h3 { color: #b02a1b; }
 }
-main a:focus-visible, main a:focus-visible :is(h2, h3, b, span) { text-decoration-line: underline; }
+main a:is(:hover, :focus-visible), main a:focus-visible :is(h2, h3, b, span),
+main :is(.jump, .find) a:hover { text-decoration-line: none; }
 @media (prefers-reduced-motion: reduce) { main a *, main a::after, main a *::after { transition: none !important; } }
+
+.decisions {
+  display: grid;
+  gap: 18px var(--gap);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 18px;
+}
+.decisions > div {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.decisions dd { margin-top: 5px; }
+.proof-brief { margin-top: 24px; }
+main .job > .practical-answers.proof-fold, .stages .practical-answers.proof-fold {
+  grid-column: auto;
+  margin-top: 24px;
+}
+.proof-brief .practical-answers { margin-top: 0; }
+.proof-brief .after { margin-top: 10px; }
+main .price-note .practical-answers.price-fold {
+  margin-top: 20px;
+  max-width: 62ch;
+}
+.price-fold .decisions {
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: 0;
+}
+.price-fold .decisions > div { border: 0; padding-top: 0; }
+.stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px var(--gap);
+  margin-top: 24px;
+}
+.stages > article { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 10px; }
+.stages > article > figure img {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.proof-fold > details[open] { padding-bottom: 16px; }
+.proof-fold > details > :is(.row, .byday, p, .words) { margin-top: 12px; }
+.proof-fold > details > p { padding-bottom: 0; }
+.review-layout { margin-top: 24px; }
+.selected-review { max-width: 54ch; }
+.selected-review article > p:not(.src) { margin-top: 8px; }
+.review-fold article { margin-top: 14px; }
+.review-fold article + p { margin-top: 16px; }
+.practical-answers > details > summary > h3 { display: inline; font: inherit; }
+.practical-answers > details > :is(.asked, .lines) { margin: 8px 0 20px; }
+.practical-answers .asked { grid-template-columns: minmax(0, 1fr); }
+.extension-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px var(--gap);
+  margin-top: 24px;
+}
+.extension-card { scroll-margin-top: 24px; }
+.extension-card > figure img { aspect-ratio: 3 / 2; object-fit: cover; }
+.extension-card > h3 { margin-top: 13px; font-size: clamp(18px, 1.55vw, 24px); }
+.extension-card > .more { margin-top: 2px; }
+.extension-card .proof-fold summary { font-size: 15px; }
+.compact-review h3 { font-size: 19px; margin-bottom: 10px; }
+
+@media (max-width: 1000px) {
+  .extension-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  main a.zoom[href]:has(img)::after {
+    inset: auto 6px 6px auto;
+    width: 22px;
+    height: 22px;
+    background-size: 15px;
+  }
+  main .ba.on a.zoom[href]:has(img)::after {
+    width: 20px;
+    height: 20px;
+    background-size: 13px;
+  }
+  main .ba.on .before a.zoom[href]:has(img)::after { inset-inline: 6px auto; }
+  .p-garage-conversions main [aria-labelledby="rooms-title"] a.zoom[href]:has(img)::after,
+  main a.zoom[href*="X0410-utility"]:has(img)::after {
+    inset: 6px 6px auto auto;
+  }
+  .decisions, .extension-cards, .stages { grid-template-columns: minmax(0, 1fr); }
+  .loft-cover.open .loft-opening-photo img,
+  .loft-case-cover.open > figure img {
+    aspect-ratio: 3 / 2;
+    height: auto;
+    min-height: 0;
+    object-fit: cover;
+  }
+}
+@media (min-width: 900px) {
+  main .price-note .guide-price {
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 0;
+  }
+  main .price-note .practical-answers.price-fold { max-width: none; }
+  main .in.job:has(> .proof-fold) {
+    display: block;
+  }
+  main .loft-fit .roof {
+    grid-template-rows: min-content 1fr;
+    align-items: start;
+  }
+  .p-chalet-loft .pairs h2 { min-height: 2.25em; }
+}
+
+/* The four houses line up, name beside name and review beside review, however long a caption runs. */
+.extension-card > .row-said { margin-top: 14px; } .extension-card > .row-said blockquote { font-size: 16px; line-height: 1.45; } .extension-card > .row-said .src { margin-top: 6px; }
+.extension-card > .proof-fold { margin-top: 16px; }
+main .price-note > .guide-price + .guide-price { margin-top: 10px; } .price-said { margin-top: 22px; }
+@media (min-width: 761px) {
+  .extension-card { display: grid; grid-template-rows: subgrid; grid-row: span 5; row-gap: 0; align-content: start; }
+  .extension-card > .more { grid-row: 3; } .extension-card > .row-said { grid-row: 4; } .extension-card > .proof-fold { grid-row: 5; }
+}
+@media (min-width: 900px) { main .price-note > .price-said { grid-column: 2; } main .price-note > .guide-price + .guide-price { grid-row: 2; } }
