@@ -86,6 +86,10 @@
   aspect-ratio: 3 / 2;
 }
 
+/* On tall screens the other doors turn 4:3 (w.css, .nine nav .pic). The first one follows, or it stands shorter. */
+@media (min-width: 1081px) and (min-height: 860px) {
+  .service-doors nav a.big .pic { aspect-ratio: 4 / 3; }
+}
 .service-doors nav a.big b {
   font-size: clamp(15px, 1.15vw, 19px);
 }
