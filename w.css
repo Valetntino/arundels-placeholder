@@ -387,3 +387,29 @@ picture { display: contents; }
 @media (max-width: 760px) { .begin .begin-side picture img { aspect-ratio: 631 / 722 !important; height: auto !important; max-height: none !important; } }
 .next > h2 { margin-bottom: clamp(18px, 1.6vw, 28px); }
 @media (max-width: 760px) { .p-renovations .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }      /* the wide photo above pushed the two below over the edge */
+
+/* What can be pressed, without underlines. The user, 1 Jan 2027, 09:02Z: "the way things are underlined to be shown
+   as cliable is very ugly". The rest is our reading of it, theirs to change:
+   Alone on its line: bold, a small red arrow. Inside a sentence: red. A photo: its title and the same arrow.
+   The line comes back only under the keyboard's focus and, in a sentence, under the mouse. */
+main a, .foot a { text-decoration-line: none; }
+main :is(p, li, dd, figcaption, td) a:not(.btn, .go, .town, .soft, .small-project) { color: #b02a1b; font-weight: 500; text-decoration-line: none; }
+main a.small-project { color: var(--ink); font-weight: 600; }
+main a.go { display: inline-block; min-height: 0; padding-block: 11px; line-height: 1.4; color: var(--ink); font-weight: 600; text-decoration-line: none; }
+.go-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(clamp(150px, 20vw, 250px), 1fr)); column-gap: 24px; }
+.go-list li { margin: 0; padding: 0; border-top: 1px solid var(--line); }
+main a.go::after, main :is(.project-photo h3, .project-photo > span, .small-project span, .map-open)::after { content: "\a0\2192"; color: var(--red); font-weight: 500; position: relative; left: 0; transition: left .18s; }
+main .town-map .map-open::after { content: "\a0\2193"; }
+main .small-project span { text-wrap: balance; }
+main :is(.mail a, a.text-action) { color: #b02a1b; font-weight: 500; }
+main a.go[href^="http"]::after { content: "\a0\2197"; }
+main :is(.nine nav b, .project-photo h3, .project-photo span, .small-project span, .door h2, .door h3, .door .line, .job-door h2, .job-card-inner h3) { text-decoration-line: none; }
+.project-photo > img, .project-photo picture, .nine nav .pic img, .work-first-photo img { transition: filter .2s; }
+@media (hover: hover) {
+  main :is(p, li, dd, figcaption, td) a:not(.btn, .go, .town, .soft, .small-project):hover { text-decoration-line: underline; }
+  main a.go:hover::after, main .project-photo:hover :is(h3, span)::after, main .small-project:hover span::after { left: 4px; }
+  main :is(.project-photo, .work-first-photo, .nine nav a):hover img { filter: brightness(1.07); }
+  main .nine nav a:hover b, main .project-photo:hover h3 { color: #b02a1b; }
+}
+main a:focus-visible, main a:focus-visible :is(h2, h3, b, span) { text-decoration-line: underline; }
+@media (prefers-reduced-motion: reduce) { main a *, main a::after, main a *::after { transition: none !important; } }
