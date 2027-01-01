@@ -6,6 +6,7 @@
 <meta name="description" content="New kitchens near Worthing, with the plastering, wiring and floor done too. How long you’re without a sink, what moves the price, and photos of ours. The visit and the quote are free.">
 <title>Kitchens and kitchen fitting near Worthing | Arundels</title>
 <link rel="stylesheet" href="w.css">
+<link rel="stylesheet" href="enquiry-details.css">
 <script defer src="t1.js"></script>
 <script defer src="/letter-source.js"></script>
 <script defer src="w.js"></script>
@@ -81,7 +82,15 @@
       </figure>
   </section>
 
-  <section class="in job">
+  <nav class="in jump" aria-label="Kitchen projects">
+    <div>
+      <a class="go" href="#ferring-kitchen">Open up a wall</a>
+      <a class="go" href="#replacement-kitchen">Replace a kitchen</a>
+      <a class="go" href="#extend-kitchen">Extend the kitchen</a>
+    </div>
+  </nav>
+
+  <section class="in job" id="ferring-kitchen">
     <h2>Two brick arches out, a white and oak kitchen in</h2>
     <p>Near Ferring, in 2024. Two arches cut the room in half, so we took them out and put a steel beam in. Under three months later this kitchen was in, with the hob on the island. That’s the kitchen at the top of this page.</p>
     <div class="row r2">
@@ -90,13 +99,13 @@
         <figcaption><b>26 July 2024</b> The arches, hours before they came out.</figcaption>
       </figure>
       <figure>
-        <a class="zoom" href="media/kitchen-oak-night-2200.webp" data-w="2200" data-h="1155"><img src="media/kitchen-oak-night-760.webp" srcset="media/kitchen-oak-night-480.webp 480w, media/kitchen-oak-night-760.webp 760w, media/kitchen-oak-night-1200.webp 1200w, media/kitchen-oak-night-1600.webp 1600w, media/kitchen-oak-night-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 770px" width="2200" height="1155" loading="lazy" decoding="async" alt="The same kitchen from the other side, with oak panels under the island and a long white worktop under the window"></a>
+        <a class="zoom" href="media/kitchen-oak-island-2200.webp" data-w="2200" data-h="1650"><img src="media/kitchen-oak-island-760.webp" srcset="media/kitchen-oak-island-480.webp 480w, media/kitchen-oak-island-760.webp 760w, media/kitchen-oak-island-1200.webp 1200w, media/kitchen-oak-island-1600.webp 1600w, media/kitchen-oak-island-2200.webp 2200w" sizes="(max-width: 760px) and (min-resolution: 3.3dppx) 48vw, (max-width: 760px) and (min-resolution: 2.5dppx) 62vw, (max-width: 760px) 92vw, (max-width: 1680px) 46vw, 770px" width="2200" height="1650" loading="lazy" decoding="async" alt="The same kitchen from the other side, with oak panels under the island and a long white worktop under the window"></a>
         <figcaption><b>24 October 2024</b> From the other side, with oak panels under the island.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="in job">
+  <section class="in job" id="replacement-kitchen">
     <h2>A new kitchen in two weeks</h2>
     <p>A small one, and no walls moved. On 2 June 2026 the old kitchen was still there.</p>
     <div class="row r2">
@@ -147,7 +156,7 @@
     </div>
   </section>
 
-  <section class="in job">
+  <section class="in job" id="extend-kitchen">
     <div class="two"><div>
     <h2>Still too small?</h2>
     <p>Here the kitchen went out into the garden, in stone and brick to match the house. A smaller one, in West Worthing, took us just under seven weeks with its new kitchen, all but the painting. <a href="house-extensions.html">See our extensions</a>.</p>
@@ -165,30 +174,15 @@
     </figure>
   </section>
 
-  <section class="in questions" aria-label="Questions people ask">
-    <div>
-      <h2>Have you chosen the kitchen already?</h2>
-      <p>Then tell Tony which one. The white kitchen in the June photos came from Howdens. If it isn’t ordered yet, let him see the room first: what fits depends on the walls, the window and the pipes.</p>
-    </div>
-    <div>
-      <h2>How do we cook meanwhile?</h2>
-      <p>Most people set up a kettle and a microwave in another room. The small white kitchen had its new sink within ten days of starting, and the oven and hob a few days later. Ask Tony for your dates.</p>
-    </div>
-    <div>
-      <h2>How long does it take?</h2>
-      <p>The white one took about two weeks, and no walls moved. With a wall out it’s longer. A customer in Worthing had a wall out, a small extension and the new kitchen “finished within 8 weeks” (May 2026). We deal with the engineer and building control.</p>
-    </div>
-    <div>
-      <h2>What will it cost?</h2>
-      <p>The visit and the quote are free. Most of it hangs on the units and worktops you choose, and on whether a wall, the sink or the gas moves. If you compare quotes, look for what’s missing: taking the old one away, plastering, lights, and the floor.</p>
-    </div>
-    <div>
-      <h2>Can we stay at home?</h2>
-      <p>A customer near Littlehampton did while we took walls out: “I managed to live in the property while it continued.” If you stay, we tape round the doors, lay dust sheets and cover the floors.</p>
-    </div>
-    <div>
-      <h2>Who will I be dealing with?</h2>
-      <p>Tony. He answers the phone himself, comes out quickly to look and gives you the price. Luca runs the job with our regular crew. We bring in the plasterer, plumber and electrician, so you don’t have to.</p>
+  <section class="in job kitchen-answers" aria-labelledby="kitchen-answers-title">
+    <h2 id="kitchen-answers-title">Before you ring</h2>
+    <div class="practical-answers">
+      <details><summary>Have you chosen the kitchen already?</summary><p>Then tell Tony which one. The white kitchen in the June photos came from Howdens. If it isn’t ordered yet, let him see the room first: what fits depends on the walls, the window and the pipes.</p></details>
+      <details><summary>How do we cook meanwhile?</summary><p>Most people set up a kettle and a microwave in another room. The small white kitchen had its new sink within ten days of starting, and the oven and hob a few days later. Ask Tony for your dates.</p></details>
+      <details><summary>How long does it take?</summary><p>The white one took about two weeks, and no walls moved. With a wall out it’s longer. A customer in Worthing had a wall out, a small extension and the new kitchen “finished within 8 weeks” (May 2026). We deal with the engineer and building control.</p></details>
+      <details><summary>What will it cost?</summary><p>The visit and the quote are free. Most of it hangs on the units and worktops you choose, and on whether a wall, the sink or the gas moves. If you compare quotes, look for what’s missing: taking the old one away, plastering, lights, and the floor.</p></details>
+      <details><summary>Can we stay at home?</summary><p>A customer near Littlehampton did while we took walls out: “I managed to live in the property while it continued.” If you stay, we tape round the doors, lay dust sheets and cover the floors.</p></details>
+      <details><summary>Who will I be dealing with?</summary><p>Tony. He answers the phone himself, comes out quickly to look and gives you the price. Luca runs the job with our regular crew. We bring in the plasterer, plumber and electrician, so you don’t have to.</p></details>
     </div>
   </section>
 

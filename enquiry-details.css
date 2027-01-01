@@ -1,0 +1,73 @@
+.practical-answers {
+  max-width: 62ch;
+  margin-top: 20px;
+}
+
+.practical-answers > details {
+  border-top: 1px solid var(--line);
+}
+
+.practical-answers > details:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.practical-answers summary,
+.nearby-routes summary,
+.letter-enquiry summary {
+  min-height: 44px;
+  padding-block: 11px;
+  font-weight: 620;
+  cursor: pointer;
+}
+
+.practical-answers p {
+  padding-bottom: 14px;
+}
+
+.kitchen-answers {
+  padding-bottom: var(--rest);
+}
+
+.nearby-routes {
+  margin-bottom: 12px;
+}
+
+.photo-enquiry {
+  margin-top: 16px;
+}
+
+.photo-enquiry > p:not(:has(a)),
+p.enquiry-address {
+  font-size: 16px;
+}
+
+p.enquiry-address {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.letter-enquiry {
+  margin-top: 10px;
+}
+
+.letter-enquiry p + p {
+  margin-top: 4px;
+}
+
+.loft-letter-timeline,
+.loft-letter-proof,
+.loft-letter-ask,
+.loft-letter-contact {
+  display: none;
+}
+
+/* The printed loft address can pass a fragment through the HTML redirect when scripts are off. */
+main:has(#letter-loft:target) :is(.loft-timeline-default, .loft-proof-default),
+main:has(:is(#letter-loft-months, #letter-loft-enquiry):target) :is(.loft-ask-default, #loft-timeline-enquiry) {
+  display: none;
+}
+
+main:has(#letter-loft:target) :is(.loft-letter-timeline, .loft-letter-proof),
+main:has(:is(#letter-loft-months, #letter-loft-enquiry):target) :is(.loft-letter-ask, .loft-letter-contact) {
+  display: block;
+}
