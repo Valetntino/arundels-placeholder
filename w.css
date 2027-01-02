@@ -588,3 +588,6 @@ main .price-note > .guide-price + .guide-price { margin-top: 10px; } .price-said
 :is(.local-examples, .footer-routes, .nearby-routes) > summary { width: fit-content; padding: 11px 26px 11px 0; }
 @media (prefers-reduced-motion: reduce) { details > summary::after { transition: none; } }
 @media (min-width: 761px) { .practical-answers.towns summary { padding-block: 12px; } }
+/* Storrington: the shower photo is tall, so its place is too */
+.p-builders-storrington .open.pair > figure:not(figure ~ figure) img { aspect-ratio: 4 / 5; height: auto; }
+@media (min-width: 761px) { .p-builders-storrington .open.pair figure ~ figure img { aspect-ratio: 4 / 5; } }
