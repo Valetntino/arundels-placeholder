@@ -8,7 +8,7 @@
     view.setAttribute("aria-label", "Photo");
     view.innerHTML = `<div class="view-top"><p class="count" aria-live="polite"></p><button class="closer" type="button">${icon("M12 5v14M5 12h14")}</button><button class="shut" type="button" aria-label="Close photo">${icon("M5 5l14 14M19 5L5 19")}</button></div>
       <div class="stage"><img alt=""><button class="prev" type="button" aria-label="Photo before">${icon("M15 4l-8 8 8 8")}</button><button class="next" type="button" aria-label="Next photo">${icon("M9 4l8 8-8 8")}</button></div>
-      <div class="view-foot"><p class="cap"></p><a class="like" href="#contact">Ask Tony about one like this</a></div>`;
+      <div class="view-foot"><p class="cap"></p><a class="like" href="#contact">Ask us about one like this</a></div>`;
     document.body.append(view);
     const $ = (s) => view.querySelector(s), stage = $(".stage"), img = $(".stage img");
     const askAt = document.querySelector("#contact") ? "#contact" : "#project-enquiry";
